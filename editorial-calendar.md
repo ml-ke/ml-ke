@@ -4159,3 +4159,56 @@ check, LitmusBench counts, the draft-cost arithmetic, target encoding, the rollo
 licensing ladder or the GGUF block budget. (d) The strongest follow-up on this theme is the label model that repairs
 correlation: a dependency-aware estimator on the same fixture, reporting what modelling the L2/L3 edge buys over the
 2.54x-broken flat vote. (e) Tuesday 1 December belongs to `tuesday-ai-update`; stage nothing for it.
+
+---
+
+## Publishing note — Sunday 29 November 2026
+
+**Published:** `_posts/2026-11-29-eu-kenya-data-adequacy-ai-factories.md` — "First in Africa: What the EU–Kenya Data
+and Compute Deal Opens". Commit `ff4dd94`, pushed to `main`. Cover
+`assets/blog/cover-eu-kenya-data-adequacy-ai-factories.svg` (new metaphor: a stamped adequacy document feeding a
+3,000 km dashed cable through an eligibility turnstile into three GPU racks, side caption "Kenya is not on that
+list"), WebP 1200x630 at 24 KB.
+
+**Lane:** A (positive story). Derivation: Nov 26 Lane B, Nov 27 Lane A, Nov 28 Lane B, so the daily lane returned to
+A. `.scheduled/` was empty, so this is a self-contained lane run. Not a Tuesday, so no guard trip.
+
+**Subject check.** Only a one-line mention in the Sep 29 Tuesday roundup; no post covers data adequacy, AI Factories,
+EuroHPC access terms or the Digital Dialogue. Nearest neighbours and the stated differentiation:
+`kenya-civil-service-ai-course` (domestic skills pipeline), `goalkeepers-2026-ai-equity-pledge` (donor pledges),
+`wolof-five-sizes-orange-release` (a model release). This post reads the legal and eligibility documents, then prices
+the envelope.
+
+**Anchors (all body-verified).** EC news 24 Nov (roadmap, AI Factories partnerships, 3,000 institutions); EC joint
+press statement 16 Nov (talks since 2024, mutual arrangement, first EU–Africa, research/BPO/digital-services
+benefits); TechAfrica 25 Nov; Tech-ish 25 Nov (€10M attributed to PS John Tanui, KES 1.4bn, 3,000 km aerial fibre,
+400 communities, Blue-Raman extension, adequacy precedents and the mid-2027 estimate); HapaKenya 26 Nov (five
+pillars, Digital Product Passport — flagged in the post as single-source). EuroHPC access modes page and Terms of
+Reference v3 31/03/2026 §2 (eligibility = established in a Member State or associated country; free of charge for AI
+SMEs; Playground / Fast Lane ≤50,000 GPU-hours / Large Scale). EC AI Factories policy page (19 factories, 13
+antennas, 9 new AI supercomputers, more than triple capacity). Horizon Europe list of participating countries v4.2
+07.10.2026: 23 associated countries, and Kenya appears only in the low/middle-income funding list — the post's key
+finding, and the reason the €10M partnership is framed as a route rather than access. EC adequacy page (Art. 45
+procedure, 16 countries/territories + EPO = 17 decisions, Brazil among the sixteen). ODPC registration regulations
+2021 (in force 14 July 2022). Lambda H100 at 4.59 USD/GPU-hour. ECB EUR/USD 1.0957 on 27 Nov.
+
+**Measured (own code, deterministic).** EUR 10M = USD 10,957,000 = 2,387,146 H100 GPU-hours at 4.59 USD/h = 47.7 Fast
+Lane allocations. Pre-train at 6ND FLOPs and 40% of peak: 2B/2B tokens 16.9 GPU-hours; 7B/10B 294.9; 70B/100B
+2,949.1; 70B/1T 294,910.7 (12.354% of envelope). Even split: 25 teams 95,486 h (87.2/day), 50 teams 47,743 h
+(43.6/day), 100 teams 23,871 h (21.8/day). Two runs gave identical stdout (md5 `f94acec8f5e6fb47b88ac224fae5a4a6`);
+the quoted `text` fence matches stdout byte-for-byte (1/1 block, explicit opener/closer pairing); no block prints a
+wall clock.
+
+**Verification.** Front matter 0 errors; no `post_url`, no `cover:` key, no `.png`; all five `/posts/` links resolve;
+prose gate PASS (2,828 checker words, 0 em dashes, 0 title-case headings, 0 emoji). Naive 3,444 full / 3,164
+code-excluded with one code block, against Lane A siblings at 3,382-3,722 full and 2,730-3,343 code-excluded: inside
+both.
+
+**Gap inventory.** There is still NO post for **Friday 20 November** or **Saturday 21 November**. November otherwise
+runs 1-19 and 22-29.
+
+**Next-session actions.** (a) Backfill Nov 20 as Lane A and Nov 21 as Lane B, written directly to `_posts/` with their
+own past dates; the Orange Q4_K_M quantisation-quality check is still unused for the Nov 21 slot. (b) Do NOT repeat:
+the eligibility-line finding, the 2.39M GPU-hour conversion, the 16-versus-17 adequacy count, the antenna map, or the
+€10M attribution. (c) A genuine follow-up for 2027 is the draft adequacy decision itself (EDPB opinion text) and any
+tender for the open-access facility. (d) Tuesday 1 December belongs to `tuesday-ai-update`; stage nothing for it.
