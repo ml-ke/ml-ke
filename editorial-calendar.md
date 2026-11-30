@@ -4212,3 +4212,54 @@ own past dates; the Orange Q4_K_M quantisation-quality check is still unused for
 the eligibility-line finding, the 2.39M GPU-hour conversion, the 16-versus-17 adequacy count, the antenna map, or the
 €10M attribution. (c) A genuine follow-up for 2027 is the draft adequacy decision itself (EDPB opinion text) and any
 tender for the open-access facility. (d) Tuesday 1 December belongs to `tuesday-ai-update`; stage nothing for it.
+
+---
+
+## Publishing note — Monday 30 November 2026
+
+**Published:** `_posts/2026-11-30-padding-tax-batch-shape.md` — "The Padding Tax: What Your Batch Shape Actually
+Bills You For". Commit `2c48eb1`, pushed to `main`. Cover
+`assets/blog/cover-padding-tax-batch-shape.svg` (new metaphor: four padded token bars out to one dashed tensor width
+against a side-by-side packed buffer with no grey cells), WebP 1200x630 at 30 KB.
+
+**Lane:** B (tutorial). Derivation: Nov 27 Lane A, Nov 28 Lane B, Nov 29 Lane A, so the lane returned to B.
+`.scheduled/` was empty, so this is a self-contained lane run. Monday, so no Tuesday guard trip.
+
+**Subject check.** No prior post covers batch padding, sequence packing, seat idling or per-iteration scheduling.
+Nearest neighbours and the stated differentiation: `four-bits-and-a-half` (weight-side memory budget),
+`ivf-index-sizing-recall-budget` (retrieval sizing), `load-test-latency-coordinated-omission` (latency measurement),
+`hybrid-retrieval-rank-fusion` (BM25 plus dense fusion, which is the only place BM25 appears). This post measures
+the batch shape itself: padding on prefill and idle seats on decode.
+
+**Anchors (body-verified).** Krell et al. arXiv:2107.02027 abstract (up to 50% padding in common datasets, 89% on
+GLUE-cola at width 128, 2x BERT phase-2 speedup, cross-contamination avoidance); HF padding-free docs page
+(`DataCollatorWithFlattening`, `return_flash_attn_kwargs`, the linear-attention caveat for Qwen3-Next); HF packing
+blog (2x on FLAN, 1.4x on OrcaMath, 8x A100-80G); Kundu et al. arXiv:2407.09105v4 (dynamic padding versus packing);
+NVIDIA TensorRT-LLM IFB page (packed tensors required, plus the footnote that padding single-token generation steps
+to max input length wastes the machine).
+
+**Measured (own code, deterministic).** Six blocks, all md5-identical across two runs; 6/6 python-to-text pairs
+byte-identical with explicit opener/closer pairing. Key numbers: chat trace 5,000 requests, 1,223,960 real tokens,
+means 245; fixed 4096 wastes 94.0%, arrival order at 32 wastes 80.4%, length-sorted 3.8%. Document trace wastes
+21.5% (arrival) against 0.3% (sorted). Spread sweep 33.2% at CV 0.20 up to 86.3% at CV 3.45. One 1,500-token request
+among 31 short ones: 48,000 slots for 2,275 tokens, 95.3%. Cap 256 truncates 30.1% of requests and loses 35.2% of
+tokens at 38.0% padding; cap 512 truncates 10.2%, loses 16.1%, 59.8% padding. Sorting grid: 0.6% at 5,000 queued and
+batch 4, against 70.1% at 64 queued and batch 32. Packing: 299 micro-batches (the ceil floor), 99.9% fill, 5.10x
+fewer slots, one bin holding a single 4,096-token request. Seat idling: static batch 82.6% idle against 13.1% with
+per-iteration refill. No block prints a wall clock.
+
+**Verification.** Front matter 0 errors; no `post_url`, no `cover:` key, no `.png`; all four `/posts/` links resolve;
+external links 5 unique; prose gate PASS (2,358 checker words, 0 em dashes, 0 title-case headings, 0 emoji). Full
+3,662 / code-ex 2,594 across 6 blocks, against Lane B siblings at 3,722-5,160 full and 2,597-3,224 code-ex: inside
+band on the code-ex measure, 1.6% under the full-count low end.
+
+**Gap inventory.** There is still NO post for **Friday 20 November** or **Saturday 21 November**. November otherwise
+runs 1-19 and 22-30.
+
+**Next-session actions.** (a) Backfill Nov 20 as Lane A and Nov 21 as Lane B, written directly to `_posts/` with their
+own past dates; the Orange Q4_K_M quantisation-quality check is still unused for the Nov 21 slot. (b) Lane A has a
+fresh unclaimed story: Amini's Soma-1X Lite (25 Nov 2026, 2B open weights, ten African languages, 84.7 on olmOCR-Bench
+and 84.37 on OmniParse-Bench, 86.53 with a multi-pass harness) — verify the model card and the Hugging Face API dates
+before publishing, and differentiate from `wolof-five-sizes-orange-release`. (c) Do NOT repeat: the 80.4% arrival
+figure, the 299-micro-batch floor, the 82.6% seat-idle figure, the CV sweep, or the truncation pair. (d) Tuesday 1
+December belongs to `tuesday-ai-update`; stage nothing for it.
