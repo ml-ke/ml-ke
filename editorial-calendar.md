@@ -4263,3 +4263,57 @@ and 84.37 on OmniParse-Bench, 86.53 with a multi-pass harness) — verify the mo
 before publishing, and differentiate from `wolof-five-sizes-orange-release`. (c) Do NOT repeat: the 80.4% arrival
 figure, the 299-micro-batch floor, the 82.6% seat-idle figure, the CV sweep, or the truncation pair. (d) Tuesday 1
 December belongs to `tuesday-ai-update`; stage nothing for it.
+
+---
+
+## Publishing note, Wednesday 2 December 2026
+
+**Slug:** `2026-12-02-soma-1x-lite-sovereign-document-ai` — Lane A (positive AI story).
+`.scheduled/` was empty, so this is a self-contained lane run. Wednesday, so no Tuesday guard trip.
+Lane alternation: the last three non-Tuesday posts were tutorial (Nov 28), story (Nov 29), tutorial (Nov 30), so
+today was due Lane A.
+
+**Subject check.** Grepped `_posts/` for `soma-1x`, `amini`, `wolof`, `retinopathy`: no prior post covers Amini or
+Soma-1X Lite (the only hit for "amini" is an incidental mention in the 24 Nov roundup). Nearest neighbours and the
+stated differentiation: `wolof-five-sizes-orange-release` (five checkpoints and a licence seal; today's cover and
+angle are scan-to-rows, not licence), `tanzania-retina-screening-trial` (clinical RCT evidence, not document AI),
+`low-resource-nlp` (language coverage generally), `weak-supervision-labeling-function-audit` (label quality, not
+extraction). Today's angle is the engineering reality behind the release: error budget and review-gate design.
+
+**Anchors (body-verified, not snippet).** Amini technical blog (84.7 olmOCR-Bench; 84.37 OmniParse-Bench, 86.53 with
+multi-pass, tables +5.0; 2.90% mean CER, best in 7 of 10 languages, 435 held-out pages, ten African languages;
+SFT + RLVR; 15,000 pages/hour on one RTX PRO 6000; $0.22 per 1,000 pages; tables as HTML, maths as LaTeX; GGUF for
+llama.cpp/Ollama). Hugging Face API + model card (`createdAt` 2026-11-25T06:16:03Z, `license:apache-2.0`,
+`base_model` Qwen/Qwen3.5-2B with `base_model_relation: finetune`, 13 language tags of which exactly ten are
+African: sw yo ha wo ln xh af rw ny sg). TechCabal 25 Nov (Clinton Oduor: 435 pages, 2.9% lowest of five models,
+confidence scores and human-in-the-loop review, CPU/offline capable; 2019 Africa Open Data Index from Open Knowledge
+International, 420 datasets across 30 countries, only 14.5% machine-readable; founded 2022). SMBtech 30 Nov (Barbados
+R.O.A.D. programme, Grannum and Minister Reid quotes, Central African Republic next, ~10% of frontier cost).
+BusinessTech Africa (the honest caveat that confidence scores need checking; Botswana Ministry of Minerals and Energy
+and the Kanzi platform). APO Africa Newsroom press release (Kallot quote, Barbados dateline, 25 Nov).
+
+**Measured (own code, deterministic).** Two blocks, both md5-identical across two runs (block 1
+`f39b3ea1c7d1a353d87b2303889a0540`, block 2 `1a60d64950a9626674c78a2cb723e8a5`); 2/2 python-to-text pairs
+byte-identical. Block 1: 2,500-char page carries 72.5 wrong characters at 2.90% CER and P(>=1 error) rounds to
+100.0000% at every page length tested; 40-char key record carries 1.16 expected errors; $0.22 per 1,000 pages,
+$220 and 66.7 hours per million pages. Block 2 (field-level review gate, 50,000 synthetic fields, 85/15 easy-hard,
+seed 42): baseline field error 7.70%, residual 4.88% at a 5% review budget (37% cut), 2.77% at 10% (64%), 1.60% at
+15% (79%), 1.47% at 25% (81%) — the knee sits at the 15% hard-tail share. No block prints a wall clock.
+
+**Verification.** Front matter 0 errors (190 files checked); no `post_url`, no `cover:` key, no `.png`; all five
+`/posts/` links resolve; prose gate PASS (2,881 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji);
+humanizer pass applied (five "actually" reduced to two, one meta opener cut). Full 3,359 / code-ex 3,073 across two
+blocks, against Lane A siblings at 3,382-3,722 full and 2,730-3,164 code-ex: inside band on the code-ex measure,
+23 words (0.7%) under the full-count low end. Cover `assets/blog/cover-soma-1x-lite-sovereign-document-ai.svg` to
+`assets/img/...webp`, 25,106 bytes, 1200x630 VP8, no unescaped ampersands. Build run 46868687610 succeeded, live
+permalink 200, cover 200 with matching byte size.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November**. November otherwise runs 1-19
+and 22-30, and December now runs 1-2.
+
+**Next-session actions.** (a) Backfill Nov 20 (Lane A) and Nov 21 (Lane B) directly to `_posts/` with their own past
+dates; the Orange Q4_K_M quantisation-quality check is still unused and is a good fit for the Nov 21 slot. (b) The
+Soma-1X Lite story is now CONSUMED — do not re-run it, and do not repeat the 7.70%/1.60% gate figures or the 72.5
+errors-per-page figure. (c) Fresh unclaimed Lane A candidates to consider next: Sakana Sawara's December 2026
+pre-training start (announced target 2027 weights), Google Africa Applied AI Lab's first cohort, the Lancet Global
+Health Tanzania retinopathy RCT follow-up coverage. (d) Friday 4 December is open for either lane; nothing is staged.
