@@ -4317,3 +4317,64 @@ Soma-1X Lite story is now CONSUMED — do not re-run it, and do not repeat the 7
 errors-per-page figure. (c) Fresh unclaimed Lane A candidates to consider next: Sakana Sawara's December 2026
 pre-training start (announced target 2027 weights), Google Africa Applied AI Lab's first cohort, the Lancet Global
 Health Tanzania retinopathy RCT follow-up coverage. (d) Friday 4 December is open for either lane; nothing is staged.
+
+---
+
+## Publishing note, Thursday 3 December 2026
+
+**Slug:** `2026-12-03-conformal-triage-coverage-guarantee` — Lane B (tutorial).
+`.scheduled/` was empty, so this is a self-contained lane run. Thursday, so no Tuesday guard trip.
+Lane alternation: the last non-Tuesday post (2 Dec) was Lane A, so today was due Lane B.
+
+**Subject check.** `grep -ril conformal _posts/` returned nothing: no prior post covers conformal prediction. Nearest
+neighbours and the stated differentiation: `probability-calibration-risk-scores` asks whether the probabilities are honest
+(ECE, Brier, Platt, isotonic); today's post takes the scores as given and asks what a threshold promises about mistakes,
+which is a different object (set-valued coverage, expected-risk control). `passk-eval-reliability` and
+`paired-eval-significance` cover aggregate metric failure; `model-cascade-escalation-budget` shares the budget arithmetic
+but routes between model sizes rather than deciding release. Differentiation stated in the intro and in Related posts.
+
+**Technique.** Split conformal prediction, then conformal risk control on a release threshold, then the pooled-versus-classwise
+(Mondrian) failure under prevalence shift, with adaptive conformal inference named as the drift fix in prose only.
+
+**Anchors (body-verified, not snippet).** Angelopoulos and Bates, arXiv:2107.07511 — the band
+`1-a <= P(Y in C) <= 1-a + 1/(n+1)`, `q_level = ceil((n+1)(1-alpha))/n` with `method='higher'`, the `p >= 1-qhat` set
+construction, the definition of marginal coverage, and the covariate-shift section (fetched from the arXiv HTML v6).
+Angelopoulos, Bates, Fisch, Lei and Schuster, arXiv:2208.02814 — abstract: control of the expected value of any monotone
+loss, tight up to O(1/n), worked examples bounding false negative rate, graph distance and token-level F1.
+Gibbs and Candès, arXiv:2106.00170 — the exact recursion `alpha_{t+1} := alpha_t + gamma(alpha - err_t)` with
+`err_t = 1{Y_t not in C_t(alpha_t)}`, and `gamma = 0.005` in their experiments. Li et al., arXiv:2605.20956 (v1, 20 May 2026) —
+NSCLC retrospective pilot, target event prevalence ~23%, pooled threshold dominated by non-event patients, prevalence
+correction moves the release boundary while marginal coverage stays stable, classwise branch as a scarcity diagnostic.
+Kwon and Kim, Scientific Reports 16:10016, published 20 Feb 2026 — 49.6% (ID) and 46.7% (OOD) error reduction on retained
+cases at 80% coverage, near-perfect NPV at a 95% sensitivity target, Mondrian variant narrows the sex coverage gap to
+1.4 percentage points. MAPIE docs — group-conditional sets, risk control, calibration.
+
+**Measured (own code, deterministic).** Three blocks, each md5-identical across two runs (block 1
+`d9d030c640cb9b998cc11b8b6e08fee4`, block 2 `a4ae9de6d9160db52fb21f90a0eb0a2d`, block 3 `ab36f28d1d3f16f5a5977f0f07efb09d`);
+3/3 python-to-text pairs byte-identical. Block 1: mean coverage 0.953 / 0.903 / 0.804 at nominal 0.95 / 0.90 / 0.80, per-split
+ranges 0.931-0.969, 0.861-0.930, 0.765-0.852, mean set size 1.81 / 1.44 / 1.09, class range at alpha=0.10 of 0.886-0.931;
+held-out run qhat 0.788317, cutoff 0.211683, coverage 0.897, 62% singletons, no empty or full sets. Block 2: alpha sweep
+0.02/0.05/0.10/0.20 gives avg FNR 0.0207/0.0503/0.1013/0.1988 at auto-release 0.458/0.760/0.855/0.894, with 0.465-0.535 of
+splits landing above budget; volume-target baselines at 90% and 95% run at 0.2249 and 0.5953. Block 3: pilot 15% prevalence,
+450 events, pooled qhat 0.0426 vs event qhat 0.2461; pooled event coverage 0.744/0.743/0.757 (FNR 0.256/0.257/0.243) with
+marginal 0.895/0.867/0.848; classwise event coverage 0.866/0.873/0.884 with marginal 0.890/0.890/0.892 and review rate
+0.132/0.264/0.399 against 0.113/0.224/0.341. No block prints a wall clock.
+
+**Verification.** Front matter 0 errors (191 files checked, 2 pre-existing warnings on unrelated files); no `post_url`, no
+`cover:` key, no `.png` path; all five `/posts/` links resolve; prose gate PASS (2,311 checker words, 0 prose em dashes,
+0 title-case headings, 0 emoji); humanizer pass applied (one "not just" construction rewritten, one "order of magnitude"
+claim corrected to "nearly six times" after checking 0.2461 against 0.0426, one wrong "first two columns" reference fixed).
+Full 3,373 / code-ex 2,600 across three blocks, against tutorial siblings at 3,662-5,170 full and 2,594-3,224 code-ex:
+inside band on the code-ex measure. Cover `assets/blog/cover-conformal-triage-coverage-guarantee.svg` to
+`assets/img/...webp`, 26,384 bytes, 1200x630 VP8, no unescaped ampersands. Build run 47093507963 succeeded, live permalink
+200 with the title and the 25.6% figure present, cover 200 with matching byte size.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November**. November otherwise runs 1-19 and
+22-30, and December now runs 1-3.
+
+**Next-session actions.** (a) Backfill Nov 20 (Lane A) and Nov 21 (Lane B) directly to `_posts/` with their own past dates;
+the Orange Q4_K_M quantisation-quality check is still unused and still fits the Nov 21 slot. (b) The conformal story is now
+CONSUMED — do not re-run it, and do not repeat the 0.744/0.256 pooled figures, the 0.0426/0.2461 quantile pair, the 22.49%
+volume-target figure or the 0.861-0.930 coverage spread. (c) Fresh unclaimed Lane A candidates: Sakana Sawara's December 2026
+pre-training start (announced target 2027 weights), Google Africa Applied AI Lab's first cohort, the Lancet Global Health
+Tanzania retinopathy RCT follow-up coverage. (d) Friday 4 December is open for either lane; nothing is staged.
