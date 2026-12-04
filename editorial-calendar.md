@@ -4378,3 +4378,53 @@ CONSUMED — do not re-run it, and do not repeat the 0.744/0.256 pooled figures,
 volume-target figure or the 0.861-0.930 coverage spread. (c) Fresh unclaimed Lane A candidates: Sakana Sawara's December 2026
 pre-training start (announced target 2027 weights), Google Africa Applied AI Lab's first cohort, the Lancet Global Health
 Tanzania retinopathy RCT follow-up coverage. (d) Friday 4 December is open for either lane; nothing is staged.
+
+## Publishing note, Friday 4 December 2026
+
+**Post.** `2026-12-04-thirteen-languages-call-queue-vela-launch.md` — Lane A, non-Western positive story.
+Botlhale AI (South Africa) launched Vela 4.0, in-call agents and speech APIs for thirteen languages at
+Workshop17 Watershed, Cape Town on 27 November, with a second launch in Johannesburg on 3 December.
+The angle is the one the launch material does not give you: what a thirteen-language list actually covers,
+and how many utterances it takes to trust a per-language error rate.
+
+**Sources (body-level, verified).** BusinessTech Africa, 3 Dec 2026 — product scope (Vela 4.0, agents,
+ASR/TTS/translation APIs), the 13-language claim, founded 2019 by Thapelo Nthite, Grindstone cohort 10
+(2022/23), and the explicit non-disclosure of pricing, performance specifications and customer names.
+The Open Letter — Vela's origin as post-call analytics, the code-switching/noisy-line design goal,
+the South African AI Awards multilingual category, Innovation City 2025, ~150,000 contact-centre jobs
+in 2024, and the "nine in ten" quote. Company page `botlhale.ai/speech-apis` — the twelve African
+languages plus English (SA); the site still headlined Vela 3.0 at check time.
+Statistics South Africa, Census 2022 Statistical Release P0301.4 (downloaded, `pdftotext -layout`),
+Tables 2.8 and 2.9 — national and provincial home-language distribution.
+Bisani and Ney, ICASSP 2004 — bootstrap significance for ASR evaluation.
+
+**Measured (own code, stdlib only).** Two blocks, each md5-identical across two runs
+(`bd8a7344ccd8f5f023e379bddd3a2cd7`, `688f3206b4d1f3aac3e94aaa6111b2d2`); 2/2 python-to-text pairs
+byte-identical. Block 1: list coverage 97.8% nationally, 89.1% for the ten African official languages
+alone, English home language 8.7% (so 91.3% speak something else at home), residual Shona 1.2% /
+Chichewa 0.3% / Portuguese 0.2% / Khoi-Nama-San 0.01% / sign 0.02% / Other 0.4%; per-province coverage
+96.3% (Gauteng) to 99.4% (Free State). Block 2: 545 utterances for a +/-3 point interval at 15% WER,
+385 at 10%, 4.9-point half-width and 7.4-point minimum detectable gap at n=200, pool sizes from 2,234
+(isiZulu) to 45,417 (Shona), and 38 isiNdebele utterances inside a 2,234-utterance random pool.
+19 prose figures asserted against fresh stdout, none missing. No block prints a wall clock.
+
+**Verification.** Front matter 0 errors (192 files, 2 pre-existing warnings elsewhere); no `post_url`,
+no `cover:` key, no `.png` path; all four `/posts/` links resolve; prose gate PASS (2,486 checker words,
+0 prose em dashes, 0 title-case headings, 0 emoji); humanizer pass applied (four prose rewrites, no
+change to front matter, fences, links or numbers). Coverage 3,417 full / 2,609 code-excluded across four
+fences, against the four most recent siblings at 3,359-3,666 full and 2,600-3,343 code-excluded: in band.
+Cover `assets/blog/cover-thirteen-languages-call-queue-vela-launch.svg` to `assets/img/...webp`,
+29,882 bytes, 1200x630 VP8, no unescaped ampersands. Commit `c845da2`, build run 47322804620 succeeded,
+live permalink 200 with the title and the 97.8% figure present, cover 200 at matching byte size, homepage
+listing the slug.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November**. November
+otherwise runs 1-19 and 22-30; December runs 1-4.
+
+**Next-session actions.** (a) Backfill Nov 20 (Lane A) and Nov 21 (Lane B) directly to `_posts/` with
+their own past dates; the Orange Q4_K_M quantisation-quality check is still unused and still fits the
+Nov 21 slot. (b) The Vela/Botlhale angle is CONSUMED — do not re-run it, and do not repeat the
+97.8 / 89.1 / 96.3 / 99.4 coverage figures, the 545-utterance, 4.9-point and 7.4-point sample-size
+trio, or the Shona 1.2% residual decomposition. (c) Fresh unclaimed Lane A candidates: Sakana Sawara's
+December pre-training start (announced target 2027 weights), the Lancet Global Health Tanzania
+retinopathy RCT follow-up. (d) Saturday 5 December is open for either lane; nothing is staged.
