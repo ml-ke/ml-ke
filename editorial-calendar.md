@@ -4428,3 +4428,56 @@ Nov 21 slot. (b) The Vela/Botlhale angle is CONSUMED — do not re-run it, and d
 trio, or the Shona 1.2% residual decomposition. (c) Fresh unclaimed Lane A candidates: Sakana Sawara's
 December pre-training start (announced target 2027 weights), the Lancet Global Health Tanzania
 retinopathy RCT follow-up. (d) Saturday 5 December is open for either lane; nothing is staged.
+
+---
+
+## Publishing note — 2026-12-05 (Saturday, Lane B tutorial)
+
+**Post.** `_posts/2026-12-05-one-percent-mix-eight-passes.md`, slug
+`one-percent-mix-eight-passes`, title "One Percent of the Mix, Eight Passes of the Corpus".
+Technique: mixture weights → effective epochs (`e_i = p_i·T/C_i`), temperature flattening, coverage
+`1 - exp(-e)`, and the four-epoch repetition finding. Lane alternation respected: Dec 2 Lane A
+(Soma-1X), Dec 3 Lane B (conformal), Dec 4 Lane A (Vela), Dec 5 Lane B (this post).
+
+**Why this subject.** The first candidate was MinHash/LSH dedup; `grep` found
+`_posts/2026-09-30-minhash-lsh-corpus-dedup.md` already owning that subject, so the dedup material was
+folded into this post as one section (the `C_i` denominator) instead of re-published. Checked the
+`_posts/` corpus for overlap on mixture weights, effective epochs, DoReMi, loss masking, feature
+hashing and language-ID thresholds before writing: no dedicated sibling for any of them.
+
+**Sources (body-verified).** Muennighoff et al., *Scaling Data-Constrained Language Models*,
+arXiv:2305.16264 — up to 4 epochs of repeated data gives negligible loss change, decay beyond; 400
+runs, up to 900B tokens and 9B parameters. Xie et al., *DoReMi* arXiv:2305.10429 — 280M proxy → 8B,
++6.5 points, 2.6x fewer steps. Penedo et al., *FineWeb* arXiv:2406.17557 — 15T tokens from 96
+snapshots; 5-grams with 112 hashes in 14 buckets of 8; global dedup removed up to 90% of
+base-filtered data from the oldest crawls, left 4T tokens, gave little improvement. Penedo et al.,
+*FineWeb2* arXiv:2506.20920 (PDF, `pdftotext -layout`) — per-language global MinHash, cluster-size
+metadata, Tang et al. upsampling weights 3/5/8/10 and the paper's argument against them.
+
+**Measured (own code, stdlib only).** Two blocks, each md5-identical across two runs
+(`1199c372…`, `da6d477a…`); 2/2 python-to-text pairs byte-identical. Block 1: 40B-token fixture,
+epochs 0.04 / 0.03 / 0.10 / 2.67 / 8.00; α sweep 0.5 → Wolof 3.60 epochs at a 0.004 weight; the same
+1% weight spans 8.00 to 0.01 epochs across corpus sizes; billed vs covered 1→0.63, 4→0.98, 8→1.00.
+Block 2: 400,000 i.i.d. draws, realized shares 0.7004 / 0.1500 / 0.1001 / 0.0393 / 0.0102, never-seen
+0.966 / 0.970 / 0.905 / 0.075 / 0.002 against Poisson 0.966 / 0.970 / 0.905 / 0.073 / 0.000, and
+11 of 6,250 batches carrying an in-batch repeat (epoch permutation 0).
+
+**Verification.** Front matter 0 errors (193 files, 2 pre-existing warnings elsewhere); no `post_url`,
+no `cover:` key, no `.png` path; all three `/posts/` links resolve; `verify-post-code.py` OK on both
+blocks; prose gate PASS (2,555 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji).
+Cover `assets/blog/cover-one-percent-mix-eight-passes.svg` → WebP 26,496 bytes, 1200x630 VP8, no
+unescaped ampersands. Word count 3,499 full / 2,729 code-excluded across four fences, against the four
+most recent siblings at 3,359-3,666 full and 2,594-3,073 code-excluded: in band. Commit `cb407e9`,
+build run 47513268757 succeeded, live permalink 200 with the 96.6 figure present, cover 200 at the
+same byte size, homepage listing the slug.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November** (unchanged).
+
+**Next-session actions.** (a) Sunday 6 December is Lane A (last two: Dec 4 Lane A, Dec 5 Lane B, so 6
+Dec should be Lane A by strict alternation; Dec 6 is a Sunday, so the positive-story lane fits). (b)
+Fresh unclaimed Lane A candidates: Sakana Sawara's December pre-training start, the Lancet Global
+Health Tanzania retinopathy RCT follow-up, any first-week-of-December African open-model or health-AI
+release with two body-level sources. (c) Lane B subjects still unclaimed after this post: loss-mask
+correctness for SFT packing, feature-hashing collision damage, language-ID threshold sweeps. (d) The
+mixture angle is now CONSUMED — do not repeat the 0.04 / 2.67 / 8.00 epoch trio, the 0.966 never-seen
+figure or the 11-of-6,250 in-batch duplicate result.
