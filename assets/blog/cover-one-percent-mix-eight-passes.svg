@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#6bcf7f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g opacity="0.05" stroke="#8b949e" stroke-width="1">
+    <path d="M0 70 H1200 M0 140 H1200 M0 210 H1200 M0 280 H1200 M0 350 H1200 M0 420 H1200 M0 490 H1200 M0 560 H1200"/>
+    <path d="M100 0 V630 M200 0 V630 M300 0 V630 M400 0 V630 M500 0 V630 M600 0 V630 M700 0 V630 M800 0 V630 M900 0 V630 M1000 0 V630 M1100 0 V630"/>
+  </g>
+
+  <text x="600" y="74" text-anchor="middle" fill="#f0f6fc" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700">One Percent of the Mix</text>
+  <text x="600" y="116" text-anchor="middle" fill="#8b949e" font-family="Helvetica, Arial, sans-serif" font-size="24">a weight is a share of compute, not a share of data</text>
+
+  <!-- mixture bars -->
+  <text x="80" y="176" fill="#8b949e" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2">MIXTURE</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="16">
+    <text x="80" y="216" fill="#c9d1d9">english 0.70</text>
+    <rect x="230" y="202" width="350" height="18" rx="4" fill="url(#bar)"/>
+    <text x="600" y="216" fill="#8b949e">0.04 epochs</text>
+
+    <text x="80" y="256" fill="#c9d1d9">code 0.15</text>
+    <rect x="230" y="242" width="75" height="18" rx="4" fill="url(#bar)"/>
+    <text x="600" y="256" fill="#8b949e">0.03 epochs</text>
+
+    <text x="80" y="296" fill="#c9d1d9">maths 0.10</text>
+    <rect x="230" y="282" width="50" height="18" rx="4" fill="url(#bar)"/>
+    <text x="600" y="296" fill="#8b949e">0.10 epochs</text>
+
+    <text x="80" y="336" fill="#c9d1d9">swahili 0.04</text>
+    <rect x="230" y="322" width="20" height="18" rx="4" fill="url(#bar)"/>
+    <text x="600" y="336" fill="#8b949e">2.67 epochs</text>
+
+    <text x="80" y="376" fill="#ffd93d" font-weight="700">wolof 0.01</text>
+    <rect x="230" y="362" width="6" height="18" rx="3" fill="#ffd93d"/>
+    <text x="600" y="376" fill="#ffd93d" font-weight="700">8.00 epochs</text>
+  </g>
+
+  <!-- loop -->
+  <g transform="translate(880 330)">
+    <circle cx="0" cy="0" r="150" fill="none" stroke="#a78bfa" stroke-width="3" stroke-dasharray="10 8" opacity="0.55"/>
+    <path d="M0 -150 A150 150 0 0 1 130 -75" fill="none" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"/>
+    <path d="M130 -75 l16 26 l-30 -6 z" fill="#a78bfa"/>
+    <text x="0" y="18" text-anchor="middle" fill="#f0f6fc" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="700">8x</text>
+    <text x="0" y="58" text-anchor="middle" fill="#8b949e" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2">OVER 0.05B TOKENS</text>
+    <g stroke="#30363d" stroke-width="2">
+      <rect x="-96" y="-86" width="192" height="16" rx="3" fill="#161b22"/>
+      <rect x="-96" y="-64" width="192" height="16" rx="3" fill="#1f2937"/>
+      <rect x="-96" y="-42" width="192" height="16" rx="3" fill="#161b22"/>
+    </g>
+  </g>
+
+  <!-- coverage gauge -->
+  <text x="80" y="470" fill="#8b949e" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2">WHAT THE LARGE SOURCE LEAVES UNREAD</text>
+  <rect x="80" y="486" width="620" height="22" rx="6" fill="#161b22" stroke="#30363d"/>
+  <rect x="80" y="486" width="599" height="22" rx="6" fill="#ff6b6b" opacity="0.75"/>
+  <text x="712" y="504" fill="#ff6b6b" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">96.6%</text>
+  <text x="80" y="534" fill="#6e7681" font-family="Helvetica, Arial, sans-serif" font-size="15">800B-token source, 0.035 epochs, 275,164 distinct documents drawn</text>
+
+  <text x="80" y="592" fill="#6bcf7f" font-family="Helvetica, Arial, sans-serif" font-size="18">epochs = weight x budget / corpus size</text>
+
+  <text x="1120" y="600" text-anchor="end" fill="#484f58" font-family="Helvetica, Arial, sans-serif" font-size="16">ml-ke.github.io</text>
+</svg>
