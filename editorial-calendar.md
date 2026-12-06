@@ -4481,3 +4481,63 @@ release with two body-level sources. (c) Lane B subjects still unclaimed after t
 correctness for SFT packing, feature-hashing collision damage, language-ID threshold sweeps. (d) The
 mixture angle is now CONSUMED — do not repeat the 0.04 / 2.67 / 8.00 epoch trio, the 0.966 never-seen
 figure or the 11-of-6,250 in-batch duplicate result.
+
+## Publishing note — 2026-12-06 (Sunday, Lane A positive open-release story)
+
+**Post.** `_posts/2026-12-06-cellgemma-residual-perturbation-screen.md`, slug
+`cellgemma-residual-perturbation-screen`, cover `assets/blog/cover-cellgemma-residual-perturbation-screen.svg`
+→ `assets/img/cover-cellgemma-residual-perturbation-screen.webp` (35,730 bytes, 1200x630 VP8).
+
+**Lane check.** Dec 4 Lane A (Vela launch), Dec 5 Lane B (mixture epochs), so Dec 6 is Lane A by strict
+alternation. Not a Tuesday, so no guard conflict. Grepped `_posts/` for cellgemma (no hits) and confirmed
+the slug is unique (`grep -xF` returned nothing). Calendar's own "next-session" suggestion to follow the
+Lancet Global Health Tanzania retinopathy RCT was STALE: `2026-10-15-tanzania-retina-screening-trial.md`
+already covers that trial. Do not re-open that anchor.
+
+**Story.** Google DeepMind's CellGemma, released 1 December 2026, Apache 2.0 open weights on
+Hugging Face (`google/cellgemma-e4b`, lastModified 2026-12-01T13:21:17Z, 14,517 downloads / 607 likes at
+check time; repo createdAt 2026-09-27 is staging, not the release). 4.5B effective / 8B total, Gemma 4 E4B
+base, 19,881 gene tokens on a 262,144 base vocabulary (282,025 total, checks out), 16K context, 10
+per-dataset ExpressionDecoders. Trained on 564M single-cell profiles / ~500B tokens; fine-tuned on 10
+datasets, 15,905 perturbations, 235 cell lines, 20 tissue lineages.
+
+**Angle taken.** The residual formulation (`y = max(0, x_ctrl + Δ̄) + δ_res`) as the thing that explains
+both the benchmark numbers and the failure modes, plus an audit of which of the 32 published splits are
+separable. Not a "new SOTA model" post: the body argues the advantage over mean shift is modest on the
+aggregate metrics (Normalized Recovery 0.466 vs 0.389; Benchmark Score 0.818 vs 0.794) and large only on
+unseen-perturbation splits. Rhaister's 0.516 Normalized Recovery on narrow coverage is named as the
+counter-example.
+
+**Sources (body-verified).** Technical report PDF (18MB, `pdftotext -layout`, 7,053 lines) —
+storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf; model card at gemma.ai AND the HF README
+(same text, includes the full 32-row table); Google launch blog fetched via `r.jina.ai` (raw blog.google is
+JS-gated to curl, MarkTechPost returned 0 chars); cbirt secondary for the compound/line detail, which the
+report confirms at lines 316-319 (NVP-BHG712 across all three thyroid lines, CAR T killing in B-CPAP and
+IHH-4, marimastat and DMH-1 in B-CPAP only, five compounds to the bench).
+
+**Measured (own code, stdlib only).** Two blocks, each md5-identical across repeat runs
+(`949b27e4…`, `78f17342…`); 2/2 python-to-text pairs byte-identical (inline pairing check, because
+`check-quoted-output.py` reports "0 quoted-output blocks" on ```text fences — known false negative).
+Block 1 (floor arithmetic): 31.9% / 33.5% / 34.7% of 20,000 genes floored, 2.4% / 5.2% / 7.9% of the 8,953
+expressed genes pushed to zero. Block 2 (table audit): 32 splits, naive mean 0.427 vs 0.286, gap 0.141,
+7 splits inside the combined error bars, 20 clearing twice the bars, family means 0.230 cross-study down
+to 0.065 unseen donor/cell type.
+
+**Verification.** Front matter 0 errors (194 files, 2 pre-existing warnings elsewhere); no `post_url`, no
+`cover:` key, no `.png` path, no `{{`/`{%`; all three `/posts/` links resolve; `verify-post-code.py` OK on
+both blocks; prose gate PASS (2,568 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji).
+Word count 3,607 full / 2,744 code-excluded across four fences, against Dec 2-5 siblings at 3,359-3,499
+full and Dec 5 at 2,729 code-excluded: in band on the code-excluded figure, ~3% over on full.
+Commit `add3295`, push confirmed with local and origin HEAD identical.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November** (unchanged).
+
+**Next-session actions.** (a) Monday 7 December is Lane B (last two: Dec 5 B, Dec 6 A, so 7 Dec = B).
+(b) Unclaimed Lane B subjects: loss-mask correctness for SFT packing, feature-hashing collision damage,
+language-ID threshold sweeps, per-dataset decoder calibration on top of a foundation model.
+(c) Lane A candidates not yet used: Sakana Sawara pre-training start (still only a commitment, needs one
+more body-level source before it can carry a post), DeepLeaf's FAO Innovation Award 2026 (MENA, but the
+agriculture slot is crowded by Nov 6 and Nov 25 — differentiate or skip), Neural Labs Africa's Meta summit
+prize (too thin alone). (d) CellGemma anchors now CONSUMED: the 48.9/32.7/30.8 Pearson figures, the
+0.466/0.389 and 0.818/0.794 aggregates, the GPNMB CAR T story, the 19,881-token vocabulary, and the
+7-of-32 / 20-of-32 separability counts. Do not re-quote them as new.
