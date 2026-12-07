@@ -389,7 +389,7 @@ None of this needs hand-rolling in 2026, and the four stacks a reader is likely 
 
 | Stack | What you turn on | What it covers | What you still own |
 |---|---|---|---|
-| TRL `SFTTrainer` | `SFTConfig(packing=True)`, `assistant_only_loss=True` | Attention segments, position ids, assistant-span labels | Chat template must carry `{% generation %}` / `{% endgeneration %}`; without them there is no assistant span to mask [4] |
+| TRL `SFTTrainer` | `SFTConfig(packing=True)`, `assistant_only_loss=True` | Attention segments, position ids, assistant-span labels | Chat template must carry `{% raw %}{% generation %}{% endraw %}` / `{% raw %}{% endgeneration %}{% endraw %}`; without them there is no assistant span to mask [4] |
 | transformers | `DataCollatorWithFlattening(...)` | Concatenation, `separator_id=-100`, per-sequence `position_ids`, optional `cu_seq_lens` | `position_ids_start` for RoBERTa-like models, and the attention path that consumes `seq_idx` [3] |
 | Axolotl | `sample_packing: true`, `pad_to_sequence_len: true` | Packing, padding to a constant width, varlen metadata | `pad_to_multiple_of` must match what your kernel wants; `fa_varlen_kwargs_in_collator` moves `cu_seq_lens` derivation into the collator to avoid several host-device syncs per layer [6] |
 | NeMo | `packed_sequence=True`, `PackedSequenceSpecs(packed_sequence_size=2048)` | varlen attention via `cu_seq_lens`, so cross-document attention is never computed | Micro batch size must be 1; the global batch has to be reduced by the average number of sequences per pack [5] |
