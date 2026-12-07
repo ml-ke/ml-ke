@@ -4541,3 +4541,87 @@ agriculture slot is crowded by Nov 6 and Nov 25 — differentiate or skip), Neur
 prize (too thin alone). (d) CellGemma anchors now CONSUMED: the 48.9/32.7/30.8 Pearson figures, the
 0.466/0.389 and 0.818/0.794 aggregates, the GPNMB CAR T story, the 19,881-token vocabulary, and the
 7-of-32 / 20-of-32 separability counts. Do not re-quote them as new.
+
+
+## Publishing note — 2026-12-07 (Monday, Lane B tutorial)
+
+**Post.** `_posts/2026-12-07-packed-batch-three-masks.md`, slug `packed-batch-three-masks`, cover
+`assets/blog/cover-packed-batch-three-masks.svg` → `assets/img/cover-packed-batch-three-masks.webp`
+(31,286 bytes, 1200x630 VP8). Cover metaphor: one token rail carrying two documents, with three mask
+panels above it (block-diagonal attention, position numbers restarting at the seam, prompt cells greyed
+out plus one dashed seam cell). No sibling uses a stacked three-panel mask diagram; the Nov 30
+padding-tax cover is the same object seen from the serving side (pad bars vs a packed row), and the
+post's opening paragraph states that difference.
+
+**Lane check.** Dec 5 Lane B, Dec 6 Lane A, so Dec 7 is Lane B by alternation, which also matched the
+"next-session" plan in the Dec 6 note. Not a Tuesday. Slot `packed-batch-three-masks` was free
+(`grep -xF` empty). Grepped `_posts/` for packing/mask/SFT/loss first: the only neighbour is
+`2026-11-30-padding-tax-batch-shape.md`, which covers inference-side batch shape, not the training-side
+mask set, so the angle here is the three masks and the loss denominator, not throughput.
+
+**Technique.** Sequence packing for SFT, taught as three independent masks (attention segments,
+position ids, labels) plus a four-assertion equivalence check. Three runnable blocks, each self-contained
+and numpy-only (`uv run --with=numpy`):
+1. Packing arithmetic on 400 synthetic prompt/completion examples — 0.8% padding vs 45.5%/56.0% for
+   padded batches of 4/16, 44.1% prompt tokens, three denominators (208,896 / 206,916 / 115,886),
+   1.80x cost of dividing by pack slots, per-pack supervised share 16.8-88.7% (5.3x spread).
+2. A one-head attention toy model: masked pack equals the unpacked run at `0.00e+00`; with the segment
+   mask off document B's loss falls 0.2628 nats, 0.888 of B[0]'s attention mass points into A, TV
+   distance 0.3504, argmax flips 8 to 21; the seam target costs 3.2093 nats.
+3. A collator audit harness run against four variants: correct (4/4 PASS), `no_seg` (gap 2.58e-01),
+   `global_pos` (gap 6.79e-02), `seam_labels` (3 seam targets at 3.4716 nats, invisible to per-document
+   loss). The order-invariance assertion is named as the cheapest position-id detector.
+
+**Sources (body-verified).** Krell/Kosec/Perez/Fitzgibbon arXiv:2107.02027 abstract (50% padding claim,
+89% at GLUE-cola/128, 2x BERT phase-2, mathematical equivalence); Kundu et al. arXiv:2407.09105 abstract
+plus HTML body (per-example masking added in transformers 4.44 per abstract, 4.43 per body — the post says
+so); transformers `DataCollatorWithFlattening` docstring + source (`batch["labels"] += [separator_id] +
+labels[1:]`, `separator_id=-100`, per-sequence `position_ids`, `position_ids_start` trap for RoBERTa-like
+models); TRL SFT docs (`packing`, `assistant_only_loss`, `completion_only_loss` default for
+prompt-completion); NeMo packed-sequence docs ((sum s_i)^2 vs sum s_i^2, cu_seq_lens, 10x FLOPs / 6x time,
+micro batch = 1, global batch reduced by sequences per pack); Axolotl config reference (`sample_packing`,
+`pad_to_sequence_len` default true under packing, `pad_to_multiple_of`, `fa_varlen_kwargs_in_collator`).
+
+**Measured.** 3 python blocks, 3 `text` fences, paired inline (the `check-quoted-output.py` script does
+not count `text` fences) — 3/3 stdout byte-identical to the quoted block, md5 stable across repeats
+(`1cf4e46c`, `228990f8`, `5311cdda`). No timing figures printed, so the fences stay re-runnable.
+
+**Verification.** Front matter 0 errors (195 files, 2 pre-existing warnings elsewhere); no `post_url`, no
+`cover:` key, no `.png` path; all four `/posts/` links resolve; prose gate PASS (2,393 checker words, 0
+prose em dashes, 0 title-case headings, 0 emoji); word count 4,032 full / 2,565 code-excluded across six
+fences, against Dec 3 at 2,600 and Dec 5 at 2,729 code-excluded (the full figure is high only because this
+post carries ~1,470 words of fenced code, which is the code-excluded comparison case).
+
+**Build failure and fix (new pitfall).** The first push (`24efaa0`) FAILED the build:
+`Liquid Exception: Unknown tag 'generation' in _posts/2026-12-07-packed-batch-three-masks.md:381`. The
+literal `{% generation %}` sat inside inline code in a markdown TABLE CELL, not a fenced code block, so
+Pitfall #3's fence guidance did not catch it. Fix: wrap each marker in `{% raw %}...{% endraw %}` inside
+the backticks; the page now renders `<code>{% generation %}</code>` with no raw leakage. Static check that
+generalises to any future post: strip `{% raw %}...{% endraw %}` spans, then assert no `{%` or `{{`
+remains anywhere in the file (code fences included — Jekyll runs Liquid over fences too). The skill's
+Pitfall #3 has been extended with this case and with a check of `{%`, not just `{{`.
+
+**Commit / deploy.** `24efaa0` (post + SVG + WebP) → build failed; `43d12da` (raw-tag fix) → run
+47849885498 `completed success` in 1m44s; `https://ml.co.ke/posts/packed-batch-three-masks/` returns 200
+with the title, the 0.8% figure and the 2.58e-01 table line present, and the homepage lists it.
+
+**Corpus-wide finding (not fixed, do not change unilaterally).** `_config.yml` line 12 has an EMPTY
+`timezone:`, so the Actions runner builds in UTC and every post's displayed date is one day EARLIER than
+its filename: this post shows `Dec 6, 2026`, CellGemma shows Dec 5, one-percent-mix shows Dec 4. The
+convention (midnight EAT) is what the corpus does, so nothing is broken by this post; the fix is a single
+`timezone: Africa/Nairobi` line, but it would shift the displayed date of all ~195 posts, so it needs an
+explicit decision rather than a cron-run edit.
+
+**Gap inventory.** Still NO post for **Friday 20 November** or **Saturday 21 November** (unchanged from
+the Dec 6 note).
+
+**Next-session actions.** (a) Tuesday 8 December belongs to the `tuesday-ai-update` cron — do not stage.
+(b) Wednesday 9 December is Lane A; unclaimed Lane A candidates: Sakana Sawara pre-training start (still
+needs a second body-level source), DeepLeaf FAO award (agriculture slot crowded by Nov 6/Nov 25), Neural
+Labs Africa Meta prize (thin). Prefer a fresh non-Western release or deployment over these three.
+(c) Unclaimed Lane B subjects: per-dataset decoder calibration on a foundation model, language-id
+threshold sweeps (`annotation-budget-language-classifier` is adjacent — check overlap first), KV-cache
+eviction policies, checkpoint-selection under noisy eval. (d) Anchors CONSUMED by this post: the Krell
+2021 padding/89% figures, the transformers 4.44/4.43 version conflict, `separator_id=-100`,
+`position_ids_start`, NeMo's (sum s_i)^2 complexity and 10x/6x claims, and all measured numbers above
+(0.8%, 44.1%, 1.80x, 5.3x, 0.888, 0.2628, 2.58e-01, 6.79e-02, 3.4716). Do not re-quote them as new.
