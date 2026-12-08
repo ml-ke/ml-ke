@@ -4625,3 +4625,38 @@ eviction policies, checkpoint-selection under noisy eval. (d) Anchors CONSUMED b
 2021 padding/89% figures, the transformers 4.44/4.43 version conflict, `separator_id=-100`,
 `position_ids_start`, NeMo's (sum s_i)^2 complexity and 10x/6x claims, and all measured numbers above
 (0.8%, 44.1%, 1.80x, 5.3x, 0.888, 0.2628, 2.58e-01, 6.79e-02, 3.4716). Do not re-quote them as new.
+
+---
+
+## Publishing note — Tuesday 8 December 2026 (`tuesday-ai-update` cron)
+
+**Published:** `_posts/2026-12-08-tuesday-ai-update.md` → https://ml.co.ke/posts/tuesday-ai-update/
+(shared permalink, newest file wins; older Tuesday files stay in `_posts/` and remain unreachable at
+their own URLs, as expected). Cover reused: `/assets/img/cover-global-ai-roundup-july-2026.webp`.
+Build `48046568753` was `cancelled`; ATLAS backup `48046788992` (descendant) deployed it. Live permalink
+returns 200 with the title, both categories and the body text.
+
+**Length:** 1,568 naive body words / 1,434 checker words, 0 prose em dashes, 0 title-case headings,
+0 emoji (`check-prose-style.py` PASS). That is +14% on the 1 December sibling (1,374 naive). Accepted
+because the week carried seven regions plus a 250-word encryption Spotlight; if the lane is to come back
+to ~1,375, cut a region bullet or the market-reaction paragraph, not the Spotlight caveats.
+
+**Coverage:** encryption/PQC joint statement + NSA warning (Spotlight), DeepSeek release policy and
+Qwen4-35B-A3B / MiniMax M4 (China), AI Act prohibition 9 live 2 Dec and the Paris eight (Europe),
+Core42 Compass One + Khazna 200MW (MENA), Kenya ODPC AI guidance + stalled AI Bill + funding drop
+(Africa), GigaChat 4 (Russia), Brazil's 2.3bn reais (Latin America), Amazon Ergo + Gemini Live + Anthropic
+India lab (Western). Every figure body-verified via `extract-web-text.py`; Reuters was 401 to curl, so its
+claim is attributed from the TNW body, which quotes the same Bloomberg reporting.
+
+**Anchors now consumed** (do not re-quote as new): the four DeepSeek risk areas and seven-member ethics
+committee, "first half of 2027" migration date, Prince's "post-AI standards" line, the bitcoin 14%/10.9%/
+$52,702 move, prohibition 9's 2 Dec 2026 date, Annex III 2 Dec 2027 and Annex I 2 Aug 2028, the €150bn
+Paris figure, 200MW of Stargate UAE, Kenya's KES 5 million ceiling and 72-hour clock, GigaChat 4's 708bn,
+Brazil's 2.3bn reais, and the $170M→$16M Africa funding drop (also used in the 1 Dec post).
+
+**Known issue unchanged:** `_config.yml` still has an empty `timezone:`, so the post renders as
+`Dec 7, 2026`. Corpus-wide and pending an explicit decision; not touched here.
+
+**Next-session actions.** (a) Wednesday 9 December is Lane A — grep `_posts/` before picking an anchor.
+(b) Tuesday 15 December is owned by this same cron; nothing to stage. (c) If the encryption story develops
+(published methods, an actual algorithm break), it warrants its own post rather than another roundup bullet.
