@@ -1,0 +1,204 @@
+{
+  "generated": "2026-12-09T04:47:22Z",
+  "note": "Curated third-party skills. Provenance per skill in its own SKILL.md footer.",
+  "skills": {
+    "api-design-principles": {
+      "skill_md_sha256": "2fb2b962392d1612c0f4b619568bab4db8d1b1de9bc49f5c46ee9e7c8a87e021"
+    },
+    "architecture-decision-records": {
+      "skill_md_sha256": "396cd83d26062bb0a0f664c6cd9dd4342e3c68371dde771bae1aa8bfbdc48f77"
+    },
+    "architecture-patterns": {
+      "skill_md_sha256": "226fadbf4e0c1e36ff20828708319dce2fad1eabcfad80b5a715febf9233b57c"
+    },
+    "attack-tree-construction": {
+      "skill_md_sha256": "7d006ac63e949830cbd454903765395b791002e21c36d1792c24713cd4c78223"
+    },
+    "auth-implementation-patterns": {
+      "skill_md_sha256": "b3f9e068d5f7ddb513e52376f4216743be550914df1e2bdafb9057155b148652"
+    },
+    "before-you-build": {
+      "skill_md_sha256": "629b5e5e54845dc8580c47ffeb02fcb7e6e6da92c36284d687583f1a88e45fbc"
+    },
+    "competitive-landscape": {
+      "skill_md_sha256": "6881056b58e91cc78325ae2a06615195027751e07da3bb8cf383de19a6626b35"
+    },
+    "context-driven-development": {
+      "skill_md_sha256": "9bbb1859631312bd6255d8ba2947ddca598f9da2dd40b3416b3d554edea0a310"
+    },
+    "data-storytelling": {
+      "skill_md_sha256": "25b8bf9ce416eccc3085acbf43a7441c24a88c5c07811f99ab235e36df00c210"
+    },
+    "deployment-pipeline-design": {
+      "skill_md_sha256": "b829a6a4628d3abe9ccae998e2fc5658d1349e74f0b27240aa8cad24bb401534"
+    },
+    "design-system-patterns": {
+      "skill_md_sha256": "eebf25922ad66128b1252202e93f6ce5c4bb48b1be7ce86075d5ad7acb5bb8df"
+    },
+    "e2e-testing-patterns": {
+      "skill_md_sha256": "81b97a49a08e3235a38e6007522d97ba834441464ea483cb2cfd231e998ec4e7"
+    },
+    "gdpr-data-handling": {
+      "skill_md_sha256": "2f3f01f9f5289fff0ba93e027480984585e70bc909d1ac03bd6e2dd06d9ef916"
+    },
+    "incident-runbook-templates": {
+      "skill_md_sha256": "65ab342adcc0c80908fb28fe9d8dbe7dd8c964df2e41025e45b94245126ee390"
+    },
+    "kpi-dashboard-design": {
+      "skill_md_sha256": "c8ad6a42c557bcb0a4aa9938977effd968c451ca42f8c939f97f376e4d807190"
+    },
+    "market-sizing-analysis": {
+      "skill_md_sha256": "5b50e3bc99c9c8a3b05861d25dbe0e26ba1bf78273848049e79681c992b55321"
+    },
+    "microservices-patterns": {
+      "skill_md_sha256": "5d0f74bf90fb9d991b841f4fadec7dbdf797fe5620af3eea647a7ff51bbfe2d6"
+    },
+    "nextjs-app-router-patterns": {
+      "skill_md_sha256": "402565f6c3056b04e72abdce20e4358108f91c759b2477a855661bcf6e707b1f"
+    },
+    "nodejs-backend-patterns": {
+      "skill_md_sha256": "abe0c342c59a9eb9c25e3e6a033ccc825c22bec94ad1b3be7014821fe215ce33"
+    },
+    "openapi-spec-generation": {
+      "skill_md_sha256": "59df6f1553fa8b0111623602df9d1d8483b5369de891bd7213825ffe14ebd09d"
+    },
+    "postgresql-table-design": {
+      "skill_md_sha256": "cfc1a9f83be2f56679a27599b343ce83fee25948f07139c637e4334c057cf535"
+    },
+    "postmortem-writing": {
+      "skill_md_sha256": "4a80bd8bbc9e76cf4977cdcb25de975e3861a7b009de5411ec464697dfbe33ee"
+    },
+    "secrets-management": {
+      "skill_md_sha256": "e98945f052833f053f6032e362ce2cc8524d44d0de0841097c317296ce48db32"
+    },
+    "security-requirement-extraction": {
+      "skill_md_sha256": "245d265d6bd027e8c1bd6ef354bae5926a04c444b4cb08033acff5a3fa88c7d7"
+    },
+    "slo-implementation": {
+      "skill_md_sha256": "f1ef4539789becc0a069dda12b16f4099ce778dad5729de497b2d54a4913dfa7"
+    },
+    "sql-optimization-patterns": {
+      "skill_md_sha256": "f23d8a8c13108f18a4b1c86a05e96847ab3be7845b996b9c78872424b06f1550"
+    },
+    "startup-financial-modeling": {
+      "skill_md_sha256": "e2ce10ca3dd575f012798c6611903e412713b32fe8f64e9a9cd4ac3453a301b7"
+    },
+    "startup-metrics-framework": {
+      "skill_md_sha256": "eeea0979dc27f08bd748cc7f72de401fd3346f3c554f6d48cc7349ab3182177a"
+    },
+    "stride-analysis-patterns": {
+      "skill_md_sha256": "864e34eab7825eecead87dd74b065f057c166051f524f40abd9858fde749de17"
+    },
+    "threat-mitigation-mapping": {
+      "skill_md_sha256": "23fd622a0f67e8ddefddc6cc4c6e2673c1cebf50daaaa6152c3459086eed0e3c"
+    },
+    "accessibility-compliance": {
+      "skill_md_sha256": "e8b56d921a254910fc735cc578f794a9306be2401fd00290f3b7783d2dde4231"
+    },
+    "brand-landingpage": {
+      "skill_md_sha256": "b87d08e48684764a3c4160000cfcf49e283a361099ff2006ffbc92110d5ad23a"
+    },
+    "employment-contract-templates": {
+      "skill_md_sha256": "b5c76e74a70e21fdd4d602b3a4a06027d6650822d8a13213212c86da91c4259a"
+    },
+    "interaction-design": {
+      "skill_md_sha256": "00071b4ebd99d38dd6ec84c98653117b35b3622c4c10bdc1d12e6c829ebaa001"
+    },
+    "mobile-android-design": {
+      "skill_md_sha256": "e8decfe1aa987585095b1f17e0e8bff739f153ecc9b32efac0b120ec5fc5593f"
+    },
+    "mobile-ios-design": {
+      "skill_md_sha256": "750edc68310e11826e61d753f45702c4dcabff0b745a5a4ae2a0a99451dd49a2"
+    },
+    "on-call-handoff-patterns": {
+      "skill_md_sha256": "cc134d1e64df6c6322155caa020557ece0855c03341e2f6142f3d62520e55cca"
+    },
+    "pci-compliance": {
+      "skill_md_sha256": "1bf3686f5df32464fecfb541a4b0a6b56f2dc33d45745bd1ace5cc288281e340"
+    },
+    "responsive-design": {
+      "skill_md_sha256": "cf0a304ca8d6358c196aad2a1182b31f7e8fdeb129348aa45ff6a9e45ef960df"
+    },
+    "risk-metrics-calculation": {
+      "skill_md_sha256": "1af649db3f6eb57f31ffa6d396e4ba35da4cb7ff5be52bce124eaff8533c1d32"
+    },
+    "screen-reader-testing": {
+      "skill_md_sha256": "1f75fbff84485fec72097028db0b9f999df70d71e772de42188512031224afdc"
+    },
+    "social-publishing": {
+      "skill_md_sha256": "378b7c6813d4cd436643925def43fc2c25b6629d104a280427d40a3114a43a93"
+    },
+    "tailwind-design-system": {
+      "skill_md_sha256": "64dc4b2de28dbe4b00b7e9e9f236c5fb0254197b53e3ea54360e3264ca314e2a"
+    },
+    "team-communication-protocols": {
+      "skill_md_sha256": "c0aea8ddc99280006c388033afd659f550bd8652a253293f3bbd4985f9edfb2e"
+    },
+    "visual-design-foundations": {
+      "skill_md_sha256": "13eed319b2cb59760598956fae49a689eb3b36fd06f56e2734681b96ce899ca0"
+    },
+    "wcag-audit-patterns": {
+      "skill_md_sha256": "e76a4788b8d33700e0a20998aa53dc638ee310d1f33d25bd67cfa14c71e4c504"
+    },
+    "web-component-design": {
+      "skill_md_sha256": "5745b6a017a6d6338e1f74282963c78b8423e3e96c8988b8d318e4beac804cf5"
+    },
+    "ab-testing": {
+      "skill_md_sha256": "a005b6ace34f2a82acb0fe9e7f65b02a78fb1ebe588b6ff247865a86ff8d989e"
+    },
+    "analytics": {
+      "skill_md_sha256": "f3ba50f9c6ee55be89554c8c36daf42a713e69868b1b5b07ad198c12a500149f"
+    },
+    "attribution": {
+      "skill_md_sha256": "33a51233d84a94465c2fc4d59a1a0ad59069c28a2b7ddee85fad3e6733d5d177"
+    },
+    "churn-prevention": {
+      "skill_md_sha256": "e49fe1614afefc78d981290819f4b428c78f1a8890deda3031c5babb29a20205"
+    },
+    "content-strategy": {
+      "skill_md_sha256": "535bf50f59b8cec34c500df15e3d6023f476fbe1cabf604599d51dd6cca3dbc7"
+    },
+    "copywriting": {
+      "skill_md_sha256": "45bcd736b8434f3538a9b9f974b908266d96e400b20fcbe49ad9372073975fd2"
+    },
+    "cro": {
+      "skill_md_sha256": "fec1bc70b079928bc365d5e9955d9f1aefba707b15ac411ef765a0e70dda1743"
+    },
+    "customer-research": {
+      "skill_md_sha256": "5cf8fa71a8b920549970a7ceb247781f0c37eaa228e0c161b757fda33d294036"
+    },
+    "emails": {
+      "skill_md_sha256": "c00ea403994d06bf12a0a9fafbd62a2cc5916d248a850b4786ff1b137fcb16ce"
+    },
+    "launch": {
+      "skill_md_sha256": "ef5d06fce6a5dc5404c81463282b691ecb02ba401a64c18be22b606046695870"
+    },
+    "marketing-plan": {
+      "skill_md_sha256": "68142a10f2a8be08884544128c704c03d93c0c68f656e84747ac38ee9e716a2a"
+    },
+    "marketing-psychology": {
+      "skill_md_sha256": "64a2481896bc9f2ec1e76b9cf51f2594f32bd81cec04a79eaa5a2e8711825258"
+    },
+    "onboarding": {
+      "skill_md_sha256": "a2eaf7bc3855d8640107db3a726dc0f5db3b920fbf0e30125688c71ad6133198"
+    },
+    "revops": {
+      "skill_md_sha256": "3f505f2be0bb6f508f253bd01943097d25ead2a51422fdcdaa61d0aa9e0d228c"
+    },
+    "sales-enablement": {
+      "skill_md_sha256": "78c609b84cb28e9b88d6611a5e62eac7741a26b1b1f27a11aebfb45ef239ae6d"
+    },
+    "schema": {
+      "skill_md_sha256": "ec95f9efd38f754f960bcfc15a01c33a687c9e13a4dfbd7fa0184581d2ebcd94"
+    },
+    "seo-audit": {
+      "skill_md_sha256": "585015fb8485363efb78fe334ad87608462be4dfcde1116baa4dce766f6b1962"
+    },
+    "site-architecture": {
+      "skill_md_sha256": "907e81d38c3de6a69c603917b28d5e4501e07d52398e24cf418a320ec72d9228"
+    },
+    "avoid-ai-writing": {
+      "skill_md_sha256": "d3d947f058311a60bb0bc21d5b23c833f0b4d7146724c6eea2e5faaf7b929d92"
+    }
+  }
+}

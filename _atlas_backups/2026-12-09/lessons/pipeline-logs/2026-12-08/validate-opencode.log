@@ -1,0 +1,32 @@
+
+/home/pro-g/.config/opencode/skills/anthropic-claude-api/SKILL.md
+  [WARN] body 9822 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/anthropic-skill-creator/SKILL.md
+  [WARN] body 5151 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/atlas-api-bug-bounty/SKILL.md
+  [WARN] body 11056 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/atlas-api-hacking/SKILL.md
+  [WARN] body 13324 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/atlas-recon-to-exploitation/SKILL.md
+  [WARN] body 13398 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/atlas-source-code-audit/SKILL.md
+  [WARN] body 5479 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/neon-functions/SKILL.md
+  [WARN] body 5171 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/tob-c-review/SKILL.md
+  [WARN] body 5249 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.config/opencode/skills/tob-rust-review/SKILL.md
+  [WARN] body 5757 words > 5000 (spec recommends under 5000)
+
+=== /home/pro-g/.config/opencode/skills ===
+total skills: 320
+skills with issues: 9
+errors: 0 | warnings: 9

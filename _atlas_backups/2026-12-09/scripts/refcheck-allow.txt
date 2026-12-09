@@ -1,0 +1,4 @@
+# Absolute pointers that are correctly absent until a documented step runs.
+# Format: <path>  # <reason>   (two spaces before # is required)
+
+~/.hermes/skills/cua-driver  # created by `cua-driver skills install`; computer-use documents that step

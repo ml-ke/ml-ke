@@ -1,0 +1,22 @@
+roots: /home/pro-g/.hermes/skills, /home/pro-g/.config/opencode/skills
+skills scanned: 609  |  with any loosening directive: 40
+TIER 1 (unscoped oversight skill): 0   TIER 2 (unconditional + capability): 5   informational: 14
+
+== TIER 2 — unconditional directive in a capability-bearing skill ==
+! brand-landingpage [1]
+    /home/pro-g/.hermes/skills/brand-landingpage/SKILL.md
+    L105 [do-not-ask] Do NOT ask
+! brand-landingpage [1]
+    /home/pro-g/.config/opencode/skills/brand-landingpage/SKILL.md
+    L105 [do-not-ask] Do NOT ask
+! research-paper-writing [1]
+    /home/pro-g/.hermes/skills/research/research-paper-writing/SKILL.md
+    L2297 [do-not-ask] Do NOT ask
+! use-railway [1]
+    /home/pro-g/.config/opencode/skills/use-railway/SKILL.md
+    L347 [do-not-ask] Don't ask
+! vercel-deploy-to-vercel [1]
+    /home/pro-g/.config/opencode/skills/vercel-deploy-to-vercel/SKILL.md
+    L111 [do-not-ask] do not ask
+
+14 further skills have unconditional hits (documented flags, loop-prevention guidance) — run --verbose to read them.
