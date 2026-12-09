@@ -4660,3 +4660,78 @@ Brazil's 2.3bn reais, and the $170M→$16M Africa funding drop (also used in the
 **Next-session actions.** (a) Wednesday 9 December is Lane A — grep `_posts/` before picking an anchor.
 (b) Tuesday 15 December is owned by this same cron; nothing to stage. (c) If the encryption story develops
 (published methods, an actual algorithm break), it warrants its own post rather than another roundup bullet.
+
+---
+
+## Publishing note — Wednesday 9 December 2026 (Lane A, positive research story)
+
+**Post.** `_posts/2026-12-09-nine-fourths-matrix-exponent.md`, slug `nine-fourths-matrix-exponent`, live at
+https://ml.co.ke/posts/nine-fourths-matrix-exponent/ (canonical slug, no collision). Cover
+`assets/blog/cover-nine-fourths-matrix-exponent.svg` -> `assets/img/cover-nine-fourths-matrix-exponent.webp`
+(24,922 bytes, 1200x630 VP8). Metaphor: the multiplication-tensor grid on the left (indices i, j, k with
+the red product entry), a dashed tripod whose three unit arms share one label `l` at rate 8/3, and the
+exponent axis on the right with 3.000 / 2.807 / 2.371055 and a red 2.25 floor. Label dump before design
+showed no sibling cover with 9/4, omega, tripod or an exponent axis; the Nov 30 padding-tax cover is the
+nearest neighbour (tensor widths) and the post's opening paragraph is about kernels, not the tripod.
+
+**Lane check.** Dec 6 Lane A, Dec 7 Lane B, Dec 8 Tuesday (roundup cron), so Dec 9 is Lane A by
+alternation and matches the Dec 7 note's plan. Not a Tuesday. `.scheduled/` empty, so no legacy file.
+Anchor came from the Dec 7 note's "prefer a fresh non-Western release or deployment" caveat being
+overridden by a stronger technical story: the 24 Nov OpenAI preprint was the most substantive,
+best-documented positive item in the 21-day window, and it is the first post in the corpus on algebraic
+complexity (grep for Strassen/matrix-multiplication returned only optimisation-around-matmul posts).
+
+**Story.** OpenAI preprint, 24 November 2026, 111 pages: `omega_F = 9/4` over every field in formal
+arithmetic circuits, with a lower bound of `ceil(n^(9/4)/2)` multiplication or division gates. Upper bound
+was OpenAI's 2 October preprint (over C) plus Amanov-van den Berg-Zuiddam (every field, after Lu). New
+material is the lower bound, proved by showing that a strict saving below 9/4 compresses tensor powers
+enough to violate Theorem 2.2, a volume lower bound for testing t independent lists for duplicates. The
+first superlinear circuit lower bound for a non-trivial problem was noticed by Or Zamir (Tel Aviv) and Ryan
+Williams (MIT), not by the authors; New Scientist 4 Dec carried the story, OpenAI did not comment, Dan
+Roberts posted "we knew" on X.
+
+**Sources (body-verified).** Preprint PDF downloaded and `pdftotext -layout` read (abstract, sections
+1.1-1.5, 2.1-2.3, references 5/11/35/36/39/41-45/50/53, sigma < 1/2 on p.14). New Scientist article via
+`extract-web-text.py` (quotes from Williams and Zamir, byline Matthew Sparkes, 4 Dec, modified 7 Dec).
+arXiv:2611.09716 abs page (Dogan-Lysikov-Sakabe-Walter exposition, submitted 6 Nov, upper bound only).
+Repository: `CONTENTS.md` (736 manuscripts, 376 result families), `lean/ComparatorChallenges/MatrixExponent.lean`
+(gates constant/input/add/sub/mul, cost 1, no division gate, three `sorry`-stubbed theorems = the challenge),
+`lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean` (solution, no `sorry`, proves from imported lemmas),
+`ComparatorChallenges/MatrixExponent.json` (permitted axioms) and `README.md` (comparator command). dev.to
+audit of 25 Nov cited for the negative finding (no named expert review, no word-RAM answer) with explicit
+attribution.
+
+**Measured.** 2 python blocks, 2 `text` fences; stdout byte-identical to the quoted blocks, 2/2, and md5
+stable across repeat runs (`7ccfc816`, `10fa6284`). `verify-post-code.py` OK. No timing figures printed.
+Key numbers quoted in prose all come from the paper (9/4, n^(9/4)/2, 2.371055, 2.258, max{ab,bc,ca,(abc)^(3/4)},
+alpha in [1/2,2/3], 2.5n^2-3n, 3n^2-o(n^2), 2n^2-ceil(log2 n)-1) or from the demo (40, 82, 5, 23, 11586, 512/19683/262144).
+
+**Word count.** 4,000 full / 3,354 code-excluded across 2 runnable blocks, against Dec 2 at 3,359/3,073,
+Dec 4 at 3,417/2,609 and Dec 6 at 3,607/2,744. That is +11% full on the top sibling and +6% code-excluded,
+accepted because the post carries three tables and two demos and every paragraph does work; trimmed ~200
+words from the first draft. Prose gate PASS (3,160 checker words, 0 prose em dashes, 0 title-case headings,
+0 emoji). Front matter 0 errors (197 files, 2 pre-existing warnings elsewhere); no `post_url`, no `cover:`
+key, no `.png` path; all four `/posts/` links resolve; no `{%` or `{{` outside `{% raw %}` spans.
+
+**Commit / deploy.** `55868f2` (post + SVG + WebP), run 48289257917 `completed success` in 2m12s;
+permalink returns 200 with title, both categories, the 9/4 and 2.371055 strings, and the cover WebP 200;
+homepage lists the slug. This note is a second commit.
+
+**Anchors now consumed** (do not re-quote as new): 9/4 and n^(9/4)/2, the 2 October upper bound, 2.371055,
+2.258, sigma < 1/2, the tripod ratio 6/(8/3), 736 manuscripts / 376 families, Blaser 2.5n^2-3n, Landsberg
+3n^2, Landsberg-Michalek 2n^2-ceil(log2 n)-1, crossovers 40/82, ceil values 5/23/11586, (abc)^(3/4) rows,
+the Williams "black hole" quote, the Zamir 1%->5% quote, Roberts' "we knew", and the Lean cost-model mismatch.
+
+**Known issue unchanged.** `_config.yml` has an empty `timezone:`, so this post renders as `Dec 8, 2026`.
+Corpus-wide, pending an explicit decision; not touched here.
+
+**Gap inventory.** Still NO post for Friday 20 November or Saturday 21 November (unchanged since the Dec 6 note).
+
+**Next-session actions.** (a) Thursday 10 December is Lane B: unclaimed tutorial subjects are per-dataset
+decoder calibration on a foundation model, language-id threshold sweeps (check overlap with
+`annotation-budget-language-classifier`), KV-cache eviction policies, checkpoint selection under noisy eval.
+(b) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage. (c) Two backfills (20/21 Nov) remain
+owed. (d) The OpenAI Math Release series is now a lane of its own: the same reference list cites an ETH-is-false
+paper (25 Oct), circuit lower bounds for Hamiltonian cycle and the permanent (24 Nov) and Euclidean geometry in
+the asymptotic spectrum (24 Nov). Any of those could carry a future Lane A post, but each needs body-level
+verification from its own PDF and a check of whether its Lean challenge differs from its prose.
