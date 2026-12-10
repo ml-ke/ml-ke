@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.62" cy="0.42" r="0.55">
+      <stop offset="0%" stop-color="#6bcf7f" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6bcf7f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M0 480H1200M0 540H1200"/>
+    <path d="M60 0V630M120 0V630M180 0V630M240 0V630M300 0V630M360 0V630M420 0V630M480 0V630M540 0V630M600 0V630M660 0V630M720 0V630M780 0V630M840 0V630M900 0V630M960 0V630M1020 0V630M1080 0V630M1140 0V630"/>
+  </g>
+
+  <text x="60" y="82" font-family="Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#e6edf3">A Sandbox Before the Ward</text>
+  <text x="60" y="120" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#8b98a5">Kenya's health AI testbed, and the audit it needs first</text>
+
+  <rect x="60" y="196" width="150" height="300" rx="18" fill="#111827" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="74" y="212" width="122" height="256" rx="8" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+  <rect x="86" y="236" width="98" height="26" rx="8" fill="#00d2ff" opacity="0.22"/>
+  <rect x="86" y="274" width="80" height="26" rx="8" fill="#00d2ff" opacity="0.16"/>
+  <rect x="86" y="312" width="98" height="26" rx="8" fill="#ff6b6b" opacity="0.30"/>
+  <rect x="86" y="350" width="72" height="26" rx="8" fill="#00d2ff" opacity="0.16"/>
+  <rect x="86" y="388" width="98" height="26" rx="8" fill="#00d2ff" opacity="0.20"/>
+  <rect x="86" y="426" width="62" height="26" rx="8" fill="#00d2ff" opacity="0.14"/>
+  <text x="135" y="524" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#8b98a5">10,000 queries</text>
+  <text x="135" y="544" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#8b98a5">a day</text>
+
+  <path d="M216 340H282" stroke="#6bcf7f" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M274 334L284 340L274 346" fill="none" stroke="#6bcf7f" stroke-width="2"/>
+
+  <rect x="292" y="176" width="420" height="340" rx="16" fill="none" stroke="#6bcf7f" stroke-width="2" stroke-dasharray="9 7"/>
+  <text x="312" y="204" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.5" fill="#6bcf7f">KENYA HEALTH AI SANDBOX</text>
+
+  <g>
+    <circle cx="392" cy="286" r="46" fill="none" stroke="#1f2937" stroke-width="8"/>
+    <path d="M392 240A46 46 0 0 1 428 310" fill="none" stroke="#ffd93d" stroke-width="8" stroke-linecap="round"/>
+    <text x="392" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#e6edf3">2%</text>
+    <text x="392" y="356" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">assumed</text>
+    <text x="392" y="374" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">miss rate</text>
+  </g>
+
+  <g>
+    <circle cx="512" cy="286" r="46" fill="none" stroke="#1f2937" stroke-width="8"/>
+    <path d="M512 240A46 46 0 0 1 545 322" fill="none" stroke="#00d2ff" stroke-width="8" stroke-linecap="round"/>
+    <text x="512" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#e6edf3">95%</text>
+    <text x="512" y="356" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">interval,</text>
+    <text x="512" y="374" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">not a point</text>
+  </g>
+
+  <g>
+    <circle cx="632" cy="286" r="46" fill="none" stroke="#1f2937" stroke-width="8"/>
+    <path d="M632 240A46 46 0 0 1 660 322" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round"/>
+    <text x="632" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#e6edf3">149</text>
+    <text x="632" y="356" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">danger signs</text>
+    <text x="632" y="374" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">needed</text>
+  </g>
+
+  <rect x="312" y="404" width="380" height="86" rx="10" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="330" y="432" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">audit the danger-sign stratum, not a random slice</text>
+  <text x="330" y="458" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6bcf7f">500 random: 25 signs, 60% read as zero misses</text>
+  <text x="330" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ff6b6b">3 of 60 flagged: 1.7% to 13.7%</text>
+
+  <path d="M722 340H788" stroke="#6bcf7f" stroke-width="2"/>
+  <path d="M780 334L790 340L780 346" fill="none" stroke="#6bcf7f" stroke-width="2"/>
+  <text x="755" y="326" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8b98a5">gate</text>
+
+  <g>
+    <rect x="806" y="236" width="140" height="150" rx="6" fill="#111827" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="864" y="252" width="24" height="72" rx="3" fill="#6bcf7f" opacity="0.85"/>
+    <rect x="840" y="276" width="72" height="24" rx="3" fill="#6bcf7f" opacity="0.85"/>
+    <rect x="826" y="340" width="100" height="30" rx="4" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+    <text x="876" y="360" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8b98a5">county roll-out</text>
+  </g>
+  <text x="876" y="414" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b98a5">wider adoption</text>
+
+  <rect x="966" y="196" width="174" height="180" rx="12" fill="#111827" stroke="#30363d" stroke-width="1.5"/>
+  <text x="984" y="224" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2" fill="#00d2ff">THE STAKES</text>
+  <text x="984" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#e6edf3">355</text>
+  <text x="984" y="278" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8b98a5">deaths per 100,000</text>
+  <line x1="984" y1="294" x2="1122" y2="294" stroke="#1f2937" stroke-width="1"/>
+  <text x="984" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#e6edf3">30,400</text>
+  <text x="984" y="340" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8b98a5">stillbirths a year</text>
+  <text x="984" y="362" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#ffd93d">40% intrapartum</text>
+
+  <line x1="60" y1="466" x2="1122" y2="466" stroke="#30363d" stroke-width="2" opacity="0"/>
+  <line x1="60" y1="536" x2="700" y2="536" stroke="#30363d" stroke-width="2"/>
+  <g stroke="#30363d" stroke-width="1">
+    <path d="M60 530V542M188 530V542M316 530V542M444 530V542M572 530V542M700 530V542"/>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6e7b8b">
+    <text x="60" y="560">0</text>
+    <text x="188" y="560">745</text>
+    <text x="316" y="560">1,490</text>
+    <text x="444" y="560">2,235</text>
+    <text x="572" y="560">2,980</text>
+    <text x="700" y="560">3,725</text>
+  </g>
+  <path d="M316 512H572" stroke="#a78bfa" stroke-width="2" opacity="0.7"/>
+  <path d="M316 506V518M572 506V518" stroke="#a78bfa" stroke-width="2" opacity="0.7"/>
+  <text x="316" y="500" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#a78bfa">1,490 to 2,980 messages per audit at 10% to 5% prevalence</text>
+
+  <text x="60" y="600" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#8b98a5">A testbed is a sampling decision before it is a model decision</text>
+  <text x="1140" y="604" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#6b7b8d">ml-ke.github.io</text>
+</svg>
