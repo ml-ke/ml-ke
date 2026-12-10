@@ -4735,3 +4735,66 @@ owed. (d) The OpenAI Math Release series is now a lane of its own: the same refe
 paper (25 Oct), circuit lower bounds for Hamiltonian cycle and the permanent (24 Nov) and Euclidean geometry in
 the asymptotic spectrum (24 Nov). Any of those could carry a future Lane A post, but each needs body-level
 verification from its own PDF and a check of whether its Lean challenge differs from its prose.
+
+## Publishing note — 2026-12-10 (Thursday, Lane A)
+
+**Post.** `_posts/2026-12-10-kenya-health-ai-sandbox-audit.md`, "A Sandbox Before the Ward: Kenya's
+Health AI Testbed and the Audit It Needs". Cover `assets/blog/cover-kenya-health-ai-sandbox-audit.svg`
+→ `assets/img/cover-kenya-health-ai-sandbox-audit.webp` (35 KB, 1200x630, ffmpeg render verified).
+Lane A, chosen because the last three days ran B on 5, 7 and 9 December (A last used 6 December).
+`.scheduled/` was empty, so this is a direct-to-`_posts/` day with today's date at `00:00:00 +0300`.
+
+**Story.** On 3 December 2026 PS for Medical Services Dr Ouma Oluga met a Google DeepMind delegation
+(Catherine Pollard, Director of Impact; Pascal Mwele, Google Cloud) and discussed a proposed **Kenya
+Health AI Sandbox** to test and evaluate AI before wider adoption, with four priority areas: maternal
+and newborn health, clinical decision support, disease surveillance, commodity supply chain. Primary
+source is the MoH notice (posted 5 Dec). The angle is deliberately not "DeepMind in Kenya": it is the
+evaluation design, because a sandbox is a sampling decision before it is a model decision.
+
+**Sources body-verified.** health.go.ke (primary, full readout); KBC 3 Dec (Christine Muchira); Radio
+Kaya 3 Dec (Athuman Luchi, carries the "before wider adoption" wording); The Star 7 Dec (Eunice
+Magwambo: PROMPTS operating numbers, MMR 355/100k, 30,400 stillbirths, 15/1,000, >40% intrapartum);
+Kenyans.co.ke 25 Aug (DHA seven tenders, Taifa Care RMNCAH platform, FHIR audit requirement); PLOS
+Medicine PMC11835334 (PROMPTS cluster RCT, re-read this run); npj Digital Medicine s41746-026-03111-5
+(249 physicians, Kenya +18pp, published 9 Sep — used only with its own caveats); ict.go.ke (AI Strategy
+2025-2030); ODPC Guidance Note on Processing of Health Data (purpose limitation, DPIA threshold); OECD.AI
+(CA Kenya regulatory sandbox).
+
+**Rejected candidates, to save a future session the search.** Tanzania DR screening Lancet RCT (already
+the Oct 15 post); Accra Applied AI Lab Demo Day 9 Dec (the Nov 13 post already covers that cohort);
+Nature subseasonal forecast / probabilistic bias correction (published Oct, outside the 21-day window);
+npj multi-country physician RCT (9 Sep, outside the window, used as supporting evidence only);
+AIRF pan-African AI education (9-13 Nov, outside the window); Orange Wolof models (Nov 22 post);
+UTA/SITAS-IL $40M ag consortium 9 Dec (verifiable but a US-university announcement).
+
+**Measured.** 2 python blocks, 2 `text` fences; stdout byte-identical to the quoted blocks, 2/2
+(md5 stable on repeat runs). `verify-post-code.py` OK. No timing figures printed. A second one-off
+calculation outside the post: two-proportion sample size for a 15.0 → 13.5 per 1,000 stillbirth rate at
+80% power, two-sided 5% = 98,001 births per arm (quoted as "about 98,000"). Prose gate PASS (3,089
+checker words, 0 prose em dashes, 0 title-case headings, 0 emoji). Front matter 0 errors (198 files,
+2 pre-existing warnings elsewhere); no `post_url`, no `cover:`, no `.png` path; all four `/posts/` links
+resolve; no `{%` or `{{` outside raw spans.
+
+**Word count.** 3,853 full / 3,379 code-excluded across 2 runnable blocks, against Dec 5 at 3,499,
+Dec 6 at 3,607, Dec 7 at 4,040 and Dec 9 at 3,999. In band, no trimming needed.
+
+**Commit / deploy.** `85ac8e6` (post + SVG + WebP). Build pending at note-writing time; permalink check
+follows in the report.
+
+**Anchors consumed** (do not re-quote as new): the 3 Dec MoH-DeepMind meeting and its four priority
+areas; the seven DHA tenders of 25 Aug; PROMPTS ITT indices (0.06-0.09 SD across five domains, danger
+sign care seeking p=0.096); 3M mothers, KSh 96 per enrollee, 10,000 queries/day, 90% self-reported care
+receipt; MMR 355/100k, ~5,000 deaths a year, 30,400 stillbirths, 15/1,000, >40% intrapartum; the 249-
+physician Kenya +18pp result as a *controlled-condition* figure; 149 danger signs / 1,490-7,450 audited
+messages / 1.7%-13.7% Wilson interval; 98,000 births per arm.
+
+**Gap inventory.** Still NO post for Friday 20 November or Saturday 21 November (unchanged since the
+Dec 6 note).
+
+**Next-session actions.** (a) Friday 11 December is Lane A by rotation? No — the last three runs were
+B on 5/7/9 and A on 10, so 11 December should be Lane B: unclaimed tutorial subjects are per-dataset
+decoder calibration on a foundation model, language-id threshold sweeps (check overlap with
+`annotation-budget-language-classifier`), KV-cache eviction policies, checkpoint selection under noisy
+eval. (b) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage. (c) Two backfills (20/21 Nov)
+remain owed. (d) The Kenya sandbox is a live thread: if a protocol, budget or MoU is published, that is a
+follow-up Lane A post with the same measurement frame, not a re-description of the meeting.
