@@ -4798,3 +4798,58 @@ decoder calibration on a foundation model, language-id threshold sweeps (check o
 eval. (b) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage. (c) Two backfills (20/21 Nov)
 remain owed. (d) The Kenya sandbox is a live thread: if a protocol, budget or MoU is published, that is a
 follow-up Lane A post with the same measurement frame, not a re-description of the meeting.
+
+## Publishing note — 2026-12-11 (Friday, Lane B tutorial)
+
+**Post.** `_posts/2026-12-11-best-checkpoint-not-highest-score.md`, slug
+`best-checkpoint-not-highest-score`, title "The Best Checkpoint Is Not the Highest Score". Cover
+`assets/blog/cover-best-checkpoint-not-highest-score.svg` → `assets/img/cover-best-checkpoint-not-highest-score.webp`
+(25 KB, 1200x630, from `tools/gen_cover_checkpoint_1211.py`). `.scheduled/` was empty, so the
+self-contained lane ran; nothing was orphaned.
+
+**Lane B — technique.** Selection bias when a training script keeps the checkpoint with the highest eval
+score. Two numpy-only simulations: 2,000 runs of five selection rules over 16 checkpoints on a 300-item
+eval set, then a 3x3 sweep of eval size × candidate count. Differentiated from `paired-eval-significance`
+(Oct 21, gating a two-system comparison) in the intro: this is one model across many checkpoints, and the
+cost is split into regret (what you ship) and exaggeration (what you report).
+
+**Measured anchors** (reproduced from the published blocks, deterministic md5):
+
+- naive argmax over 16 checkpoints: 0.50 pp regret, +2.31 pp reported-true, correct 20.8%; one-SE
+  earliest: 1.10 pp regret, 8.5%, 2.41 epochs early; two eval passes: 0.37 / +1.53 / 24.1%; split-half:
+  0.72 regret but +0.01 reported-true; top-3 plus a fresh 4n set: 0.29 / +0.58 / 28.0%.
+- Sweep (300 runs per cell): exaggeration 4.40 pp (100 items, 16 checkpoints) down to 1.07 pp (1,000
+  items, 16 checkpoints); 1 SE at p=0.835 is 3.71 / 2.14 / 1.17 pp for 100 / 300 / 1,000 items; paired
+  1 SE between adjacent epochs 2.38 pp against 3.03 pp unpaired.
+- One-off arithmetic outside the blocks: E[max of 16 iid normals] = 1.768 (40,000 draws); n = 10,586 for
+  a 1 pp gap at 95% with two independent samples.
+- Worked example (worst of 2,000 runs): epoch 4 at 0.860 observed against 0.795 true; 1-SE window of nine
+  candidates; confirmation at n=3,000 picks epoch 10 at 0.851 (95% CI 0.837-0.863), true 0.835.
+
+**Verification.** 3 python blocks, 3 `text` fences; stdout byte-identical to the quoted blocks, 3/3 via
+the inline pairing check (the fences are tagged `text`, so `check-quoted-output.py` reports "0
+quoted-output blocks"). md5 stable across repeat runs; no timing figures printed. `verify-post-code.py`
+OK. Prose gate PASS (2,690 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji). Front
+matter 0 errors (199 files, 2 pre-existing warnings elsewhere); no `post_url`, no `cover:`, no `.png`
+path; all four `/posts/` links resolve.
+
+**Word count.** 4,117 full / 2,968 code-excluded across 3 runnable blocks, against Dec 5 at 3,499, Dec 6
+at 3,607, Dec 7 at 4,040, Dec 9 at 3,999 and Dec 10 at 3,853. 1.9% over the full-body top of that range
+and inside it on the code-excluded measure; accepted under the citation-dense precedent.
+
+**Sources** (body-level): Cawley & Talbot, JMLR 11:2079; Varma & Simon, BMC Bioinformatics 7:91 (null-set
+demonstration, 18.5% / 38%); glmnet `cv.glmnet` (`lambda.1se`); Brown, Cai & DasGupta, Statist. Sci.
+16(2):101; Recht et al., arXiv:1902.10811 (3%-15% CIFAR, 11%-14% ImageNet); Dodge et al., arXiv:1909.03004;
+HF Transformers `TrainingArguments` (`load_best_model_at_end`, `metric_for_best_model` default `loss`).
+
+**Commit / deploy.** `cb5bc25` (post + SVG + WebP + generator). Build queued at note-writing time;
+permalink check follows in the report.
+
+**Gap inventory.** `.scheduled/` is empty and has been since 17 Sep. Still NO post for Friday 20 or
+Saturday 21 November.
+
+**Next-session actions.** (a) Saturday 12 December is Lane A: a positive story inside the 21-day window,
+grep `_posts/` before choosing. (b) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage.
+(c) The two November backfills are still owed. (d) Remaining unclaimed tutorial subjects: per-dataset
+decoder calibration, language-id threshold sweeps (check `annotation-budget-language-classifier`),
+KV-cache eviction policies, checkpoint averaging/EMA as a variance reducer.
