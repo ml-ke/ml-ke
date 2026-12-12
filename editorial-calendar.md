@@ -4853,3 +4853,69 @@ grep `_posts/` before choosing. (b) Tuesday 15 December belongs to `tuesday-ai-u
 (c) The two November backfills are still owed. (d) Remaining unclaimed tutorial subjects: per-dataset
 decoder calibration, language-id threshold sweeps (check `annotation-budget-language-classifier`),
 KV-cache eviction policies, checkpoint averaging/EMA as a variance reducer.
+
+## Publishing note — 2026-12-12 (Saturday, Lane A story)
+
+**Post.** `_posts/2026-12-12-terrabase-protein-catalogues.md`, slug `terrabase-protein-catalogues`,
+title "Half a Percent of the Headline: What Mandrake's TerraBase Actually Ships". Cover
+`assets/blog/cover-terrabase-protein-catalogues.svg` → `assets/img/cover-terrabase-protein-catalogues.webp`
+(30 KB, 1200x630, from `tools/gen_cover_terrabase_1212.py`). `.scheduled/` was empty, so the
+self-contained lane ran; nothing was orphaned.
+
+**Lane A — story.** Mandrake Bio (Bengaluru) released four protein-family catalogues from its TerraBase
+database on Hugging Face under CC BY 4.0 on 10 December 2026: Cas9, recombinases (tyrosine + large
+serine), reverse transcriptases, cytochrome P450s. Asia/India, open data for builders, no incident
+material. Differentiated from `crop-model-seven-countries` (Nov 6, a shared agri model crossing borders)
+by reading the download itself rather than a deployment claim.
+
+**Why this one.** Candidate scan first surfaced Neural Labs Africa's Meta Startup-of-the-Year win
+(Istanbul, 4 Dec) and DeepLeaf's FAO Innovation Award (3 Dec) — both already covered on 25 Oct and
+6 Nov respectively, so both were rejected as repeat coverage before writing. The TerraBase release had
+no prior mention and ships an artifact that can be measured.
+
+**Measured anchors** (all reproduced from the published blocks; md5 stable across runs):
+
+- Released total 5,450,466 proteins, 0.494% of the 1,102,877,376 representative records in the company
+  blog; 1.467 GB compressed across four `.jsonl.gz` files; 269.1 bytes per record; full set extrapolates
+  to 296.8 GB. Family sizes: P450 3,052,712 / TSR 1,675,181 / LSR 283,214 / Cas9 227,539 / RT 211,820.
+- Cluster ladders (published): 30% clusters 1,935 Cas9, 9,565 RT, 39,901 TSR, 3,365 LSR, 46,206 P450
+  (P450 over the 2,414,704 heme-intact records). Sum 100,972 lineages over 4,812,458 ladder records =
+  47.7 rows per lineage; Cas9 alone 117.6 rows per lineage, RT 22.1.
+- Cas9 file audit: 227,539 records, all distinct; RuvC-I motif 132,906 (58.41%); GLDIG+GLDLG 77.4% of
+  calls; motif-absent subset p10 874 / p90 1,714 against motif-present 1,047 / 1,483; tier Q 132,677;
+  `metadata.domain` present for only 31,886 (14.0%) because the ENA metagenome side omits it.
+- RT file audit: 211,820 records, all distinct; mean/median length 462.0/431; motif C 182,743 (86.3%);
+  12,370 at or above 800 aa; tier Q/B 178,541/33,279; domain complete (bacteria 184,353, Virus 25,758,
+  archaea 1,454, Provirus 255); 262.6 bytes per record.
+- Card comparisons quoted as published: Cas9 ≥800 aa 226,873 vs CRISPR-Cas Atlas 86,629 (2.62x), 30%
+  1,883 vs 350 (5.38x); viral RT 0.71x at 90% and 0.73x at 85% against Zheng 2025; P450 heme-intact
+  16.1x against P450Atlas's 149,994; proMGE totals declared non-comparable (5 families vs 2).
+- Company-only claims, labelled as such: 500,052-record sample with 59.4% no UniRef50 match / 81.7% no
+  UniRef90 match; 4.9x / 3.9x / 4.7x at 100/90/50% identity; TOI's 192-candidate recombinase generation
+  test at 48 vs 6 computational passes, with lab validation pending.
+
+**Verification.** 3 python blocks, 3 `text` fences; stdout byte-identical to the quoted blocks, 3/3 via
+the inline pairing check (fences tagged `text`, so `check-quoted-output.py` would report 0 pairs).
+`verify-post-code.py` OK. Prose gate PASS (2,574 checker words, 1 prose em dash, 0 title-case headings,
+0 emoji). Front matter 200 files / 0 errors (2 pre-existing warnings elsewhere). No `post_url`, no
+`cover:`, no `.png` path; all five `/posts/` links resolve. MMseqs2 clustering was NOT re-run — every
+cluster figure is attributed to the card.
+
+**Word count.** 3,554 full body, against Dec 10 at 3,853, Dec 6 at 3,607 and Dec 4 at 3,417. In band.
+
+**Sources** (body-level): The Hindu 10 Dec; Times of India 10 Dec; The Hindu BusinessLine 10 Dec; UNI
+11 Dec; the HF dataset card + Cas9/RT METHODS and BENCHMARKS; Mandrake's TerraBase blog; Ruffolo et al.
+Nature 645:518 (Atlas comparator); Steinegger & Söding Nat Biotechnol 35:1026 (MMseqs2).
+
+**Commit / deploy.** `14490ca` (post + SVG + WebP + generator); build and permalink check in the report.
+
+**Gap inventory.** `.scheduled/` is empty and has been since 17 Sep. Still NO post for Friday 20 or
+Saturday 21 November.
+
+**Next-session actions.** (a) Sunday 13 December is the prevention/useful lane: pick Lane B unless the
+last two posts are both tutorials, in which case a second Lane A story; grep `_posts/` first.
+(b) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage. (c) The two November backfills are
+still owed (20/21 Nov). (d) Unclaimed tutorial subjects: per-dataset decoder calibration, language-id
+threshold sweeps (check `annotation-budget-language-classifier`), KV-cache eviction policies, EMA
+checkpoint averaging, and now a protein-sequence tokenizer/encoder cost post, which the TerraBase files
+would support.
