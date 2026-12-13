@@ -4919,3 +4919,64 @@ still owed (20/21 Nov). (d) Unclaimed tutorial subjects: per-dataset decoder cal
 threshold sweeps (check `annotation-budget-language-classifier`), KV-cache eviction policies, EMA
 checkpoint averaging, and now a protein-sequence tokenizer/encoder cost post, which the TerraBase files
 would support.
+
+## Publishing note — 2026-12-13 (Sunday, Lane B tutorial)
+
+**Post.** `_posts/2026-12-13-kv-cache-eviction-policy-audit.md`, slug `kv-cache-eviction-policy-audit`,
+title "Who Survives the Squeeze: auditing a fixed KV cache budget". Cover
+`assets/blog/cover-kv-cache-eviction-policy-audit.svg` → `assets/img/cover-kv-cache-eviction-policy-audit.webp`
+(33 KB, 1200x630, hand-written SVG via `ffmpeg`; new metaphor, a gate narrowing into a 96-slot tray with a
+chute dropping the instruction block, distinct from the Sep 27 tape/bar-chart cover). `.scheduled/` was
+empty, so the self-contained lane ran; nothing was orphaned.
+
+**Lane B — tutorial.** KV-cache eviction policy auditing: six policies (sliding window, sink+window,
+cumulative mass, single-step mass, random, structural protection) at one 96-slot budget, measured as
+per-segment retention rather than sequence accuracy. Algorithm lane, no incident material. Differentiated
+in the intro from `kv-cache-quantization-long-context` (Sep 27, bytes per value and the accumulator) and
+`vllm-llm-serving` (Jul 10, PagedAttention allocation): this post is about *which* tokens survive, not
+how many bytes they take or where they are stored.
+
+**Measured anchors** (all from the post's own blocks; numpy, seed 11 / seed 5, md5 stable across repeat
+runs):
+
+- Signal diagnosis (100 contexts): sink block 2.53x uniform mass per token, answer 5.73x, instruction
+  block 0.99x; median instruction rank 515 of 1024, answer rank 1 of 1024.
+- Policy table (60 contexts, budget 96 of 1024 = 9.4%): window 0/0/0 answer/instr/joint with 75% tail;
+  streaming 0/0/0 with 100% sinks and 72% tail; heavy-hitter 100/0/0 with 100% sinks; last-step 98/26/22;
+  random 8/10/0; protected 100/100/100.
+- Budget sweep: unprotected joint 0/0/0/2 percent at 9/16/25/38 percent retention (instruction column
+  0/1/4/23), protected 100/100/100/100 at every budget.
+- Paper figures quoted as published: H2O 20% heavy hitters, up to 29x/29x/3x over DeepSpeed
+  ZeRO-Inference, HF Accelerate, FlexGen; StreamingLLM four initial tokens, 4M tokens, 22.2x; SnapKV
+  3.6x generation / 8.2x memory at 16K, 380K on one A100-80GB; TOVA 1/8 cache, 4.8x; protection study
+  F1 <= 0.064 unprotected, 69-90% of ceiling recovered with 10% reserved per boundary at 13% retention,
+  position-0 sink ~75% of prefix mass, other boundary tokens ~0.41x uniform.
+
+**Verification.** 3 python blocks, 3 untagged output fences: `check-quoted-output.py` reports 3/3
+byte-identical (run under `uv run --with=numpy`), `verify-post-code.py` OK. Prose-figure asserter: 24
+figures from prose/tables matched their own block's stdout, determinism re-checked. Prose gate PASS
+(2,535 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji). Front matter 201 files /
+0 errors (2 pre-existing warnings elsewhere). No `post_url`, no `cover:`, no `.png` path; all four
+`/posts/` links resolve. Prior-block numbered args: the sweep's quoted 16% row printed 1% on the post's
+own block (the scratch version consumed an extra rng draw), so the quote was corrected to the file's
+stdout before commit.
+
+**Word count.** 3,906 full body / 2,695 code-excluded, against siblings Dec 11 4,117/2,968, Dec 9
+3,999/3,353, Dec 7 4,040/2,573. In band on both measures with three code blocks.
+
+**Sources** (body-level): arXiv 2306.14048 abs (H2O); arXiv 2309.17453 PDF + abs (StreamingLLM, ICLR
+2024); arXiv 2404.14469 abs (SnapKV); arXiv 2401.06104 abs (TOVA); arXiv 2605.18053 abs (protection
+study, 18 May 2026); arXiv 2510.00231v2 PDF via `pdftotext -layout` (pitfalls, revised 13 May 2026);
+llama.cpp `tools/server/README.md` raw for `--keep` and `--swa-full`.
+
+**Commit / deploy.** `6bb7d42` (post + SVG + WebP). Build 49105952546 completed success at 1m27s;
+`/posts/kv-cache-eviction-policy-audit/` 200 on first attempt; homepage lists it; cover WebP serves 200.
+
+**Gap inventory.** `.scheduled/` still empty. Still NO post for Friday 20 or Saturday 21 November.
+
+**Next-session actions.** (a) Monday 14 December: Lane A story (last two posts are Dec 12 Lane A and
+Dec 13 Lane B, so alternate to Lane A); grep `_posts/` for the candidate first. (b) Tuesday 15 December
+belongs to `tuesday-ai-update`; do not stage. (c) The two November backfills are still owed (20/21 Nov).
+(d) Unclaimed tutorial subjects after this post: per-dataset decoder calibration, language-id threshold
+sweeps (check `annotation-budget-language-classifier`), EMA checkpoint averaging, protein-sequence
+tokenizer/encoder cost (TerraBase files would support it), and prefix-cache hit-rate accounting.
