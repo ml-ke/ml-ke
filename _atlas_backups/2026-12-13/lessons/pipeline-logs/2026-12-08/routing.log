@@ -1,0 +1,63 @@
+=== skill routing collision check ===
+  description budget: 57 chars (SKILL_PROMPT_DESC_LIMIT 60 -> 57 + '...')
+
+-- opencode-global  (319 discoverable skills, dot-dirs excluded)
+   candidate pairs: 13  actionable: 13
+
+   ! [HIGH (identical description)] dart-add-unit-test  <->  flutter-dart-add-unit-test   jac=1.0 diverge@57
+       A: Write and organize unit tests for functions, methods, and
+       B: Write and organize unit tests for functions, methods, and
+
+   ! [HIGH (identical description)] dart-build-cli-app  <->  flutter-dart-build-cli-app   jac=1.0 diverge@57
+       A: Entrypoint structure, exit codes, cross-platform scripts.
+       B: Entrypoint structure, exit codes, cross-platform scripts.
+
+   ! [HIGH (identical description)] dart-collect-coverage  <->  flutter-dart-collect-coverage   jac=1.0 diverge@57
+       A: Collect coverage using the coverage packge and create an 
+       B: Collect coverage using the coverage packge and create an 
+
+   ! [HIGH (identical description)] dart-fix-runtime-errors  <->  flutter-dart-fix-runtime-errors   jac=1.0 diverge@57
+       A: Uses get_runtime_errors and lsp to fetch an active stack 
+       B: Uses get_runtime_errors and lsp to fetch an active stack 
+
+   ! [HIGH (identical description)] dart-generate-test-mocks  <->  flutter-dart-generate-test-mocks   jac=1.0 diverge@57
+       A: Define and generate mock objects for external dependencie
+       B: Define and generate mock objects for external dependencie
+
+   ! [HIGH (identical description)] dart-migrate-to-checks-package  <->  flutter-dart-migrate-to-checks-package   jac=1.0 diverge@57
+       A: Replace the usage of `expect` and similar functions from 
+       B: Replace the usage of `expect` and similar functions from 
+
+   ! [HIGH (identical description)] dart-resolve-package-conflicts  <->  flutter-dart-resolve-package-conflicts   jac=1.0 diverge@57
+       A: Workflow for fixing package version conflicts. Use this w
+       B: Workflow for fixing package version conflicts. Use this w
+
+   ! [HIGH (identical description)] dart-run-static-analysis  <->  flutter-dart-run-static-analysis   jac=1.0 diverge@57
+       A: Execute `dart analyze` to identify warnings and errors, a
+       B: Execute `dart analyze` to identify warnings and errors, a
+
+   ! [HIGH (identical description)] dart-setup-ffi-assets  <->  flutter-dart-setup-ffi-assets   jac=1.0 diverge@57
+       A: Guides agents in compiling and packaging C/C++ source cod
+       B: Guides agents in compiling and packaging C/C++ source cod
+
+   ! [HIGH (identical description)] dart-use-ffigen  <->  flutter-dart-use-ffigen   jac=1.0 diverge@57
+       A: Guide agents to use `package:ffigen` to automatically gen
+       B: Guide agents to use `package:ffigen` to automatically gen
+
+   ! [HIGH (identical description)] dart-use-pattern-matching  <->  flutter-dart-use-pattern-matching   jac=1.0 diverge@57
+       A: Use switch expressions and pattern matching where appropr
+       B: Use switch expressions and pattern matching where appropr
+
+   ! [HIGH (identical description)] dart-use-primary-constructors  <->  flutter-dart-use-primary-constructors   jac=1.0 diverge@57
+       A: Help users write syntactically and semantically correct p
+       B: Help users write syntactically and semantically correct p
+
+-- hermes  (288 discoverable skills, dot-dirs excluded)
+   candidate pairs: 1  actionable: 0
+
+-- trajectory since snapshot (skill-routing-baseline.json, 13 pairs)
+   NEW: 0   ESCALATED: 0   FIXED: 0   GONE: 0
+
+  A collision is a PAIR defect: lead each description with the token that
+  separates it from its neighbour (the object/target), not a shared template.
+  Everything past char 57 is invisible to the planner at selection time.
