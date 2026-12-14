@@ -4997,7 +4997,7 @@ news hook (Spectrum `datePublished` 2026-12-07T19:00:01Z, verified in page metad
 Angle: the corpus owner and the answerability gate, differentiated from the Aug 2 language-RAG post
 and the Sep 19 recall@k post (both linked). One toy stdlib block reproduces the district metadata
 filter, the score threshold, the citation field, and the ablation showing a filterless Maseru maize
-query ties 4-4 with the Leribe bean/maize chunk and returns `leribe-maize`.
+query ties 4-4 with the Leribe maize chunk and returns `leribe-maize`.
 
 **Sources** (body-level): IEEE Spectrum 7 Dec 2026 (Pepitone) — winners, all three prototypes,
 Lesotho/Gambia/Bangladesh numbers, Galdos/Thamae quotes; ITU challenge page — launch 7 Oct 2025,
