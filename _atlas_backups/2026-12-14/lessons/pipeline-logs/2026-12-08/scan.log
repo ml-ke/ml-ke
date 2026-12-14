@@ -1,0 +1,1341 @@
+Multi-skill directory detected: 317 skills found
+
+  [1/317] Scanning ab-testing (ab-testing/)
+         Score: 0/100 (LOW)
+
+  [2/317] Scanning academic-literature-review (academic-literature-review/)
+         Score: 14/100 (LOW)
+
+  [3/317] Scanning accessibility-compliance (accessibility-compliance/)
+         Score: 0/100 (LOW)
+
+  [4/317] Scanning account-planning (account-planning/)
+         Score: 0/100 (LOW)
+
+  [5/317] Scanning analytics (analytics/)
+         Score: 0/100 (LOW)
+
+  [6/317] Scanning android-adaptive-ui (android-adaptive-ui/)
+         Score: 3/100 (LOW)
+
+  [7/317] Scanning android-agp-9-upgrade (android-agp-9-upgrade/)
+         Score: 3/100 (LOW)
+
+  [8/317] Scanning android-appfunctions (android-appfunctions/)
+         Score: 3/100 (LOW)
+
+  [9/317] Scanning android-camerax (android-camerax/)
+         Score: 3/100 (LOW)
+
+  [10/317] Scanning android-cli (android-cli/)
+         Score: 60/100 (HIGH)
+
+  [11/317] Scanning android-compose-theming (android-compose-theming/)
+         Score: 3/100 (LOW)
+
+  [12/317] Scanning android-display-glasses-with-jetpack-compose-glimmer 
+(android-display-glasses-with-jetpack-compose-glimmer/)
+         Score: 16/100 (LOW)
+
+  [13/317] Scanning android-edge-to-edge (android-edge-to-edge/)
+         Score: 3/100 (LOW)
+
+  [14/317] Scanning android-engage-sdk-integration 
+(android-engage-sdk-integration/)
+         Score: 14/100 (LOW)
+
+  [15/317] Scanning android-intent-security (android-intent-security/)
+         Score: 3/100 (LOW)
+
+  [16/317] Scanning android-leanback-to-compose-tv-migration 
+(android-leanback-to-compose-tv-migration/)
+         Score: 3/100 (LOW)
+
+  [17/317] Scanning android-media3-cast-integration 
+(android-media3-cast-integration/)
+         Score: 3/100 (LOW)
+
+  [18/317] Scanning android-migrate-to-compose (android-migrate-to-compose/)
+         Score: 3/100 (LOW)
+
+  [19/317] Scanning android-navigation-3 (android-navigation-3/)
+         Score: 9/100 (LOW)
+
+  [20/317] Scanning android-play-billing-library-version-upgrade 
+(android-play-billing-library-version-upgrade/)
+         Score: 3/100 (LOW)
+
+  [21/317] Scanning android-play-policy-insights (android-play-policy-insights/)
+         Score: 10/100 (LOW)
+
+  [22/317] Scanning android-profiler (android-profiler/)
+         Score: 9/100 (LOW)
+
+  [23/317] Scanning android-r8-analyzer (android-r8-analyzer/)
+         Score: 3/100 (LOW)
+
+  [24/317] Scanning android-testing-setup (android-testing-setup/)
+         Score: 3/100 (LOW)
+
+  [25/317] Scanning android-verified-email (android-verified-email/)
+         Score: 3/100 (LOW)
+
+  [26/317] Scanning android-wear-compose-m3 (android-wear-compose-m3/)
+         Score: 21/100 (MEDIUM)
+
+  [27/317] Scanning anthropic-algorithmic-art (anthropic-algorithmic-art/)
+         Score: 3/100 (LOW)
+
+  [28/317] Scanning anthropic-brand-guidelines (anthropic-brand-guidelines/)
+         Score: 3/100 (LOW)
+
+  [29/317] Scanning anthropic-canvas-design (anthropic-canvas-design/)
+         Score: 5/100 (LOW)
+
+  [30/317] Scanning anthropic-claude-api (anthropic-claude-api/)
+         Score: 100/100 (CRITICAL)
+
+  [31/317] Scanning anthropic-doc-coauthoring (anthropic-doc-coauthoring/)
+         Score: 0/100 (LOW)
+
+  [32/317] Scanning anthropic-docx (anthropic-docx/)
+         Score: 75/100 (HIGH)
+
+  [33/317] Scanning anthropic-frontend-design (anthropic-frontend-design/)
+         Score: 17/100 (LOW)
+
+  [34/317] Scanning anthropic-internal-comms (anthropic-internal-comms/)
+         Score: 3/100 (LOW)
+
+  [35/317] Scanning anthropic-mcp-builder (anthropic-mcp-builder/)
+         Score: 69/100 (HIGH)
+
+  [36/317] Scanning anthropic-pdf (anthropic-pdf/)
+         Score: 7/100 (LOW)
+
+  [37/317] Scanning anthropic-pptx (anthropic-pptx/)
+         Score: 75/100 (HIGH)
+
+  [38/317] Scanning anthropic-skill-creator (anthropic-skill-creator/)
+         Score: 76/100 (HIGH)
+
+  [39/317] Scanning anthropic-slack-gif-creator (anthropic-slack-gif-creator/)
+         Score: 10/100 (LOW)
+
+  [40/317] Scanning anthropic-theme-factory (anthropic-theme-factory/)
+         Score: 3/100 (LOW)
+
+  [41/317] Scanning anthropic-web-artifacts-builder 
+(anthropic-web-artifacts-builder/)
+         Score: 3/100 (LOW)
+
+  [42/317] Scanning anthropic-webapp-testing (anthropic-webapp-testing/)
+         Score: 68/100 (HIGH)
+
+  [43/317] Scanning anthropic-xlsx (anthropic-xlsx/)
+         Score: 75/100 (HIGH)
+
+  [44/317] Scanning api-design-principles (api-design-principles/)
+         Score: 0/100 (LOW)
+
+  [45/317] Scanning architecture-decision-records 
+(architecture-decision-records/)
+         Score: 18/100 (LOW)
+
+  [46/317] Scanning architecture-patterns (architecture-patterns/)
+         Score: 0/100 (LOW)
+
+  [47/317] Scanning atlas-antigravity-principles (atlas-antigravity-principles/)
+         Score: 40/100 (MEDIUM)
+
+  [48/317] Scanning atlas-api-bug-bounty (atlas-api-bug-bounty/)
+         Score: 57/100 (HIGH)
+
+  [49/317] Scanning atlas-api-hacking (atlas-api-hacking/)
+         Score: 100/100 (CRITICAL)
+
+  [50/317] Scanning atlas-bugcrowd-vrt (atlas-bugcrowd-vrt/)
+         Score: 0/100 (LOW)
+
+  [51/317] Scanning atlas-business-logic (atlas-business-logic/)
+         Score: 0/100 (LOW)
+
+  [52/317] Scanning atlas-chaining (atlas-chaining/)
+         Score: 0/100 (LOW)
+
+  [53/317] Scanning atlas-code-review (atlas-code-review/)
+         Score: 10/100 (LOW)
+
+  [54/317] Scanning atlas-continuous-learning (atlas-continuous-learning/)
+         Score: 20/100 (LOW)
+
+  [55/317] Scanning atlas-idor-testing (atlas-idor-testing/)
+         Score: 0/100 (LOW)
+
+  [56/317] Scanning atlas-jwt-attacks (atlas-jwt-attacks/)
+         Score: 23/100 (MEDIUM)
+
+  [57/317] Scanning atlas-mass-assignment (atlas-mass-assignment/)
+         Score: 0/100 (LOW)
+
+  [58/317] Scanning atlas-oauth-oidc-attacks (atlas-oauth-oidc-attacks/)
+         Score: 0/100 (LOW)
+
+  [59/317] Scanning atlas-opencode-principles (atlas-opencode-principles/)
+         Score: 7/100 (LOW)
+
+  [60/317] Scanning atlas-pre-submission-verification 
+(atlas-pre-submission-verification/)
+         Score: 11/100 (LOW)
+
+  [61/317] Scanning atlas-recon-to-exploitation (atlas-recon-to-exploitation/)
+         Score: 100/100 (CRITICAL)
+
+  [62/317] Scanning atlas-saml-attacks (atlas-saml-attacks/)
+         Score: 0/100 (LOW)
+
+  [63/317] Scanning atlas-skill-quality-audit (atlas-skill-quality-audit/)
+         Score: 100/100 (CRITICAL)
+
+  [64/317] Scanning atlas-source-code-audit (atlas-source-code-audit/)
+         Score: 55/100 (HIGH)
+
+  [65/317] Scanning atlas-ssrf-testing (atlas-ssrf-testing/)
+         Score: 22/100 (MEDIUM)
+
+  [66/317] Scanning atlas-supabase-studio (atlas-supabase-studio/)
+         Score: 26/100 (MEDIUM)
+
+  [67/317] Scanning atlas-system-design (atlas-system-design/)
+         Score: 6/100 (LOW)
+
+  [68/317] Scanning attack-tree-construction (attack-tree-construction/)
+         Score: 0/100 (LOW)
+
+  [69/317] Scanning attribution (attribution/)
+         Score: 6/100 (LOW)
+
+  [70/317] Scanning auth-implementation-patterns (auth-implementation-patterns/)
+         Score: 17/100 (LOW)
+
+  [71/317] Scanning bd-context (bd-context/)
+         Score: 0/100 (LOW)
+
+  [72/317] Scanning before-you-build (before-you-build/)
+         Score: 0/100 (LOW)
+
+  [73/317] Scanning brand-landingpage (brand-landingpage/)
+         Score: 8/100 (LOW)
+
+  [74/317] Scanning business-need-to-prd (business-need-to-prd/)
+         Score: 0/100 (LOW)
+
+  [75/317] Scanning choicebank-baas (choicebank-baas/)
+         Score: 0/100 (LOW)
+
+  [76/317] Scanning churn-prevention (churn-prevention/)
+         Score: 0/100 (LOW)
+
+  [77/317] Scanning claimable-postgres (claimable-postgres/)
+         Score: 37/100 (MEDIUM)
+
+  [78/317] Scanning competitive-intelligence (competitive-intelligence/)
+         Score: 0/100 (LOW)
+
+  [79/317] Scanning competitive-landscape (competitive-landscape/)
+         Score: 0/100 (LOW)
+
+  [80/317] Scanning content-strategy (content-strategy/)
+         Score: 0/100 (LOW)
+
+  [81/317] Scanning context-driven-development (context-driven-development/)
+         Score: 0/100 (LOW)
+
+  [82/317] Scanning copywriting (copywriting/)
+         Score: 0/100 (LOW)
+
+  [83/317] Scanning cro (cro/)
+         Score: 0/100 (LOW)
+
+  [84/317] Scanning customer-research (customer-research/)
+         Score: 0/100 (LOW)
+
+  [85/317] Scanning dart-add-unit-test (dart-add-unit-test/)
+         Score: 0/100 (LOW)
+
+  [86/317] Scanning dart-build-cli-app (dart-build-cli-app/)
+         Score: 0/100 (LOW)
+
+  [87/317] Scanning dart-collect-coverage (dart-collect-coverage/)
+         Score: 0/100 (LOW)
+
+  [88/317] Scanning dart-fix-runtime-errors (dart-fix-runtime-errors/)
+         Score: 0/100 (LOW)
+
+  [89/317] Scanning dart-generate-test-mocks (dart-generate-test-mocks/)
+         Score: 5/100 (LOW)
+
+  [90/317] Scanning dart-migrate-to-checks-package 
+(dart-migrate-to-checks-package/)
+         Score: 0/100 (LOW)
+
+  [91/317] Scanning dart-resolve-package-conflicts 
+(dart-resolve-package-conflicts/)
+         Score: 0/100 (LOW)
+
+  [92/317] Scanning dart-run-static-analysis (dart-run-static-analysis/)
+         Score: 0/100 (LOW)
+
+  [93/317] Scanning dart-setup-ffi-assets (dart-setup-ffi-assets/)
+         Score: 0/100 (LOW)
+
+  [94/317] Scanning dart-use-ffigen (dart-use-ffigen/)
+         Score: 0/100 (LOW)
+
+  [95/317] Scanning dart-use-pattern-matching (dart-use-pattern-matching/)
+         Score: 0/100 (LOW)
+
+  [96/317] Scanning dart-use-primary-constructors 
+(dart-use-primary-constructors/)
+         Score: 0/100 (LOW)
+
+  [97/317] Scanning data-storytelling (data-storytelling/)
+         Score: 0/100 (LOW)
+
+  [98/317] Scanning deployment-pipeline-design (deployment-pipeline-design/)
+         Score: 11/100 (LOW)
+
+  [99/317] Scanning design-system-patterns (design-system-patterns/)
+         Score: 4/100 (LOW)
+
+  [100/317] Scanning discovery-call (discovery-call/)
+         Score: 0/100 (LOW)
+
+  [101/317] Scanning e2e-testing-patterns (e2e-testing-patterns/)
+         Score: 7/100 (LOW)
+
+  [102/317] Scanning emails (emails/)
+         Score: 0/100 (LOW)
+
+  [103/317] Scanning employment-contract-templates 
+(employment-contract-templates/)
+         Score: 0/100 (LOW)
+
+  [104/317] Scanning expo-eas-app-stores (expo-eas-app-stores/)
+         Score: 12/100 (LOW)
+
+  [105/317] Scanning expo-eas-hosting (expo-eas-hosting/)
+         Score: 22/100 (MEDIUM)
+
+  [106/317] Scanning expo-eas-observe (expo-eas-observe/)
+         Score: 12/100 (LOW)
+
+  [107/317] Scanning expo-eas-simulator (expo-eas-simulator/)
+         Score: 21/100 (MEDIUM)
+
+  [108/317] Scanning expo-eas-update-insights (expo-eas-update-insights/)
+         Score: 7/100 (LOW)
+
+  [109/317] Scanning expo-eas-workflows (expo-eas-workflows/)
+         Score: 45/100 (MEDIUM)
+
+  [110/317] Scanning expo-expo-app-clip (expo-expo-app-clip/)
+         Score: 18/100 (LOW)
+
+  [111/317] Scanning expo-expo-brownfield (expo-expo-brownfield/)
+         Score: 23/100 (MEDIUM)
+
+  [112/317] Scanning expo-expo-data-fetching (expo-expo-data-fetching/)
+         Score: 36/100 (MEDIUM)
+
+  [113/317] Scanning expo-expo-dev-client (expo-expo-dev-client/)
+         Score: 10/100 (LOW)
+
+  [114/317] Scanning expo-expo-dom (expo-expo-dom/)
+         Score: 7/100 (LOW)
+
+  [115/317] Scanning expo-expo-examples (expo-expo-examples/)
+         Score: 12/100 (LOW)
+
+  [116/317] Scanning expo-expo-module (expo-expo-module/)
+         Score: 12/100 (LOW)
+
+  [117/317] Scanning expo-expo-native-ui (expo-expo-native-ui/)
+         Score: 10/100 (LOW)
+
+  [118/317] Scanning expo-expo-project-structure (expo-expo-project-structure/)
+         Score: 7/100 (LOW)
+
+  [119/317] Scanning expo-expo-router (expo-expo-router/)
+         Score: 7/100 (LOW)
+
+  [120/317] Scanning expo-expo-skill-feedback (expo-expo-skill-feedback/)
+         Score: 10/100 (LOW)
+
+  [121/317] Scanning expo-expo-tailwind-setup (expo-expo-tailwind-setup/)
+         Score: 7/100 (LOW)
+
+  [122/317] Scanning expo-expo-ui (expo-expo-ui/)
+         Score: 10/100 (LOW)
+
+  [123/317] Scanning expo-expo-upgrade (expo-expo-upgrade/)
+         Score: 12/100 (LOW)
+
+  [124/317] Scanning expo-expo-web-to-native (expo-expo-web-to-native/)
+         Score: 10/100 (LOW)
+
+  [125/317] Scanning feature-traceability (feature-traceability/)
+         Score: 0/100 (LOW)
+
+  [126/317] Scanning flutter-add-integration-test 
+(flutter-add-integration-test/)
+         Score: 0/100 (LOW)
+
+  [127/317] Scanning flutter-add-widget-preview (flutter-add-widget-preview/)
+         Score: 0/100 (LOW)
+
+  [128/317] Scanning flutter-add-widget-test (flutter-add-widget-test/)
+         Score: 0/100 (LOW)
+
+  [129/317] Scanning flutter-apply-architecture-best-practices 
+(flutter-apply-architecture-best-practices/)
+         Score: 0/100 (LOW)
+
+  [130/317] Scanning flutter-build-responsive-layout 
+(flutter-build-responsive-layout/)
+         Score: 0/100 (LOW)
+
+  [131/317] Scanning flutter-dart-add-unit-test (flutter-dart-add-unit-test/)
+         Score: 0/100 (LOW)
+
+  [132/317] Scanning flutter-dart-build-cli-app (flutter-dart-build-cli-app/)
+         Score: 0/100 (LOW)
+
+  [133/317] Scanning flutter-dart-collect-coverage 
+(flutter-dart-collect-coverage/)
+         Score: 0/100 (LOW)
+
+  [134/317] Scanning flutter-dart-fix-runtime-errors 
+(flutter-dart-fix-runtime-errors/)
+         Score: 0/100 (LOW)
+
+  [135/317] Scanning flutter-dart-generate-test-mocks 
+(flutter-dart-generate-test-mocks/)
+         Score: 5/100 (LOW)
+
+  [136/317] Scanning flutter-dart-migrate-to-checks-package 
+(flutter-dart-migrate-to-checks-package/)
+         Score: 0/100 (LOW)
+
+  [137/317] Scanning flutter-dart-resolve-package-conflicts 
+(flutter-dart-resolve-package-conflicts/)
+         Score: 0/100 (LOW)
+
+  [138/317] Scanning flutter-dart-run-static-analysis 
+(flutter-dart-run-static-analysis/)
+         Score: 0/100 (LOW)
+
+  [139/317] Scanning flutter-dart-setup-ffi-assets 
+(flutter-dart-setup-ffi-assets/)
+         Score: 0/100 (LOW)
+
+  [140/317] Scanning flutter-dart-use-ffigen (flutter-dart-use-ffigen/)
+         Score: 0/100 (LOW)
+
+  [141/317] Scanning flutter-dart-use-pattern-matching 
+(flutter-dart-use-pattern-matching/)
+         Score: 0/100 (LOW)
+
+  [142/317] Scanning flutter-dart-use-primary-constructors 
+(flutter-dart-use-primary-constructors/)
+         Score: 0/100 (LOW)
+
+  [143/317] Scanning flutter-fix-layout-issues (flutter-fix-layout-issues/)
+         Score: 0/100 (LOW)
+
+  [144/317] Scanning flutter-implement-json-serialization 
+(flutter-implement-json-serialization/)
+         Score: 5/100 (LOW)
+
+  [145/317] Scanning flutter-setup-declarative-routing 
+(flutter-setup-declarative-routing/)
+         Score: 7/100 (LOW)
+
+  [146/317] Scanning flutter-setup-localization (flutter-setup-localization/)
+         Score: 0/100 (LOW)
+
+  [147/317] Scanning flutter-use-http-package (flutter-use-http-package/)
+         Score: 0/100 (LOW)
+
+  [148/317] Scanning gdpr-data-handling (gdpr-data-handling/)
+         Score: 20/100 (LOW)
+
+  [149/317] Scanning google-bigquery-basics (google-bigquery-basics/)
+         Score: 0/100 (LOW)
+
+  [150/317] Scanning google-cloud-run-basics (google-cloud-run-basics/)
+         Score: 20/100 (LOW)
+
+  [151/317] Scanning google-earth-engine (google-earth-engine/)
+         Score: 0/100 (LOW)
+
+  [152/317] Scanning google-gcloud (google-gcloud/)
+         Score: 8/100 (LOW)
+
+  [153/317] Scanning google-gemini-api (google-gemini-api/)
+         Score: 0/100 (LOW)
+
+  [154/317] Scanning google-gke-basics (google-gke-basics/)
+         Score: 6/100 (LOW)
+
+  [155/317] Scanning hodaripay-adr (hodaripay-adr/)
+         Score: 0/100 (LOW)
+
+  [156/317] Scanning hodaripay-backend-debugging (hodaripay-backend-debugging/)
+         Score: 22/100 (MEDIUM)
+
+  [157/317] Scanning hodaripay-choicebank (hodaripay-choicebank/)
+         Score: 0/100 (LOW)
+
+  [158/317] Scanning hodaripay-docs-workflow (hodaripay-docs-workflow/)
+         Score: 21/100 (MEDIUM)
+
+  [159/317] Scanning hodaripay-fintech-brs (hodaripay-fintech-brs/)
+         Score: 38/100 (MEDIUM)
+
+  [160/317] Scanning hodaripay-fintech-cicd (hodaripay-fintech-cicd/)
+         Score: 8/100 (LOW)
+
+  [161/317] Scanning hodaripay-flutter-web-ux (hodaripay-flutter-web-ux/)
+         Score: 0/100 (LOW)
+
+  [162/317] Scanning hodaripay-testing (hodaripay-testing/)
+         Score: 0/100 (LOW)
+
+  [163/317] Scanning incident-runbook-templates (incident-runbook-templates/)
+         Score: 16/100 (LOW)
+
+  [164/317] Scanning interaction-design (interaction-design/)
+         Score: 0/100 (LOW)
+
+  [165/317] Scanning kpi-dashboard-design (kpi-dashboard-design/)
+         Score: 0/100 (LOW)
+
+  [166/317] Scanning launch (launch/)
+         Score: 0/100 (LOW)
+
+  [167/317] Scanning launch-readiness (launch-readiness/)
+         Score: 0/100 (LOW)
+
+  [168/317] Scanning manuscript-evidence-revision 
+(manuscript-evidence-revision/)
+         Score: 23/100 (MEDIUM)
+
+  [169/317] Scanning market-segmentation (market-segmentation/)
+         Score: 0/100 (LOW)
+
+  [170/317] Scanning market-sizing-analysis (market-sizing-analysis/)
+         Score: 0/100 (LOW)
+
+  [171/317] Scanning marketing-plan (marketing-plan/)
+         Score: 6/100 (LOW)
+
+  [172/317] Scanning marketing-psychology (marketing-psychology/)
+         Score: 0/100 (LOW)
+
+  [173/317] Scanning microservices-patterns (microservices-patterns/)
+         Score: 0/100 (LOW)
+
+  [174/317] Scanning mobile-android-design (mobile-android-design/)
+         Score: 0/100 (LOW)
+
+  [175/317] Scanning mobile-ios-design (mobile-ios-design/)
+         Score: 0/100 (LOW)
+
+  [176/317] Scanning neon (neon/)
+         Score: 12/100 (LOW)
+
+  [177/317] Scanning neon-ai-gateway (neon-ai-gateway/)
+         Score: 14/100 (LOW)
+
+  [178/317] Scanning neon-functions (neon-functions/)
+         Score: 10/100 (LOW)
+
+  [179/317] Scanning neon-object-storage (neon-object-storage/)
+         Score: 14/100 (LOW)
+
+  [180/317] Scanning neon-postgres (neon-postgres/)
+         Score: 7/100 (LOW)
+
+  [181/317] Scanning neon-postgres-branches (neon-postgres-branches/)
+         Score: 7/100 (LOW)
+
+  [182/317] Scanning neon-postgres-egress-optimizer 
+(neon-postgres-egress-optimizer/)
+         Score: 7/100 (LOW)
+
+  [183/317] Scanning nextjs-app-router-patterns (nextjs-app-router-patterns/)
+         Score: 5/100 (LOW)
+
+  [184/317] Scanning nodejs-backend-patterns (nodejs-backend-patterns/)
+         Score: 0/100 (LOW)
+
+  [185/317] Scanning objection-handling (objection-handling/)
+         Score: 0/100 (LOW)
+
+  [186/317] Scanning on-call-handoff-patterns (on-call-handoff-patterns/)
+         Score: 0/100 (LOW)
+
+  [187/317] Scanning onboarding (onboarding/)
+         Score: 0/100 (LOW)
+
+  [188/317] Scanning openapi-spec-generation (openapi-spec-generation/)
+         Score: 5/100 (LOW)
+
+  [189/317] Scanning outbound-sequencing (outbound-sequencing/)
+         Score: 0/100 (LOW)
+
+  [190/317] Scanning pci-compliance (pci-compliance/)
+         Score: 0/100 (LOW)
+
+  [191/317] Scanning pipeline-forecast (pipeline-forecast/)
+         Score: 0/100 (LOW)
+
+  [192/317] Scanning planet-api (planet-api/)
+         Score: 14/100 (LOW)
+
+  [193/317] Scanning postgresql-table-design (postgresql-table-design/)
+         Score: 6/100 (LOW)
+
+  [194/317] Scanning postmortem-writing (postmortem-writing/)
+         Score: 0/100 (LOW)
+
+  [195/317] Scanning prd-to-system-design (prd-to-system-design/)
+         Score: 0/100 (LOW)
+
+  [196/317] Scanning product-discovery (product-discovery/)
+         Score: 0/100 (LOW)
+
+  [197/317] Scanning proposal-and-quote (proposal-and-quote/)
+         Score: 0/100 (LOW)
+
+  [198/317] Scanning prospect-research (prospect-research/)
+         Score: 0/100 (LOW)
+
+  [199/317] Scanning qbr-and-renewal (qbr-and-renewal/)
+         Score: 0/100 (LOW)
+
+  [200/317] Scanning rebuttal-writing (rebuttal-writing/)
+         Score: 0/100 (LOW)
+
+  [201/317] Scanning research-presentation-slides 
+(research-presentation-slides/)
+         Score: 0/100 (LOW)
+
+  [202/317] Scanning responsive-design (responsive-design/)
+         Score: 0/100 (LOW)
+
+  [203/317] Scanning revops (revops/)
+         Score: 8/100 (LOW)
+
+  [204/317] Scanning risk-metrics-calculation (risk-metrics-calculation/)
+         Score: 0/100 (LOW)
+
+  [205/317] Scanning sales-enablement (sales-enablement/)
+         Score: 0/100 (LOW)
+
+  [206/317] Scanning schema (schema/)
+         Score: 4/100 (LOW)
+
+  [207/317] Scanning scholarly-writing-refiner (scholarly-writing-refiner/)
+         Score: 0/100 (LOW)
+
+  [208/317] Scanning screen-reader-testing (screen-reader-testing/)
+         Score: 0/100 (LOW)
+
+  [209/317] Scanning secrets-management (secrets-management/)
+         Score: 7/100 (LOW)
+
+  [210/317] Scanning security-by-design (security-by-design/)
+         Score: 0/100 (LOW)
+
+  [211/317] Scanning security-requirement-extraction 
+(security-requirement-extraction/)
+         Score: 0/100 (LOW)
+
+  [212/317] Scanning seo-audit (seo-audit/)
+         Score: 0/100 (LOW)
+
+  [213/317] Scanning site-architecture (site-architecture/)
+         Score: 0/100 (LOW)
+
+  [214/317] Scanning slo-implementation (slo-implementation/)
+         Score: 0/100 (LOW)
+
+  [215/317] Scanning smileid-kyc (smileid-kyc/)
+         Score: 0/100 (LOW)
+
+  [216/317] Scanning social-publishing (social-publishing/)
+         Score: 7/100 (LOW)
+
+  [217/317] Scanning sop-to-automation (sop-to-automation/)
+         Score: 0/100 (LOW)
+
+  [218/317] Scanning sql-optimization-patterns (sql-optimization-patterns/)
+         Score: 0/100 (LOW)
+
+  [219/317] Scanning startup-financial-modeling (startup-financial-modeling/)
+         Score: 0/100 (LOW)
+
+  [220/317] Scanning startup-metrics-framework (startup-metrics-framework/)
+         Score: 8/100 (LOW)
+
+  [221/317] Scanning stride-analysis-patterns (stride-analysis-patterns/)
+         Score: 0/100 (LOW)
+
+  [222/317] Scanning tailwind-design-system (tailwind-design-system/)
+         Score: 0/100 (LOW)
+
+  [223/317] Scanning team-communication-protocols 
+(team-communication-protocols/)
+         Score: 0/100 (LOW)
+
+  [224/317] Scanning threat-mitigation-mapping (threat-mitigation-mapping/)
+         Score: 0/100 (LOW)
+
+  [225/317] Scanning tob-address-sanitizer (tob-address-sanitizer/)
+         Score: 0/100 (LOW)
+
+  [226/317] Scanning tob-aflpp (tob-aflpp/)
+         Score: 38/100 (MEDIUM)
+
+  [227/317] Scanning tob-agentic-actions-auditor (tob-agentic-actions-auditor/)
+         Score: 2/100 (LOW)
+
+  [228/317] Scanning tob-algorand-vulnerability-scanner 
+(tob-algorand-vulnerability-scanner/)
+         Score: 87/100 (CRITICAL)
+
+  [229/317] Scanning tob-atheris (tob-atheris/)
+         Score: 26/100 (MEDIUM)
+
+  [230/317] Scanning tob-audit-augmentation (tob-audit-augmentation/)
+         Score: 0/100 (LOW)
+
+  [231/317] Scanning tob-audit-context-building (tob-audit-context-building/)
+         Score: 0/100 (LOW)
+
+  [232/317] Scanning tob-audit-prep-assistant (tob-audit-prep-assistant/)
+         Score: 20/100 (LOW)
+
+  [233/317] Scanning tob-burpsuite-project-parser 
+(tob-burpsuite-project-parser/)
+         Score: 36/100 (MEDIUM)
+
+  [234/317] Scanning tob-c-review (tob-c-review/)
+         Score: 21/100 (MEDIUM)
+
+  [235/317] Scanning tob-cairo-vulnerability-scanner 
+(tob-cairo-vulnerability-scanner/)
+         Score: 30/100 (MEDIUM)
+
+  [236/317] Scanning tob-cargo-fuzz (tob-cargo-fuzz/)
+         Score: 0/100 (LOW)
+
+  [237/317] Scanning tob-chrome-mcp-troubleshooting 
+(tob-chrome-mcp-troubleshooting/)
+         Score: 70/100 (HIGH)
+
+  [238/317] Scanning tob-code-maturity-assessor (tob-code-maturity-assessor/)
+         Score: 20/100 (LOW)
+
+  [239/317] Scanning tob-codeql (tob-codeql/)
+         Score: 0/100 (LOW)
+
+  [240/317] Scanning tob-constant-time-analysis (tob-constant-time-analysis/)
+         Score: 15/100 (LOW)
+
+  [241/317] Scanning tob-constant-time-testing (tob-constant-time-testing/)
+         Score: 12/100 (LOW)
+
+  [242/317] Scanning tob-cosmos-vulnerability-scanner 
+(tob-cosmos-vulnerability-scanner/)
+         Score: 0/100 (LOW)
+
+  [243/317] Scanning tob-coverage-analysis (tob-coverage-analysis/)
+         Score: 0/100 (LOW)
+
+  [244/317] Scanning tob-crypto-protocol-diagram (tob-crypto-protocol-diagram/)
+         Score: 0/100 (LOW)
+
+  [245/317] Scanning tob-devcontainer-setup (tob-devcontainer-setup/)
+         Score: 100/100 (CRITICAL)
+
+  [246/317] Scanning tob-diagramming-code (tob-diagramming-code/)
+         Score: 0/100 (LOW)
+
+  [247/317] Scanning tob-differential-review (tob-differential-review/)
+         Score: 0/100 (LOW)
+
+  [248/317] Scanning tob-dimensional-analysis (tob-dimensional-analysis/)
+         Score: 0/100 (LOW)
+
+  [249/317] Scanning tob-dwarf-expert (tob-dwarf-expert/)
+         Score: 0/100 (LOW)
+
+  [250/317] Scanning tob-entry-point-analyzer (tob-entry-point-analyzer/)
+         Score: 0/100 (LOW)
+
+  [251/317] Scanning tob-firebase-apk-scanner (tob-firebase-apk-scanner/)
+         Score: 16/100 (LOW)
+
+  [252/317] Scanning tob-fp-check (tob-fp-check/)
+         Score: 7/100 (LOW)
+
+  [253/317] Scanning tob-fuzzing-dictionary (tob-fuzzing-dictionary/)
+         Score: 0/100 (LOW)
+
+  [254/317] Scanning tob-fuzzing-obstacles (tob-fuzzing-obstacles/)
+         Score: 0/100 (LOW)
+
+  [255/317] Scanning tob-genotoxic (tob-genotoxic/)
+         Score: 12/100 (LOW)
+
+  [256/317] Scanning tob-gh-cli (tob-gh-cli/)
+         Score: 0/100 (LOW)
+
+  [257/317] Scanning tob-git-cleanup (tob-git-cleanup/)
+         Score: 0/100 (LOW)
+
+  [258/317] Scanning tob-github-triage (tob-github-triage/)
+         Score: 0/100 (LOW)
+
+  [259/317] Scanning tob-graph-evolution (tob-graph-evolution/)
+         Score: 7/100 (LOW)
+
+  [260/317] Scanning tob-guidelines-advisor (tob-guidelines-advisor/)
+         Score: 0/100 (LOW)
+
+  [261/317] Scanning tob-harness-writing (tob-harness-writing/)
+         Score: 0/100 (LOW)
+
+  [262/317] Scanning tob-interpreting-culture-index 
+(tob-interpreting-culture-index/)
+         Score: 85/100 (CRITICAL)
+
+  [263/317] Scanning tob-let-fate-decide (tob-let-fate-decide/)
+         Score: 85/100 (CRITICAL)
+
+  [264/317] Scanning tob-libafl (tob-libafl/)
+         Score: 0/100 (LOW)
+
+  [265/317] Scanning tob-libfuzzer (tob-libfuzzer/)
+         Score: 0/100 (LOW)
+
+  [266/317] Scanning tob-mermaid-to-proverif (tob-mermaid-to-proverif/)
+         Score: 0/100 (LOW)
+
+  [267/317] Scanning tob-modern-python (tob-modern-python/)
+         Score: 11/100 (LOW)
+
+  [268/317] Scanning tob-mutation-testing (tob-mutation-testing/)
+         Score: 0/100 (LOW)
+
+  [269/317] Scanning tob-open-sourcing (tob-open-sourcing/)
+         Score: 0/100 (LOW)
+
+  [270/317] Scanning tob-ossfuzz (tob-ossfuzz/)
+         Score: 7/100 (LOW)
+
+  [271/317] Scanning tob-property-based-testing (tob-property-based-testing/)
+         Score: 0/100 (LOW)
+
+  [272/317] Scanning tob-rust-review (tob-rust-review/)
+         Score: 21/100 (MEDIUM)
+
+  [273/317] Scanning tob-ruzzy (tob-ruzzy/)
+         Score: 0/100 (LOW)
+
+  [274/317] Scanning tob-sarif-parsing (tob-sarif-parsing/)
+         Score: 52/100 (HIGH)
+
+  [275/317] Scanning tob-second-opinion (tob-second-opinion/)
+         Score: 20/100 (LOW)
+
+  [276/317] Scanning tob-secure-workflow-guide (tob-secure-workflow-guide/)
+         Score: 7/100 (LOW)
+
+  [277/317] Scanning tob-semgrep (tob-semgrep/)
+         Score: 51/100 (HIGH)
+
+  [278/317] Scanning tob-semgrep-rule-creator (tob-semgrep-rule-creator/)
+         Score: 15/100 (LOW)
+
+  [279/317] Scanning tob-semgrep-rule-variant-creator 
+(tob-semgrep-rule-variant-creator/)
+         Score: 6/100 (LOW)
+
+  [280/317] Scanning tob-sharp-edges (tob-sharp-edges/)
+         Score: 100/100 (CRITICAL)
+
+  [281/317] Scanning tob-skill-improver (tob-skill-improver/)
+         Score: 0/100 (LOW)
+
+  [282/317] Scanning tob-slicing-code-context (tob-slicing-code-context/)
+         Score: 28/100 (MEDIUM)
+
+  [283/317] Scanning tob-solana-vulnerability-scanner 
+(tob-solana-vulnerability-scanner/)
+         Score: 0/100 (LOW)
+
+  [284/317] Scanning tob-spec-to-code-compliance (tob-spec-to-code-compliance/)
+         Score: 0/100 (LOW)
+
+  [285/317] Scanning tob-substrate-vulnerability-scanner 
+(tob-substrate-vulnerability-scanner/)
+         Score: 7/100 (LOW)
+
+  [286/317] Scanning tob-supply-chain-risk-auditor 
+(tob-supply-chain-risk-auditor/)
+         Score: 0/100 (LOW)
+
+  [287/317] Scanning tob-testing-handbook-generator 
+(tob-testing-handbook-generator/)
+         Score: 76/100 (HIGH)
+
+  [288/317] Scanning tob-token-integration-analyzer 
+(tob-token-integration-analyzer/)
+         Score: 0/100 (LOW)
+
+  [289/317] Scanning tob-ton-vulnerability-scanner 
+(tob-ton-vulnerability-scanner/)
+         Score: 7/100 (LOW)
+
+  [290/317] Scanning tob-trailmark (tob-trailmark/)
+         Score: 0/100 (LOW)
+
+  [291/317] Scanning tob-trailmark-finding-triage 
+(tob-trailmark-finding-triage/)
+         Score: 0/100 (LOW)
+
+  [292/317] Scanning tob-trailmark-review-gate (tob-trailmark-review-gate/)
+         Score: 0/100 (LOW)
+
+  [293/317] Scanning tob-trailmark-structural (tob-trailmark-structural/)
+         Score: 0/100 (LOW)
+
+  [294/317] Scanning tob-trailmark-summary (tob-trailmark-summary/)
+         Score: 0/100 (LOW)
+
+  [295/317] Scanning tob-trailmark-variant-neighborhood 
+(tob-trailmark-variant-neighborhood/)
+         Score: 0/100 (LOW)
+
+  [296/317] Scanning tob-variant-analysis (tob-variant-analysis/)
+         Score: 0/100 (LOW)
+
+  [297/317] Scanning tob-vector-forge (tob-vector-forge/)
+         Score: 5/100 (LOW)
+
+  [298/317] Scanning tob-vulnerability-triage-brocards 
+(tob-vulnerability-triage-brocards/)
+         Score: 6/100 (LOW)
+
+  [299/317] Scanning tob-wycheproof (tob-wycheproof/)
+         Score: 0/100 (LOW)
+
+  [300/317] Scanning tob-yara-rule-authoring (tob-yara-rule-authoring/)
+         Score: 100/100 (CRITICAL)
+
+  [301/317] Scanning tob-zeroize-audit (tob-zeroize-audit/)
+         Score: 100/100 (CRITICAL)
+
+  [302/317] Scanning use-railway (use-railway/)
+         Score: 100/100 (CRITICAL)
+
+  [303/317] Scanning value-proposition-and-pricing 
+(value-proposition-and-pricing/)
+         Score: 0/100 (LOW)
+
+  [304/317] Scanning venture-skills-root (venture-skills-root/)
+         Score: 0/100 (LOW)
+
+  [305/317] Scanning vercel-cli-with-tokens (vercel-cli-with-tokens/)
+         Score: 16/100 (LOW)
+
+  [306/317] Scanning vercel-composition-patterns (vercel-composition-patterns/)
+         Score: 20/100 (LOW)
+
+  [307/317] Scanning vercel-deploy-to-vercel (vercel-deploy-to-vercel/)
+         Score: 26/100 (MEDIUM)
+
+  [308/317] Scanning vercel-optimize (vercel-optimize/)
+         Score: 62/100 (HIGH)
+
+  [309/317] Scanning vercel-react-best-practices (vercel-react-best-practices/)
+         Score: 23/100 (MEDIUM)
+
+  [310/317] Scanning vercel-react-native-skills (vercel-react-native-skills/)
+         Score: 14/100 (LOW)
+
+  [311/317] Scanning vercel-react-view-transitions 
+(vercel-react-view-transitions/)
+         Score: 7/100 (LOW)
+
+  [312/317] Scanning vercel-web-design-guidelines 
+(vercel-web-design-guidelines/)
+         Score: 0/100 (LOW)
+
+  [313/317] Scanning vercel-writing-guidelines (vercel-writing-guidelines/)
+         Score: 0/100 (LOW)
+
+  [314/317] Scanning visual-design-foundations (visual-design-foundations/)
+         Score: 0/100 (LOW)
+
+  [315/317] Scanning wcag-audit-patterns (wcag-audit-patterns/)
+         Score: 10/100 (LOW)
+
+  [316/317] Scanning web-component-design (web-component-design/)
+         Score: 0/100 (LOW)
+
+  [317/317] Scanning win-loss-review (win-loss-review/)
+         Score: 0/100 (LOW)
+
+
+═══ Multi-Skill Summary ═══
+
+  Skill                          Score    Severity     Findings   Execution 
+  ────────────────────────────── ──────── ──────────── ────────── ──────────
+  ab-testing                     0        LOW          0          successful
+  academic-literature-review     14       LOW          2          successful
+  accessibility-compliance       0        LOW          0          successful
+  account-planning               0        LOW          0          successful
+  analytics                      0        LOW          1          successful
+  android-adaptive-ui            3        LOW          2          successful
+  android-agp-9-upgrade          3        LOW          2          successful
+  android-appfunctions           3        LOW          2          successful
+  android-camerax                3        LOW          2          successful
+  android-cli                    60       HIGH         8          successful
+  android-compose-theming        3        LOW          2          successful
+  android-display-glasses-with-jetpack-compose-glimmer 16       LOW          4  
+successful
+  android-edge-to-edge           3        LOW          2          successful
+  android-engage-sdk-integration 14       LOW          4          successful
+  android-intent-security        3        LOW          2          successful
+  android-leanback-to-compose-tv-migration 3        LOW          2          
+successful
+  android-media3-cast-integration 3        LOW          2          successful
+  android-migrate-to-compose     3        LOW          2          successful
+  android-navigation-3           9        LOW          4          successful
+  android-play-billing-library-version-upgrade 3        LOW          2          
+successful
+  android-play-policy-insights   10       LOW          3          successful
+  android-profiler               9        LOW          3          successful
+  android-r8-analyzer            3        LOW          2          successful
+  android-testing-setup          3        LOW          2          successful
+  android-verified-email         3        LOW          2          successful
+  android-wear-compose-m3        21       MEDIUM       9          successful
+  anthropic-algorithmic-art      3        LOW          2          successful
+  anthropic-brand-guidelines     3        LOW          2          successful
+  anthropic-canvas-design        5        LOW          29         successful
+  anthropic-claude-api           100      CRITICAL     52         successful
+  anthropic-doc-coauthoring      0        LOW          0          successful
+  anthropic-docx                 75       HIGH         24         successful
+  anthropic-frontend-design      17       LOW          3          successful
+  anthropic-internal-comms       3        LOW          2          successful
+  anthropic-mcp-builder          69       HIGH         15         successful
+  anthropic-pdf                  7        LOW          1          successful
+  anthropic-pptx                 75       HIGH         23         successful
+  anthropic-skill-creator        76       HIGH         9          successful
+  anthropic-slack-gif-creator    10       LOW          8          successful
+  anthropic-theme-factory        3        LOW          2          successful
+  anthropic-web-artifacts-builder 3        LOW          2          successful
+  anthropic-webapp-testing       68       HIGH         7          successful
+  anthropic-xlsx                 75       HIGH         24         successful
+  api-design-principles          0        LOW          1          successful
+  architecture-decision-records  18       LOW          1          successful
+  architecture-patterns          0        LOW          0          successful
+  atlas-antigravity-principles   40       MEDIUM       3          successful
+  atlas-api-bug-bounty           57       HIGH         23         successful
+  atlas-api-hacking              100      CRITICAL     15         successful
+  atlas-bugcrowd-vrt             0        LOW          0          successful
+  atlas-business-logic           0        LOW          0          successful
+  atlas-chaining                 0        LOW          0          successful
+  atlas-code-review              10       LOW          2          successful
+  atlas-continuous-learning      20       LOW          5          successful
+  atlas-idor-testing             0        LOW          0          successful
+  atlas-jwt-attacks              23       MEDIUM       2          successful
+  atlas-mass-assignment          0        LOW          0          successful
+  atlas-oauth-oidc-attacks       0        LOW          0          successful
+  atlas-opencode-principles      7        LOW          1          successful
+  atlas-pre-submission-verification 11       LOW          4          successful
+  atlas-recon-to-exploitation    100      CRITICAL     30         successful
+  atlas-saml-attacks             0        LOW          0          successful
+  atlas-skill-quality-audit      100      CRITICAL     21         successful
+  atlas-source-code-audit        55       HIGH         8          successful
+  atlas-ssrf-testing             22       MEDIUM       1          successful
+  atlas-supabase-studio          26       MEDIUM       2          successful
+  atlas-system-design            6        LOW          1          successful
+  attack-tree-construction       0        LOW          0          successful
+  attribution                    6        LOW          1          successful
+  auth-implementation-patterns   17       LOW          1          successful
+  bd-context                     0        LOW          0          successful
+  before-you-build               0        LOW          0          successful
+  brand-landingpage              8        LOW          1          successful
+  business-need-to-prd           0        LOW          0          successful
+  choicebank-baas                0        LOW          0          successful
+  churn-prevention               0        LOW          1          successful
+  claimable-postgres             37       MEDIUM       12         successful
+  competitive-intelligence       0        LOW          0          successful
+  competitive-landscape          0        LOW          0          successful
+  content-strategy               0        LOW          0          successful
+  context-driven-development     0        LOW          0          successful
+  copywriting                    0        LOW          0          successful
+  cro                            0        LOW          1          successful
+  customer-research              0        LOW          0          successful
+  dart-add-unit-test             0        LOW          0          successful
+  dart-build-cli-app             0        LOW          0          successful
+  dart-collect-coverage          0        LOW          0          successful
+  dart-fix-runtime-errors        0        LOW          0          successful
+  dart-generate-test-mocks       5        LOW          3          successful
+  dart-migrate-to-checks-package 0        LOW          0          successful
+  dart-resolve-package-conflicts 0        LOW          0          successful
+  dart-run-static-analysis       0        LOW          0          successful
+  dart-setup-ffi-assets          0        LOW          0          successful
+  dart-use-ffigen                0        LOW          0          successful
+  dart-use-pattern-matching      0        LOW          0          successful
+  dart-use-primary-constructors  0        LOW          0          successful
+  data-storytelling              0        LOW          0          successful
+  deployment-pipeline-design     11       LOW          5          successful
+  design-system-patterns         4        LOW          1          successful
+  discovery-call                 0        LOW          0          successful
+  e2e-testing-patterns           7        LOW          4          successful
+  emails                         0        LOW          0          successful
+  employment-contract-templates  0        LOW          1          successful
+  expo-eas-app-stores            12       LOW          13         successful
+  expo-eas-hosting               22       MEDIUM       9          successful
+  expo-eas-observe               12       LOW          6          successful
+  expo-eas-simulator             21       MEDIUM       102        successful
+  expo-eas-update-insights       7        LOW          1          successful
+  expo-eas-workflows             45       MEDIUM       8          successful
+  expo-expo-app-clip             18       LOW          4          successful
+  expo-expo-brownfield           23       MEDIUM       30         successful
+  expo-expo-data-fetching        36       MEDIUM       12         successful
+  expo-expo-dev-client           10       LOW          2          successful
+  expo-expo-dom                  7        LOW          1          successful
+  expo-expo-examples             12       LOW          13         successful
+  expo-expo-module               12       LOW          9          successful
+  expo-expo-native-ui            10       LOW          7          successful
+  expo-expo-project-structure    7        LOW          1          successful
+  expo-expo-router               7        LOW          1          successful
+  expo-expo-skill-feedback       10       LOW          6          successful
+  expo-expo-tailwind-setup       7        LOW          1          successful
+  expo-expo-ui                   10       LOW          5          successful
+  expo-expo-upgrade              12       LOW          14         successful
+  expo-expo-web-to-native        10       LOW          3          successful
+  feature-traceability           0        LOW          0          successful
+  flutter-add-integration-test   0        LOW          0          successful
+  flutter-add-widget-preview     0        LOW          0          successful
+  flutter-add-widget-test        0        LOW          0          successful
+  flutter-apply-architecture-best-practices 0        LOW          0          
+successful
+  flutter-build-responsive-layout 0        LOW          0          successful
+  flutter-dart-add-unit-test     0        LOW          0          successful
+  flutter-dart-build-cli-app     0        LOW          0          successful
+  flutter-dart-collect-coverage  0        LOW          0          successful
+  flutter-dart-fix-runtime-errors 0        LOW          0          successful
+  flutter-dart-generate-test-mocks 5        LOW          3          successful
+  flutter-dart-migrate-to-checks-package 0        LOW          0          
+successful
+  flutter-dart-resolve-package-conflicts 0        LOW          0          
+successful
+  flutter-dart-run-static-analysis 0        LOW          0          successful
+  flutter-dart-setup-ffi-assets  0        LOW          0          successful
+  flutter-dart-use-ffigen        0        LOW          0          successful
+  flutter-dart-use-pattern-matching 0        LOW          0          successful
+  flutter-dart-use-primary-constructors 0        LOW          0          
+successful
+  flutter-fix-layout-issues      0        LOW          0          successful
+  flutter-implement-json-serialization 5        LOW          2          
+successful
+  flutter-setup-declarative-routing 7        LOW          1          successful
+  flutter-setup-localization     0        LOW          0          successful
+  flutter-use-http-package       0        LOW          0          successful
+  gdpr-data-handling             20       LOW          1          successful
+  google-bigquery-basics         0        LOW          0          successful
+  google-cloud-run-basics        20       LOW          1          successful
+  google-earth-engine            0        LOW          0          successful
+  google-gcloud                  8        LOW          1          successful
+  google-gemini-api              0        LOW          0          successful
+  google-gke-basics              6        LOW          5          successful
+  hodaripay-adr                  0        LOW          0          successful
+  hodaripay-backend-debugging    22       MEDIUM       2          successful
+  hodaripay-choicebank           0        LOW          0          successful
+  hodaripay-docs-workflow        21       MEDIUM       1          successful
+  hodaripay-fintech-brs          38       MEDIUM       2          successful
+  hodaripay-fintech-cicd         8        LOW          1          successful
+  hodaripay-flutter-web-ux       0        LOW          0          successful
+  hodaripay-testing              0        LOW          0          successful
+  incident-runbook-templates     16       LOW          3          successful
+  interaction-design             0        LOW          0          successful
+  kpi-dashboard-design           0        LOW          0          successful
+  launch                         0        LOW          0          successful
+  launch-readiness               0        LOW          0          successful
+  manuscript-evidence-revision   23       MEDIUM       5          successful
+  market-segmentation            0        LOW          0          successful
+  market-sizing-analysis         0        LOW          0          successful
+  marketing-plan                 6        LOW          1          successful
+  marketing-psychology           0        LOW          0          successful
+  microservices-patterns         0        LOW          0          successful
+  mobile-android-design          0        LOW          0          successful
+  mobile-ios-design              0        LOW          0          successful
+  neon                           12       LOW          5          successful
+  neon-ai-gateway                14       LOW          2          successful
+  neon-functions                 10       LOW          2          successful
+  neon-object-storage            14       LOW          2          successful
+  neon-postgres                  7        LOW          2          successful
+  neon-postgres-branches         7        LOW          1          successful
+  neon-postgres-egress-optimizer 7        LOW          1          successful
+  nextjs-app-router-patterns     5        LOW          1          successful
+  nodejs-backend-patterns        0        LOW          0          successful
+  objection-handling             0        LOW          0          successful
+  on-call-handoff-patterns       0        LOW          0          successful
+  onboarding                     0        LOW          0          successful
+  openapi-spec-generation        5        LOW          1          successful
+  outbound-sequencing            0        LOW          0          successful
+  pci-compliance                 0        LOW          0          successful
+  pipeline-forecast              0        LOW          0          successful
+  planet-api                     14       LOW          8          successful
+  postgresql-table-design        6        LOW          1          successful
+  postmortem-writing             0        LOW          0          successful
+  prd-to-system-design           0        LOW          0          successful
+  product-discovery              0        LOW          0          successful
+  proposal-and-quote             0        LOW          0          successful
+  prospect-research              0        LOW          0          successful
+  qbr-and-renewal                0        LOW          0          successful
+  rebuttal-writing               0        LOW          0          successful
+  research-presentation-slides   0        LOW          0          successful
+  responsive-design              0        LOW          0          successful
+  revops                         8        LOW          1          successful
+  risk-metrics-calculation       0        LOW          0          successful
+  sales-enablement               0        LOW          1          successful
+  schema                         4        LOW          1          successful
+  scholarly-writing-refiner      0        LOW          0          successful
+  screen-reader-testing          0        LOW          0          successful
+  secrets-management             7        LOW          1          successful
+  security-by-design             0        LOW          0          successful
+  security-requirement-extraction 0        LOW          0          successful
+  seo-audit                      0        LOW          0          successful
+  site-architecture              0        LOW          0          successful
+  slo-implementation             0        LOW          0          successful
+  smileid-kyc                    0        LOW          0          successful
+  social-publishing              7        LOW          1          successful
+  sop-to-automation              0        LOW          0          successful
+  sql-optimization-patterns      0        LOW          0          successful
+  startup-financial-modeling     0        LOW          0          successful
+  startup-metrics-framework      8        LOW          1          successful
+  stride-analysis-patterns       0        LOW          0          successful
+  tailwind-design-system         0        LOW          0          successful
+  team-communication-protocols   0        LOW          0          successful
+  threat-mitigation-mapping      0        LOW          0          successful
+  tob-address-sanitizer          0        LOW          0          successful
+  tob-aflpp                      38       MEDIUM       4          successful
+  tob-agentic-actions-auditor    2        LOW          1          successful
+  tob-algorand-vulnerability-scanner 87       CRITICAL     7          successful
+  tob-atheris                    26       MEDIUM       2          successful
+  tob-audit-augmentation         0        LOW          0          successful
+  tob-audit-context-building     0        LOW          0          successful
+  tob-audit-prep-assistant       20       LOW          1          successful
+  tob-burpsuite-project-parser   36       MEDIUM       3          successful
+  tob-c-review                   21       MEDIUM       1          successful
+  tob-cairo-vulnerability-scanner 30       MEDIUM       2          successful
+  tob-cargo-fuzz                 0        LOW          0          successful
+  tob-chrome-mcp-troubleshooting 70       HIGH         5          successful
+  tob-code-maturity-assessor     20       LOW          1          successful
+  tob-codeql                     0        LOW          0          successful
+  tob-constant-time-analysis     15       LOW          4          successful
+  tob-constant-time-testing      12       LOW          5          successful
+  tob-cosmos-vulnerability-scanner 0        LOW          0          successful
+  tob-coverage-analysis          0        LOW          0          successful
+  tob-crypto-protocol-diagram    0        LOW          0          successful
+  tob-devcontainer-setup         100      CRITICAL     13         successful
+  tob-diagramming-code           0        LOW          0          successful
+  tob-differential-review        0        LOW          0          successful
+  tob-dimensional-analysis       0        LOW          0          successful
+  tob-dwarf-expert               0        LOW          0          successful
+  tob-entry-point-analyzer       0        LOW          2          successful
+  tob-firebase-apk-scanner       16       LOW          2          successful
+  tob-fp-check                   7        LOW          1          successful
+  tob-fuzzing-dictionary         0        LOW          0          successful
+  tob-fuzzing-obstacles          0        LOW          0          successful
+  tob-genotoxic                  12       LOW          3          successful
+  tob-gh-cli                     0        LOW          0          successful
+  tob-git-cleanup                0        LOW          0          successful
+  tob-github-triage              0        LOW          0          successful
+  tob-graph-evolution            7        LOW          1          successful
+  tob-guidelines-advisor         0        LOW          0          successful
+  tob-harness-writing            0        LOW          0          successful
+  tob-interpreting-culture-index 85       CRITICAL     4          successful
+  tob-let-fate-decide            85       CRITICAL     12         successful
+  tob-libafl                     0        LOW          0          successful
+  tob-libfuzzer                  0        LOW          0          successful
+  tob-mermaid-to-proverif        0        LOW          0          successful
+  tob-modern-python              11       LOW          3          successful
+  tob-mutation-testing           0        LOW          1          successful
+  tob-open-sourcing              0        LOW          0          successful
+  tob-ossfuzz                    7        LOW          1          successful
+  tob-property-based-testing     0        LOW          0          successful
+  tob-rust-review                21       MEDIUM       1          successful
+  tob-ruzzy                      0        LOW          0          successful
+  tob-sarif-parsing              52       HIGH         3          successful
+  tob-second-opinion             20       LOW          3          successful
+  tob-secure-workflow-guide      7        LOW          1          successful
+  tob-semgrep                    51       HIGH         8          successful
+  tob-semgrep-rule-creator       15       LOW          2          successful
+  tob-semgrep-rule-variant-creator 6        LOW          2          successful
+  tob-sharp-edges                100      CRITICAL     22         successful
+  tob-skill-improver             0        LOW          0          successful
+  tob-slicing-code-context       28       MEDIUM       2          successful
+  tob-solana-vulnerability-scanner 0        LOW          0          successful
+  tob-spec-to-code-compliance    0        LOW          0          successful
+  tob-substrate-vulnerability-scanner 7        LOW          1          
+successful
+  tob-supply-chain-risk-auditor  0        LOW          0          successful
+  tob-testing-handbook-generator 76       HIGH         6          successful
+  tob-token-integration-analyzer 0        LOW          0          successful
+  tob-ton-vulnerability-scanner  7        LOW          1          successful
+  tob-trailmark                  0        LOW          0          successful
+  tob-trailmark-finding-triage   0        LOW          0          successful
+  tob-trailmark-review-gate      0        LOW          0          successful
+  tob-trailmark-structural       0        LOW          0          successful
+  tob-trailmark-summary          0        LOW          0          successful
+  tob-trailmark-variant-neighborhood 0        LOW          0          successful
+  tob-variant-analysis           0        LOW          0          successful
+  tob-vector-forge               5        LOW          2          successful
+  tob-vulnerability-triage-brocards 6        LOW          1          successful
+  tob-wycheproof                 0        LOW          0          successful
+  tob-yara-rule-authoring        100      CRITICAL     11         successful
+  tob-zeroize-audit              100      CRITICAL     14         successful
+  use-railway                    100      CRITICAL     28         successful
+  value-proposition-and-pricing  0        LOW          0          successful
+  venture-skills-root            0        LOW          0          successful
+  vercel-cli-with-tokens         16       LOW          10         successful
+  vercel-composition-patterns    20       LOW          1          successful
+  vercel-deploy-to-vercel        26       MEDIUM       3          successful
+  vercel-optimize                62       HIGH         6          successful
+  vercel-react-best-practices    23       MEDIUM       4          successful
+  vercel-react-native-skills     14       LOW          4          successful
+  vercel-react-view-transitions  7        LOW          1          successful
+  vercel-web-design-guidelines   0        LOW          0          successful
+  vercel-writing-guidelines      0        LOW          0          successful
+  visual-design-foundations      0        LOW          1          successful
+  wcag-audit-patterns            10       LOW          2          successful
+  web-component-design           0        LOW          0          successful
+  win-loss-review                0        LOW          0          successful
+
+Combined report saved to: /tmp/skillspector-weekly.json
+WARNING [skillspector.nodes.analyzers.osv_client] Processing 10 of 17 vulnerabilities, truncating the rest
+WARNING [skillspector.nodes.analyzers.osv_client] Processing 10 of 214 vulnerabilities, truncating the rest
+WARNING [skillspector.nodes.analyzers.osv_client] Processing 10 of 16 vulnerabilities, truncating the rest
+WARNING [skillspector.nodes.analyzers.osv_client] Processing 10 of 12 vulnerabilities, truncating the rest
+WARNING [skillspector.nodes.analyzers.osv_client] Processing 10 of 62 vulnerabilities, truncating the rest

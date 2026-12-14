@@ -1,0 +1,35 @@
+=== capability tiers (what each skill can do) ===
+  T3 credential/privilege   21 skills   hash-tracked 4
+  T2 network-egress        39 skills   hash-tracked 11
+  T1 local-exec            21 skills   hash-tracked 0
+  T0 instruction-only     528 skills   hash-tracked 172
+                             
+  code-bearing skills at T2+: 60  (read their scripts, not their prose)
+  instruction-only skills naming net/cred/install steps: 271  (graded on text, not queued)
+
+  ACTION QUEUE — code-bearing, high capability, no recorded hash (45):
+    T3 credential/privilege analyzing-api-gateway-access-logs      ships scripts, credential path
+    T3 credential/privilege analyzing-docker-container-forensics   ships scripts, process exec, network egress, credential path
+    T3 credential/privilege blocked-page-recovery                  ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege blog-drafting                          ships scripts, process exec, network egress, env access, env+network chain
+    T3 credential/privilege comfyui                                ships scripts, process exec, network egress, env access, env+network chain
+    T3 credential/privilege evm                                    ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege github                                 ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege github-auth                            ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege godmode                                ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege google-workspace                       ships scripts, process exec, network egress, env access, env+network chain
+    T3 credential/privilege grounded-citations                     ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege linear                                 ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege osint-investigation                    ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege planet-api                             ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege planet-api                             ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege solana                                 ships scripts, network egress, env access, env+network chain
+    T3 credential/privilege watchers                               ships scripts, network egress, env access, env+network chain
+    T2 network-egress      academic-literature-review             ships scripts, network egress
+    T2 network-egress      academic-literature-review             ships scripts, network egress
+    T2 network-egress      ai-crime-watch-series                  ships scripts, process exec, network egress
+    … 25 more  (--json for the full list)
+
+Tier is a capability SHAPE, not a verdict. A T3 on a skill that documents
+reading its own API key is the expected profile; the finding is a gap
+between that capability and what the prose admits.
