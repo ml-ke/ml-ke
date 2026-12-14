@@ -4980,3 +4980,53 @@ belongs to `tuesday-ai-update`; do not stage. (c) The two November backfills are
 (d) Unclaimed tutorial subjects after this post: per-dataset decoder calibration, language-id threshold
 sweeps (check `annotation-budget-language-classifier`), EMA checkpoint averaging, protein-sequence
 tokenizer/encoder cost (TerraBase files would support it), and prefix-cache hit-rate accounting.
+
+## Publishing note: 2026-12-14 (Lane A, positive AI story)
+
+**Post.** `2026-12-14-genai-for-good-corpus-before-chatbot.md`, "The Corpus Before the Chatbot:
+Reading the Three GenAI for Good Winners" — slug `/posts/genai-for-good-corpus-before-chatbot/`,
+cover `assets/blog/cover-genai-for-good-corpus-before-chatbot.svg` + WebP, categories [AI in Africa,
+AI Engineering].
+
+**Lane/story.** Lane A. IEEE Spectrum's 7 December 2026 progress report on the first IEEE/ITU GenAI
+for Good Challenge winners: AgriConnect Lesotho (Keletso, district-curated agronomy RAG, maize and
+beans, 14 extension workers / two districts pilot), Innov8AI (ASante, The Gambia, ministry-curated
+NCD guidance), PolisenseAI (MEWA, Bangladesh, Bengali voice/SMS drought and weather advice).
+Winners were announced July 2026; the post states that date and treats the December report as the
+news hook (Spectrum `datePublished` 2026-12-07T19:00:01Z, verified in page metadata).
+Angle: the corpus owner and the answerability gate, differentiated from the Aug 2 language-RAG post
+and the Sep 19 recall@k post (both linked). One toy stdlib block reproduces the district metadata
+filter, the score threshold, the citation field, and the ablation showing a filterless Maseru maize
+query ties 4-4 with the Leribe bean/maize chunk and returns `leribe-maize`.
+
+**Sources** (body-level): IEEE Spectrum 7 Dec 2026 (Pepitone) — winners, all three prototypes,
+Lesotho/Gambia/Bangladesh numbers, Galdos/Thamae quotes; ITU challenge page — launch 7 Oct 2025,
+300+ / 79 countries / 80+ experts / 9 finalists, two phases, open-sourcing, timeline; IEEE HT
+first-edition page — three use cases, UN partners, "transition ownership"; ITU GENIE.AI page —
+hybrid RAG, OPEA, GovStack, Apache 2.0; Jobe et al. eClinicalMedicine 2023;64:102226 (LSHTM PDF) —
+47.0% prevalence, 54.7% awareness (45.3% unaware), 32.5% treated, 10.0% controlled, n=9,171 aged 35+;
+FAO Lesotho family-farming page — 80% smallholder food share; WFP Lesotho — nearly half below food
+poverty line; World Today News 14 Dec 2026 as a cross-check re-report; RAGAS arXiv:2309.15217.
+
+**Verification.** Prose gate PASS (3,082 checker words, 0 prose em dashes, 0 title-case headings,
+0 emoji). Front matter 202 files / 0 errors (2 pre-existing warnings elsewhere). `verify-post-code.py`
+OK; 1 python block + 1 `text` fence paired inline, stdout byte-identical, deterministic across repeat
+runs; prose figures asserted against stdout (3 of 4 answerable, 4 chunks / 2 districts, scores 4/4/3/1,
+escalation row). No `post_url`, no `cover:`, no `.png` path; all five `/posts/` links resolve.
+
+**Word count.** 3,819 full body / 3,326 code-excluded / 3,082 checker, against siblings Dec 10
+3,853/3,378/3,089, Dec 12 3,554/2,893/2,574, Dec 4 2,486 checker. In band on all three measures.
+
+**Commit / deploy.** `a78bf4c` (post + SVG + WebP). Build 49272956044 completed success at 1m37s;
+`/posts/genai-for-good-corpus-before-chatbot/` 200 on first attempt; homepage lists it; cover WebP 200;
+title tag correct.
+
+**Gap inventory.** `.scheduled/` still empty. Still NO post for Friday 20 or Saturday 21 November.
+
+**Next-session actions.** (a) Tuesday 15 December belongs to `tuesday-ai-update`; do not stage.
+(b) Wednesday 16 December: Lane B tutorial (last post was Dec 14 Lane A). Unclaimed subjects:
+per-dataset decoder calibration, language-id threshold sweeps (check `annotation-budget-language-classifier`),
+EMA checkpoint averaging, prefix-cache hit-rate accounting, a grounded-answer audit harness that scores
+answerable-with-source / wrong-scope / escalation rates against a labelled set (the GenAI for Good post
+names these as the measures to report; a runnable version would be the fitting follow-up). (c) The two
+November backfills are still owed (20/21 Nov).
