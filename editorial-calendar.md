@@ -5030,3 +5030,48 @@ EMA checkpoint averaging, prefix-cache hit-rate accounting, a grounded-answer au
 answerable-with-source / wrong-scope / escalation rates against a labelled set (the GenAI for Good post
 names these as the measures to report; a runnable version would be the fitting follow-up). (c) The two
 November backfills are still owed (20/21 Nov).
+
+---
+
+## Publishing note — Tuesday 15 December 2026 (`tuesday-ai-update` cron)
+
+**Published:** `_posts/2026-12-15-tuesday-ai-update.md` → https://ml.co.ke/posts/tuesday-ai-update/
+(shared permalink, newest file wins). Cover reused: `/assets/img/cover-global-ai-roundup-july-2026.webp`.
+Commit `4629a65`; build `49525670697` completed **success** at 1m39s (the ATLAS backup run on
+`49525326519` was cancelled, superseded by this commit). Live permalink 200, title tag correct, body
+text present ("Voxtral Mini 4B"), verified after the build.
+
+**Length:** 1,697 naive body words / 1,397 checker words, 0 prose em dashes, 0 title-case headings,
+0 emoji (`check-prose-style.py` PASS). Siblings for calibration: Dec 8 = 1,565 naive / 1,431 checker;
+Dec 1 = 1,374 / 1,277. Naive is higher only because the reference list has 19 entries (7 last week);
+checker words land 2% under the newest sibling.
+
+**Coverage:** GPT-6.3 Astra persistent mode + pricing (Spotlight), DeepSeek-V4.1-Flash-1214 on Nvidia +
+Huawei Ascend 950DT, DeepSeek $250bn IPO and Huawei's 1M Ascend shipments (China), Macron's Mistral
+funding plea and the €15M vulnerability-remediation Grand Challenge (Europe), Meta Muse across six
+Gulf states (MENA), EAC AI strategy, Morocco's planned law, Mistral/Morocco Darija model and the
+African Youth Survey (Africa), Brazil's INIA in Recife (Latin America), Nvidia's 14.04% of LTN
+Compute (South Asia), Astra ratings, Anthropic's cryptography policy ban, 17 states' unemployment
+portals and NYT v SpaceXSI + Time person of the year (Western). Russia skipped: nothing fresh and
+non-criminal surfaced this week.
+
+**Verification notes.** Front matter check: 203 files / 0 errors (2 pre-existing warnings elsewhere).
+All 19 URLs are inline-linked and status-checked: 200 for 12; 403 for thenewstack/Guardian (fetched
+successfully earlier via `extract-web-text.py`), 401 for the two Reuters links (standard hostile
+bot response, citations kept), 000 for time.com/kenyanews.go.ke/arabnews.com (TLS/timeouts); Time's
+POTY confirmed via time.com slug + Reuters/BBC search results, Arab News content confirmed by Khaleej
+Times and cryptobriefing mirrors, KNA extracted successfully before commit. No `post_url`, no
+`cover:`, no `.png` path.
+
+**Anchors now consumed** (do not re-quote as new): Astra's 24-hour persistent mode, 67.3%
+Terminal-Bench 4.1, $4.40 vs Fable 5.2's $49.98 per task, $8/$40 and 1.05M context, the Critical
+cyber / High bio-chem-self-improvement ratings, 17 states / 7 portals offline, Anthropic's 8 Dec
+cryptography prohibition, DeepSeek 61.1% / 39.2% / 83.3 OSWorld / Kimi 68.2% / Opus 5.5 66.4%,
+Huawei's 1M Ascend units and Eric Xu's supply remark, Macron's "our best hope", the €15M ECCC
+challenge, Meta Muse's six Gulf markets, EAC 2026-2031 strategies + €28M EU programme, Morocco's
+three-tier law, Voxtral's 480ms / 8.82% CER / Apache 2.0, the 4,901-person survey (35%, Rwanda 57%,
+Kenya 39%, Nigeria 28%, Chad 13%), Brazil's R$120.65M INIA, and Nvidia's $24M LTN stake.
+
+**Next-session actions.** (a) Wednesday 16 December is Lane B (tutorial) — grep `_posts/` for the
+subject before writing; `.scheduled/` is empty. (b) Two November backfills (20/21 Nov) are still owed.
+(c) Tuesday 22 December belongs to this cron, do not stage.
