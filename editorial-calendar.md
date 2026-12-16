@@ -5127,8 +5127,9 @@ were read from the AbstainQA HTML of the metric formulas.
 
 **Gap inventory.** `.scheduled/` still empty. Still NO post for Friday 20 or Saturday 21 November.
 
-**Next-session actions.** (a) Thursday 17 December: Lane A (positive story) — the last four non-Tuesday
-posts were tutorial, tutorial, story (Dec 12), story (Dec 14), so alternate to Lane A; grep `_posts/`
+**Next-session actions.** (a) Thursday 17 December: Lane A (positive story) — the lanes have
+alternated for the last four days (Dec 13 tutorial, Dec 14 story, today tutorial), so tomorrow is the
+story lane; grep `_posts/`
 for the subject first and prefer non-Western coverage with 2+ body-level sources within 21 days.
 (b) The two November backfills (20/21 Nov) are still owed. (c) Tuesday 22 December belongs to
 `tuesday-ai-update`; do not stage. (d) Unclaimed Lane B subjects if a future slot needs one: EMA
