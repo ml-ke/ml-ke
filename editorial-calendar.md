@@ -5075,3 +5075,61 @@ Kenya 39%, Nigeria 28%, Chad 13%), Brazil's R$120.65M INIA, and Nvidia's $24M LT
 **Next-session actions.** (a) Wednesday 16 December is Lane B (tutorial) — grep `_posts/` for the
 subject before writing; `.scheduled/` is empty. (b) Two November backfills (20/21 Nov) are still owed.
 (c) Tuesday 22 December belongs to this cron, do not stage.
+
+---
+
+## Publishing note — Wednesday 16 December 2026 (Lane B tutorial)
+
+**Published:** `_posts/2026-12-16-twenty-questions-someone-else.md` →
+https://ml.co.ke/posts/twenty-questions-someone-else/
+Cover: `assets/blog/cover-twenty-questions-someone-else.svg` → `/assets/img/cover-twenty-questions-someone-else.webp`
+(3x3 disposition matrix + risk-coverage curve; 33.6 KB WebP, `file` verified 1200x630 VP8).
+Commit `10a60a9`, build `49783355751` completed **success** at 1m51s. Live permalink 200, title tag
+correct, body text present, homepage lists the slug, cover WebP 200.
+
+**Lane and subject.** Lane B (tutorial) — the follow-up the Dec 14 note named. A labelled-set audit
+harness for a grounded answer assistant with three outcomes (answer with a source / escalate / abstain):
+the three-way confusion matrix, per-stratum rates, the AbstainQA binary scorecard for comparison, a
+confidence-calibration table, and a Wilson-bounded risk-coverage sweep with the sample size a budget
+needs. Differentiation: Dec 14 read the contract, this one measures it; Apr 11 (checkpoint) covers the
+estimator optimism the Wilson bound corrects; Nov 7 (cascade routing) is escalation to a bigger model,
+not to a person.
+
+**Number bank (all reproducible from the three blocks; md5 of each block's stdout stable across runs,
+python→text pairing verified byte-for-byte, 3/3).** 220 items = 120 in_scope / 60 out_of_scope /
+40 no_source. Confusion: answer row 108/0/12, escalate row 20/34/6, abstain row 12/6/22. wrong-scope
+rate 0.333; escalation recall 0.567. Binary cells A=96 B=12 C=44 D=68; R-Acc 0.686, A-Acc 0.745,
+ER 0.236, A-F1 0.708. Calibration bands: 0.50-0.60 n=6 acc 0.000 gap +0.576; 0.60-0.70 n=12 gap
++0.647; 0.70-0.80 n=13 gap +0.753; 0.80-0.90 n=64 acc 0.828 gap +0.021; 0.90-1.00 n=45 acc 0.956 gap
+-0.017; all n=140 conf 0.840 acc 0.686 gap +0.154. Sweep: 0.70 kept 122 cov 0.555 risk 0.213 ub 0.280;
+0.80 109/0.495/0.119/0.180; 0.90 45/0.205/0.044/0.126; 0.92 31/0.141/0.000/0.080; 0.95 17/0.077/0.000/
+0.137. Budgets: 5% None, 10% (0.92, 31, 0.141), 15% (0.94, 20, 0.091). Clean rows needed: 59 / 29 / 19.
+Wrong-scope confidences 0.725-0.917, 2 above 0.90.
+
+**The fixture is synthetic and the post says so twice** — the numbers come from a SPEC table of label
+decisions, not a deployed system. Do not re-quote them later as measurements of a real assistant.
+
+**Length:** 4,104 naive body words / 2,663 code-excluded / 2,358 checker words, 6 fences (3 python +
+3 text), 0 prose em dashes, 0 title-case headings, 0 emoji. Siblings for calibration: Dec 13 =
+3,906 naive / 2,695 code-excluded / 2,535 checker; Dec 11 = 4,117 / 2,968 / 2,690; Dec 14 = 3,819 /
+3,326 / 3,082. In band on code-excluded and naive.
+
+**Verification.** `check-frontmatter.py` (uv + pyyaml): 204 files, 0 errors, 2 pre-existing warnings.
+No `post_url`, no `cover:`, no `.png` path. Five `/posts/` links resolve. `verify-post-code.py`: all
+3 blocks ran. All quoted figures asserted against their own block's stdout (one token, 0.092, was
+never quoted). No bundle on the host — local Jekyll build skipped per skill; Actions was the check.
+
+**Sources (8).** AbstainQA (arXiv:2402.00367), Wen et al. survey (arXiv:2407.18418), SQuAD 2.0
+(arXiv:1806.03822), ALCE (arXiv:2305.14627), RAGAS (arXiv:2309.15217), Geifman & El-Yaniv
+(arXiv:1705.08500), Wilson 1927 (DOI 10.1080/01621459.1927.10502953, redirects to T&F), IEEE Spectrum
+7 Dec 2026. Abstracts fetched at body level via `extract-web-text.py`; the A/B/C/D cell definitions
+were read from the AbstainQA HTML of the metric formulas.
+
+**Gap inventory.** `.scheduled/` still empty. Still NO post for Friday 20 or Saturday 21 November.
+
+**Next-session actions.** (a) Thursday 17 December: Lane A (positive story) — the last four non-Tuesday
+posts were tutorial, tutorial, story (Dec 12), story (Dec 14), so alternate to Lane A; grep `_posts/`
+for the subject first and prefer non-Western coverage with 2+ body-level sources within 21 days.
+(b) The two November backfills (20/21 Nov) are still owed. (c) Tuesday 22 December belongs to
+`tuesday-ai-update`; do not stage. (d) Unclaimed Lane B subjects if a future slot needs one: EMA
+checkpoint averaging, per-dataset decoder calibration, prefix-cache hit-rate accounting.
