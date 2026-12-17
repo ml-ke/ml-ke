@@ -1,0 +1,505 @@
+
+/home/pro-g/.hermes/skills/ab-testing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/academic/manuscript-evidence-revision/scripts/runtime/paper_agent/skills/academic-paper-writing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/academic/manuscript-evidence-revision/scripts/runtime/paper_agent/skills/presentation-slides/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/academic/manuscript-evidence-revision/scripts/runtime/paper_agent/skills/rebuttal-writing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/accessibility-compliance/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/ai-agent-bug-bounty-methodology/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/aiclude-vulns-scan/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analytics/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-android-malware-with-apktool/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-api-gateway-access-logs/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-apt-group-with-mitre-navigator/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-browser-forensics-with-hindsight/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-certificate-transparency-for-phishing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-cloud-storage-access-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-dns-logs-for-exfiltration/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-docker-container-forensics/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/analyzing-network-traffic-for-incidents/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/api-bug-bounty-methodology/SKILL.md
+  [WARN] body 11056 words > 5000 (spec recommends under 5000)
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/api-design-principles/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/architecture-decision-records/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/architecture-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/attack-tree-construction/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/attribution/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/auth-implementation-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/before-you-build/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/brand-landingpage/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/anthropic-bug-bounty/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/api-hacking-methodology/SKILL.md
+  [WARN] body 13324 words > 5000 (spec recommends under 5000)
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/attack-chain-synthesis/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/bugcrowd-submission-template/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/bugcrowd-vrt/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/crowdstream-techniques/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/fireblocks-api-toolkit/SKILL.md
+  [WARN] body 5194 words > 5000 (spec recommends under 5000)
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/gitlab-bug-bounty/SKILL.md
+  [WARN] body 5021 words > 5000 (spec recommends under 5000)
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/h1-submission-lessons/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/hackerone-submission-template/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/idor-testing-methodology/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/pre-submission-verification/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/rapyd-bug-bounty/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/recon-to-exploitation/SKILL.md
+  [WARN] body 13398 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.hermes/skills/bug-bounty/saml-attack-techniques/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/skoda-vw-connected-car-api/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/bug-bounty/supabase-self-hosted-studio/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/account-planning/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/bd-context/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/competitive-intelligence/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/discovery-call/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/market-segmentation/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/objection-handling/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/outbound-sequencing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/pipeline-forecast/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/proposal-and-quote/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/prospect-research/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/qbr-and-renewal/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/value-proposition-and-pricing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/venture-skills-root/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-development/win-loss-review/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-logic-flaws/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/business-need-to-prd/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/feature-traceability/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/launch-readiness/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/prd-to-system-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/product-discovery/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/security-by-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/business-to-app/sop-to-automation/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/chaining-methodology/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/churn-prevention/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/competitive-landscape/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/content-strategy/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/context-driven-development/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/copywriting/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/creative/ai-crime-watch-series/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/creative/blog-drafting/SKILL.md
+  [WARN] body 14716 words > 5000 (spec recommends under 5000)
+  [WARN] no metadata.hermes.tags
+
+/home/pro-g/.hermes/skills/creative/creative-ideation/SKILL.md
+  [WARN] name 'ideation' != directory 'creative-ideation'
+
+/home/pro-g/.hermes/skills/creative/popular-web-designs/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/creative/songwriting-and-ai-music/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/creative/topic-scouting/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/cro/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/ctf-ai-ml/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/ctf-web/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/customer-research/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/data-storytelling/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/deployment-pipeline-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/design-system-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/devops/hermes-maintenance/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/devops/home-network-profiler/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/devops/intigriti-vpn/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/devops/linux-kali-on-android-lineageos/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/devops/samsung-firmware-flash-linux/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/e2e-testing-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/emails/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/employment-contract-templates/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/gaming/minecraft-modpack-server/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/gaming/pokemon-player/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/gdpr-data-handling/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/choicebank-baas/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-adr/SKILL.md
+  [WARN] no metadata.hermes.tags
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-backend-debugging/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-choicebank/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-docs-workflow/SKILL.md
+  [WARN] no metadata.hermes.tags
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-fintech-brs/SKILL.md
+  [WARN] no metadata.hermes.tags
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-fintech-cicd/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-flutter-web-ux/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/hodaripay-testing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/hodaripay/smileid-kyc/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/incident-runbook-templates/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/interaction-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/jwt-attacks/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/kpi-dashboard-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/launch/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/market-sizing-analysis/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/marketing-plan/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/marketing-psychology/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/mass-assignment-method-tampering/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/microservices-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/mlops/evaluation/lm-evaluation-harness/SKILL.md
+  [WARN] name 'evaluating-llms-harness' != directory 'lm-evaluation-harness'
+
+/home/pro-g/.hermes/skills/mlops/huggingface-hub/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/mlops/inference/vllm/SKILL.md
+  [WARN] name 'serving-llms-vllm' != directory 'vllm'
+
+/home/pro-g/.hermes/skills/mlops/models/audiocraft/SKILL.md
+  [WARN] name 'audiocraft-audio-generation' != directory 'audiocraft'
+
+/home/pro-g/.hermes/skills/mlops/models/segment-anything/SKILL.md
+  [WARN] name 'segment-anything-model' != directory 'segment-anything'
+
+/home/pro-g/.hermes/skills/mobile-android-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/mobile-ios-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/nextjs-app-router-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/nodejs-backend-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/oauth-oidc-attacks/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/on-call-handoff-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/onboarding/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/openapi-spec-generation/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/pci-compliance/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/postgresql-table-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/postmortem-writing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/research/domain-intel/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/research/lumens-landuse-planning/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/research/polymarket/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/research/research-paper-writing/SKILL.md
+  [WARN] body 13995 words > 5000 (spec recommends under 5000)
+
+/home/pro-g/.hermes/skills/responsive-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/revops/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/risk-metrics-calculation/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/sales-enablement/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/saml-attacks/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/schema/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/screen-reader-testing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/secrets-management/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/security-requirement-extraction/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/security/mvt-android-compromise-assessment/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/security/oss-forensics/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/security/web-pentest/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/seo-audit/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/site-architecture/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/slo-implementation/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/social-publishing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/software-development/vercel-oss-bug-bounty/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/solana-vulnerability-scanner/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/sql-optimization-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/ssrf-testing/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/startup-financial-modeling/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/startup-metrics-framework/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/stride-analysis-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/tailwind-design-system/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/team-communication-protocols/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/threat-mitigation-mapping/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/unhinged-mode/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/visual-design-foundations/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/wcag-audit-patterns/SKILL.md
+  [WARN] no metadata.hermes block
+
+/home/pro-g/.hermes/skills/web-component-design/SKILL.md
+  [WARN] no metadata.hermes block
+
+=== /home/pro-g/.hermes/skills ===
+total skills: 289
+skills with issues: 165
+errors: 0 | warnings: 170
