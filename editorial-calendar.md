@@ -5134,3 +5134,73 @@ for the subject first and prefer non-Western coverage with 2+ body-level sources
 (b) The two November backfills (20/21 Nov) are still owed. (c) Tuesday 22 December belongs to
 `tuesday-ai-update`; do not stage. (d) Unclaimed Lane B subjects if a future slot needs one: EMA
 checkpoint averaging, per-dataset decoder calibration, prefix-cache hit-rate accounting.
+
+---
+
+## Publishing note — Thursday 17 December 2026 (Lane A story)
+
+**Published:** `_posts/2026-12-17-mest-first-ai-cohort-three-layers.md` →
+https://ml.co.ke/posts/mest-first-ai-cohort-three-layers/
+Cover: `assets/blog/cover-mest-first-ai-cohort-three-layers.svg` →
+`/assets/img/cover-mest-first-ai-cohort-three-layers.webp` (three stacked slabs for channel / pipe /
+dataset, plus the 29 → 7 → 3 funnel; 37.2 KB WebP, `file` verified 1200x630 VP8, no unescaped `&`).
+Commit `234e4d4`, build run `50040614339` completed **success** at 1m54s. Live permalink 200 (second
+attempt after one 404 during propagation), `<title>` reads "The Channel, the Pipe and the Dataset:
+Reading MEST's First AI Cohort | ML Kenya Blogs", body text present, homepage listing confirmed by
+the 200, cover WebP returns 200.
+
+**Lane and subject.** Lane A (positive story, Africa) — MEST Africa closed the first cohort of its AI
+Startup Program on 14 December 2026 and invested US$100,000 pre-seed equity each in Omaya Care,
+Rodium AI and Afriklang. Angle: three different layers of the AI stack and none of them the model
+layer. Differentiation from siblings: Dec 14 read a reviewed-corpus challenge (GenAI for Good),
+Oct 17 read a ministry speech release (Darija), Nov 22 read Orange's open Wolof weights; this one
+reads a programme's layer selection and tests each company's published claims.
+
+**Number bank (all from body-level pages, fetched 17 Dec 2026).** Cohort: 29 founders (West and East
+Africa) → 7 ventures incubated → 3 funded; US$100,000 each = US$300,000 pre-seed equity; 7 months
+training (Jan–Jul) + 4 months incubation (Sep–Dec); MEST programme page says "up to $100,000";
+Class of 2026 seven: Skan Africa, Omaya Care, Rodium AI, Afriklang, DIGBA Technologies, Urbans
+Africa, CyberPlug. Rodium: 200+ models, OpenAI-compatible `api.rodiumai.io/v1`, mobile money (Orange,
+MTN, Wave, Airtel), 5.5% platform fee included in listed prices, RODI 1:1 XOF, min top-up ~500 /
+~20,000 RODI, credits never expire. Afriklang catalogue: 7 shipping (Luganda, Ewe, Fulfulde, Hausa,
+Wolof, Twi, Yoruba), 17 pilot, 12 mission = 36 named; spec: WAV 16 kHz + JSON, ≥95% IAA, licence+SLA,
+4–8 week custom lead time; morebranches reports 1,000+ speakers/annotators across 120 languages.
+Benchmark (vendor, June 2026): 1,000 Wolof comments, 8 LLMs zero-shot temp 0; 90.0 F1 macro
+human-validated vs 45.0 Phi-4 best, 19.4 Claude Opus 4.8 worst; polarity inversions 22.8–43.7%;
+emotion 85.0 IAA vs 3.6–12.9, five of six score 0 F1 on ≥3 of 7 emotions; $30 per 1,000 comments.
+Context: Launch Base Africa 14 Dec — seed deals ~81% below 2021 peak; Africa AiPreneur Prize
+(applications 15 Dec–22 Jan 2027, Kigali 22 Mar 2027, $200k cash + $100k compute).
+
+**Own measurement (code block).** OpenRouter `/api/v1/models` read 17 Dec 2026, counts frozen into
+the block: 472 models, 65 provider prefixes, 185 open-weight (39.2%), 133 added in 90 days (28.2%),
+44 in 30 days (9.3%), 24 carry `expiration_date` (5.1%, all future; earliest 28 Dec 2026), 446
+positively priced / 17 zero / 9 unpriced, median prompt $0.50 per 1M (p25 $0.14), cheapest $0.02
+(qwen/qwen4-35b-a3b), dearest $30.00 (openai/gpt-5.5-pro, $180 completion), median context 1,000,000,
+241 (51.1%) at ≥1M. Derived: 1.48 new entries/day, 319 days to replace. 5.5% fee: $0.001 / $0.028 /
+$1.650 per 1M tokens at those three prices. Block stdout md5 `9019b06dd2ba4cc350f8dfb29a6a7c1f`
+identical across repeat runs; python→text fence pairing verified byte-for-byte (1/1 block); all
+listed figures asserted against stdout.
+
+**Length.** 3,711 naive body words / 3,436 code-excluded / 3,090 checker words, 4 fences (1 python +
+1 text, wrapped), 0 prose em dashes, 0 title-case headings, 0 emoji. Siblings: Dec 16 4,094 / 2,653;
+Dec 14 3,819 / 3,326; Dec 12 3,554 / 2,893. Naive in band; code-excluded ~3% over the top.
+
+**Verification.** `check-frontmatter.py` (uv + pyyaml): 205 files, 0 errors, 2 pre-existing warnings.
+No `post_url`, no `cover:`, no `.png` path; six `/posts/` links resolve. `verify-post-code.py`: block
+ran. `check-prose-style.py`: PASS. No bundle on the host — Actions was the check.
+
+**Sources (11 URLs delivered).** meltwater.org MEST AI Startup Program; techlabari (14 Dec);
+techmoran (15 Dec); 3news roundup (17 Dec); morebranches (16 Dec); techbooky (15 Dec);
+omayacare.com; rodiumai.io + /pricing; afriklang.com + /about + /benchmark; OpenRouter models API;
+launchbaseafrica.com anti-herd (14 Dec); cassavatechnologies.com Africa AiPreneur. Body-level only;
+the 120-language figure is attributed to morebranches, not stated as fact.
+
+**Gap inventory.** `.scheduled/` still empty. Still NO post for Friday 20 or Saturday 21 November
+(owed backfills).
+
+**Next-session actions.** (a) Friday 18 December: Lane B tutorial — the lanes have alternated
+(Dec 16 tutorial, today story), so tomorrow is the tutorial lane; unclaimed subjects: EMA checkpoint
+averaging, per-dataset decoder calibration, prefix-cache hit-rate accounting. (b) The two November
+backfills (20/21 Nov) are still owed. (c) Tuesday 22 December belongs to `tuesday-ai-update`; do not
+stage. (d) Watch for a published number from any of the three funded ventures (escalation completion
+from Omaya; a named customer or corpus size from Afriklang; monthly billings in RODI from Rodium).
