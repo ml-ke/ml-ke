@@ -44,7 +44,7 @@
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-18T14:00:52.255509+03:00",
+        "at": "2026-12-18T14:05:52.309992+03:00",
         "by": "h0d4r1:2222:0b0b8499c4974662a55142e7ad0af362",
         "adopted_by": "h0d4r1:18294"
       },
@@ -83,7 +83,7 @@
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T00:27:51.283208+03:00",
-      "next_run_at": "2026-12-18T14:05:00+03:00",
+      "next_run_at": "2026-12-19T14:05:00+03:00",
       "last_run_at": "2026-12-17T14:23:55.665529+03:00",
       "last_status": "ok",
       "last_error": null,
@@ -99,12 +99,16 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T14:05:00+03:00",
-        "dispatched_at": "2026-12-17T14:05:35.929653+03:00",
-        "lateness_seconds": 35.9,
+        "scheduled_at": "2026-12-18T14:05:00+03:00",
+        "dispatched_at": "2026-12-18T14:05:48.669388+03:00",
+        "lateness_seconds": 48.7,
         "kind": "on_time"
       },
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-18T14:05:51.646384+03:00",
+        "by": "h0d4r1:2222:57c0ce12d2c7474cb8b2ae307d79ca97",
+        "adopted_by": "h0d4r1:20626"
+      },
       "failure_streak": 0,
       "last_run_silent": false,
       "canonical_completions": [
@@ -454,5 +458,5 @@
       "workdir": "/home/pro-g/ProG/ml-ke"
     }
   ],
-  "updated_at": "2026-12-18T14:00:52.255777+03:00"
+  "updated_at": "2026-12-18T14:05:52.310266+03:00"
 }
