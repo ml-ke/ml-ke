@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+<linearGradient id="fan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00d2ff" stop-opacity="0.85"/><stop offset="1" stop-color="#00d2ff" stop-opacity="0.25"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/><line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/><line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/><line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/><line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1100" y1="0" x2="1100" y2="630"/>
+</g>
+
+<text x="60" y="82" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" fill="#f0f6fc">The Decay Already Did the Averaging</text>
+<text x="60" y="118" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">weight averaging pays in proportion to the spread it averages</text>
+
+<!-- left: the fan collapse -->
+<text x="60" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">one run, 200 steps, 41 snapshots</text>
+
+<g stroke="url(#fan)" stroke-width="2" fill="none">
+<path d="M70 300 C160 300 200 190 300 185 C360 182 400 296 470 300"/>
+<path d="M70 300 C160 300 200 215 300 212 C360 210 400 298 470 300"/>
+<path d="M70 300 C160 300 200 240 300 238 C360 236 400 300 470 300"/>
+<path d="M70 300 C160 300 200 368 300 366 C360 364 400 302 470 300"/>
+<path d="M70 300 C160 300 200 392 300 390 C360 388 400 304 470 300"/>
+</g>
+<circle cx="470" cy="300" r="7" fill="#00d2ff"/>
+<circle cx="470" cy="300" r="13" fill="none" stroke="#00d2ff" stroke-opacity="0.4"/>
+
+<text x="60" y="176" font-family="Helvetica, Arial, sans-serif" font-size="0" fill="#8b949e"></text>
+<path d="M300 172 L300 150 L330 150" stroke="#8b949e" stroke-width="1" fill="none"/>
+<text x="336" y="155" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">stable phase, RMS 0.0034</text>
+
+<!-- decay bracket: narrow spread after step 150 -->
+<path d="M330 408 L330 420 L470 420 L470 408" stroke="#ff6b6b" stroke-width="1.5" fill="none"/>
+<text x="336" y="442" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ff6b6b">decay tail, RMS 0.00084, a quarter of the spread</text>
+
+<text x="482" y="296" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#00d2ff">last iterate</text>
+<text x="482" y="318" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">95.06%</text>
+<text x="482" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">average of the decay window</text>
+<text x="482" y="370" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">94.99%, inside the noise</text>
+
+<!-- right: two tests -->
+<rect x="700" y="150" width="450" height="112" rx="6" fill="#2b1216" stroke="#ff6b6b" stroke-opacity="0.45"/>
+<text x="720" y="178" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ff6b6b">two independent runs</text>
+<circle cx="752" cy="216" r="18" fill="#ff6b6b" fill-opacity="0.55"/>
+<circle cx="868" cy="216" r="18" fill="#ff6b6b" fill-opacity="0.55"/>
+<text x="722" y="246" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">94.83%</text>
+<text x="840" y="246" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">96.10%</text>
+<path d="M772 216 L846 216" stroke="#8b949e" stroke-dasharray="4 4"/>
+<path d="M806 200 L819 232 M819 200 L806 232" stroke="#ffd93d" stroke-width="2.5"/>
+<text x="892" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffd93d">average 50.00%</text>
+<text x="892" y="234" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">no aligned units, no mean</text>
+
+<rect x="700" y="286" width="450" height="112" rx="6" fill="#0f1a16" stroke="#6bcf7f" stroke-opacity="0.45"/>
+<text x="720" y="314" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6bcf7f">the budget control</text>
+<text x="720" y="344" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">tail average over 400 steps: 96.24%</text>
+<text x="720" y="366" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">same 400 steps, plain decay: 96.67%</text>
+<text x="720" y="388" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">the extra steps did the work, not the average</text>
+
+<!-- EMA strip -->
+<rect x="700" y="418" width="450" height="86" rx="6" fill="#161b22" stroke="#30363d"/>
+<text x="720" y="444" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffd93d">EMA decay 0.999 on 200 steps</text>
+<text x="720" y="468" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">81.86% of the shadow is still the initialisation</text>
+<text x="720" y="490" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">it scores 53.86%, chance is 50.00%</text>
+
+<text x="60" y="520" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">One small harness, ten seeds: a cosine decay collapses the spread that averaging</text>
+<text x="60" y="546" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">consumes, so measure the spread before you average.</text>
+<text x="60" y="586" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Runnable numpy blocks, checked against SWA, model soups, EMA and a 2026 pretraining study.</text>
+<text x="1140" y="612" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#30363d">ml-ke.github.io</text>
+</svg>
