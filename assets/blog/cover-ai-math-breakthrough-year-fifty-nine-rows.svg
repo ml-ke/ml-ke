@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="A six-bar ledger of entries per month from four in July to twenty in December beside a verification panel listing 175,187 compiling modules, five theorems resting on three axioms, and a proof that shrank from seventeen million lines to seventy-six thousand">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141d31"/>
+      <stop offset="100%" stop-color="#101827"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <text x="80" y="80" fill="#f5f7fa" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="38" font-weight="bold">Fifty-Nine Rows and Three Axioms</text>
+  <text x="80" y="116" fill="#9fb3c8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="19">Reading the 2026 Breakthrough of the Year in mathematics, row by row</text>
+
+  <!-- left panel: the ledger -->
+  <rect x="80" y="150" width="560" height="340" rx="10" fill="url(#panel)" stroke="#2a3442" stroke-width="1.2"/>
+  <g font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+    <text x="102" y="180" fill="#9fb3c8" font-size="13" letter-spacing="2">THE LEDGER</text>
+    <text x="102" y="204" fill="#00d2ff" font-size="15">59 entries, 16 July to 18 December 2026</text>
+
+    <line x1="100" y1="440" x2="620" y2="440" stroke="#2a3442" stroke-width="1.4"/>
+
+    <!-- bars: counts 4, 11, 7, 5, 12, 20 scaled at 6px per entry -->
+    <rect x="106" y="416" width="58" height="24" rx="3" fill="#16293d" stroke="#00d2ff" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="135" y="408" fill="#f5f7fa" font-size="15" text-anchor="middle">4</text>
+    <text x="135" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Jul</text>
+
+    <rect x="188" y="374" width="58" height="66" rx="3" fill="#16293d" stroke="#00d2ff" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="217" y="366" fill="#f5f7fa" font-size="15" text-anchor="middle">11</text>
+    <text x="217" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Aug</text>
+
+    <rect x="270" y="398" width="58" height="42" rx="3" fill="#16293d" stroke="#00d2ff" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="299" y="390" fill="#f5f7fa" font-size="15" text-anchor="middle">7</text>
+    <text x="299" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Sep</text>
+
+    <rect x="352" y="410" width="58" height="30" rx="3" fill="#16293d" stroke="#00d2ff" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="381" y="402" fill="#f5f7fa" font-size="15" text-anchor="middle">5</text>
+    <text x="381" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Oct</text>
+
+    <rect x="434" y="368" width="58" height="72" rx="3" fill="#16293d" stroke="#ffd93d" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="463" y="360" fill="#f5f7fa" font-size="15" text-anchor="middle">12</text>
+    <text x="463" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Nov</text>
+
+    <rect x="516" y="320" width="58" height="120" rx="3" fill="#ffd93d" fill-opacity="0.22" stroke="#ffd93d" stroke-width="1.4"/>
+    <text x="545" y="312" fill="#ffd93d" font-size="15" text-anchor="middle">20</text>
+    <text x="545" y="462" fill="#9fb3c8" font-size="13" text-anchor="middle">Dec</text>
+  </g>
+
+  <!-- right panel: the check -->
+  <rect x="660" y="150" width="460" height="340" rx="10" fill="url(#panel)" stroke="#2a3442" stroke-width="1.2"/>
+  <g font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+    <text x="682" y="180" fill="#6bcf7f" font-size="13" letter-spacing="2">THE CHECK</text>
+
+    <circle cx="690" cy="214" r="7" fill="none" stroke="#6bcf7f" stroke-width="2"/>
+    <path d="M686 214 L689 218 L695 210" fill="none" stroke="#6bcf7f" stroke-width="2" stroke-linecap="round"/>
+    <text x="708" y="219" fill="#f5f7fa" font-size="17">175,187 modules compile</text>
+    <text x="708" y="240" fill="#9fb3c8" font-size="12">one independent check, 21 November 2026</text>
+
+    <circle cx="690" cy="278" r="7" fill="none" stroke="#6bcf7f" stroke-width="2"/>
+    <path d="M686 278 L689 282 L695 274" fill="none" stroke="#6bcf7f" stroke-width="2" stroke-linecap="round"/>
+    <text x="708" y="283" fill="#f5f7fa" font-size="17">five theorems, three standard axioms</text>
+    <text x="708" y="304" fill="#9fb3c8" font-size="12">six independent kernels accept the export</text>
+
+    <circle cx="690" cy="342" r="7" fill="none" stroke="#6bcf7f" stroke-width="2"/>
+    <path d="M686 342 L689 346 L695 338" fill="none" stroke="#6bcf7f" stroke-width="2" stroke-linecap="round"/>
+    <text x="708" y="347" fill="#f5f7fa" font-size="17">17.4M lines to 76,000 lines</text>
+    <text x="708" y="368" fill="#9fb3c8" font-size="12">shorter proof posted on 25 November 2026</text>
+
+    <rect x="682" y="396" width="416" height="70" rx="8" fill="#0f1b16" stroke="#6bcf7f" stroke-opacity="0.7"/>
+    <text x="698" y="424" fill="#6bcf7f" font-size="13" letter-spacing="1">CERTIFIED</text>
+    <text x="698" y="448" fill="#f5f7fa" font-size="14">Lean FRO and the Mathlib Initiative, 21 November</text>
+  </g>
+
+  <!-- footer notes -->
+  <text x="80" y="540" fill="#6bcf7f" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" opacity="0.9">61% of rows name a Lean formalization</text>
+  <text x="80" y="566" fill="#ffd93d" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" opacity="0.9">29% name neither a Lean file nor a reviewer</text>
+  <text x="1120" y="566" fill="#9fb3c8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" text-anchor="end">Science, 17 December 2026</text>
+  <text x="1150" y="600" fill="#5a6b80" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" text-anchor="end">ml-ke.github.io</text>
+</svg>
