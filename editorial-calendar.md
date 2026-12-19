@@ -5204,3 +5204,91 @@ averaging, per-dataset decoder calibration, prefix-cache hit-rate accounting. (b
 backfills (20/21 Nov) are still owed. (c) Tuesday 22 December belongs to `tuesday-ai-update`; do not
 stage. (d) Watch for a published number from any of the three funded ventures (escalation completion
 from Omaya; a named customer or corpus size from Afriklang; monthly billings in RODI from Rodium).
+
+## Publishing note — 2026-12-19 (Saturday, Lane A positive story)
+
+**Published:** `_posts/2026-12-19-ai-math-breakthrough-year-fifty-nine-rows.md` →
+https://ml.co.ke/posts/ai-math-breakthrough-year-fifty-nine-rows/
+Cover: `assets/blog/cover-ai-math-breakthrough-year-fifty-nine-rows.svg` →
+`/assets/img/cover-ai-math-breakthrough-year-fifty-nine-rows.webp` (six-bar ledger 4/11/7/5/12/20
+beside a check panel listing 175,187 modules, five theorems on three axioms, 17.4M → 76,000 lines;
+33.4 KB WebP, `file` verified 1200x630 VP8, amp-escape check clean). Commit `1d17324`, build run
+`50480541592` completed **success** in 1m55s. Live permalink 200 on first attempt, `<title>` reads
+"Fifty-Nine Rows and Three Axioms: Reading AI's Breakthrough Year in Mathematics | ML Kenya Blogs",
+H1 matches, body markers (175,187 / 61.0% / entries per month) present, cover WebP returns 200.
+
+**Lane and subject.** Lane A (positive story, global) — *Science* named "the AI revolution in math"
+its 2026 Breakthrough of the Year on 17 December 2026 (Tom Howarth, Science 394(6830):1290-1291, DOI
+10.1126/science.aep0959); two of nine runner-ups are Chinese advances (BESIII glueball evidence;
+nuclear clocks, Europe/China). Angle: read the ledger the claims are logged in — the Wikipedia
+"List of mathematical discoveries made with artificial intelligence" table — count its 59 rows
+(16 Jul-18 Dec 2026) by month, pace, lab and type of verification, then read the four-gate Lean
+verification chain for the Riemann proof. Differentiation: Dec 9 read one OpenAI manuscript in full
+(matrix multiplication 9/4); Dec 17 read an African accelerator cohort; this reads the year's
+summary claim as a ledger with a runnable audit. Lanes alternated (18 Dec tutorial → today story).
+
+**Number bank (body-level pages fetched 18-19 Dec 2026).** Science quotes: "September marked the
+start of a blizzard of landmark proofs". Claim list: Riemann hypothesis 20 Nov (167 years, Alpöge,
+Anthropic, four-page personal-site post, RH + GRH for Dirichlet L-functions); Navier-Stokes
+Millennium claim (OpenAI, 8 Sep); ETH refutations by OpenAI and Anthropic (27-year-old); 722
+manuscripts in one evening, 3 withdrawn within a day. Wikipedia table: 59 rows, first 16 Jul, last
+18 Dec, span 155 days; monthly 4/11/7/5/12/20; rate 15 in 47 days (2.2/wk), 44 in 109 days (2.8/wk),
+31 in 30 days (7.2/wk), 20 in 18 days (7.8/wk); busiest day 12 Dec with 10; 4 days with >=3; labs
+OpenAI 26 (44.1%) / Anthropic 16 (27.1%) / unnamed 13 (22.0%) / Google 6 (10.2%), 2 two-lab rows;
+unnamed = 10 "Unreleased internal model" + 2 "Internal models" + 1 "Unknown"; review cells: Lean 36
+(61.0%), human reviewer 24 (40.7%), neither 17 (28.8%), lean-only 18, reviewer-only 6. "Before
+mid-2026" = 14 bullets back to Feb 2021. Lean FRO + Mathlib joint statement 21 Nov: "We have full
+confidence...", "We hereby certify that both the statement and the proof of the Riemann Hypothesis
+are correct."; four gates (Mathlib `RiemannHypothesis` statement; compiles; comparator + con-leche
+--compare; kernel + con-leche/con-ron/independent checkers, inert export). Rubinstein page: 175,187
+modules compile; five theorems on three standard axioms; nanoda checked 1,484,729 declarations;
+25 Nov Luke Sernau rewrite 76,000 lines compact / 300,000 readable; 26 Nov: 794 modules, six
+kernels, "Your solution is okay!" after five hours; expository 265-page guide + 61-page outline
+(v1.5.15, 27 Nov, revised 11 Dec, 15 steps, written with Claude, Codex, Gemini). Buzzard quote and
+Sutherland quote via Scientific American (21 Nov). Retraction Watch (8 Oct): 722 preprints / 372
+topics on 6 Oct; 3 withdrawn 7 Oct for a sign error; 14 revised; spokesperson ~50% released
+unconfirmed; Townsend (Cornell) quote. OpenAI README (fetched 19 Dec): 752 manuscripts / 380
+families, "~42% top-line results formalized", "raw research data, rather than polished academic
+papers"; CONTENTS counts by commit verified via gh api: 722 (Oct 6) → 721 (Oct 26) → 722 (Nov 24) →
+730 (Nov 25) → 736 (Dec 5) → 748 (Dec 12) → 752 (Dec 15). Fields 35 distinct (first-listed), number
+theory 8 / complexity theory 6 / analytic number theory 4 (this count stayed OUT of the post; prose
+names fields without numbers). Declaration 11 Sep "A Severe Misalignment of AI in Mathematics"
+(mathandai.org; signatory counts conflict across sources 25/26/28 — post names no count).
+
+**Own measurement (code block).** 59 tuples (date, LLM column, review flags) parsed from the
+MediaWiki API wikitext of the "After mid-2026" section on 19 Dec 2026, frozen into the block;
+stdlib only. Stdout md5 `83e4410e36cf4ac5a51bdac218c90c46`, 30 lines, identical across repeat runs;
+python→untagged fence pairing byte-for-byte (1/1 block); every figure quoted in prose/tables
+asserted against that stdout.
+
+**Length.** 3,701 naive body words / 2,852 code-excluded / 2,469 checker words; 4 fences (1 python
++ 1 untagged, python wrapped in raw/endraw). Siblings: Dec 17 3,711 / 3,436 / 3,090; Dec 14 3,819 /
+3,326 / 3,082; Dec 12 3,554 / 2,893 / 2,574; Dec 10 3,853 / 3,378 / 3,089. In band on all three
+measures. `check-prose-style.py`: PASS, 0 prose em dashes, 0 title-case headings, 0 emoji (humanizer
+pass run after fact-check: 6 sections rewritten, incl. mechanical "first/second/third" enumeration).
+
+**Verification.** `check-frontmatter.py` (uv + pyyaml): 207 files, 0 errors, 2 pre-existing warnings.
+No `post_url`, no `cover:` key, no `.png` path; five internal `/posts/` links resolve (one naive grep
+hit was the external leanprover-community URL path, not an internal link). `verify-post-code.py`:
+block ran. `check-quoted-output.py`: PASS byte-for-byte. No bundle on host — Actions was the check.
+
+**Sources (15 URLs delivered).** science.org breakthrough-2026; Xinhua ×2 (18 Dec); India Today
+(18 Dec); DongA Science (18 Dec); Wikipedia: list of mathematical discoveries, Alpöge's proof of the
+Riemann hypothesis, OpenAI bulk release of mathematical papers; leanprover-community blog post;
+math.uwaterloo.ca Rubinstein status page; Scientific American (21 Nov); Retraction Watch (8 Oct);
+anthropic.com formalizing Fermat's Last Theorem; github.com/openai/math README; terrytao.wordpress.com
+declaration. Science.org, Tao's blog, PubMed and xenaproject all returned 403/JS-gate to curl; quotes
+taken from the joint statement, SciAm and Xinhua, with the 403 sources cited by URL only.
+
+**Gap inventory.** `.scheduled/` empty. Still NO post for Friday 20 or Saturday 21 November (owed
+backfills). No publishing note exists for 18 December (`decay-already-did-the-averaging`, Lane B
+tutorial) — the file is in `_posts/` and the Dec 17 note points at it.
+
+**Next-session actions.** (a) Sunday 20 December: Lane B tutorial (lanes alternate; today story) —
+unclaimed subjects: per-dataset decoder calibration, prefix-cache hit-rate accounting, or a
+statement-alignment/Comparator demo reusing today's gates without repeating them. (b) Write the
+missing 18 Dec note or fold its figures into the 20 Dec note. (c) The two November backfills
+(20/21 Nov) are still owed. (d) Tuesday 22 December belongs to `tuesday-ai-update`; do not stage.
+(e) Watch for a published account of the Riemann proof in a journal or a full human exposition
+(Rubinstein's guides were still preprints as of 19 Dec), and for the OpenAI repo's formalized share
+(42%) moving.
