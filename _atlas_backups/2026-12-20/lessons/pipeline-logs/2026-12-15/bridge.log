@@ -1,0 +1,23 @@
+
+=== bridge sync complete ===
+  SYNCED   atlas-continuous-learning
+  SYNCED   atlas-api-bug-bounty
+  SYNCED   atlas-api-hacking
+  SYNCED   atlas-recon-to-exploitation
+  SYNCED   atlas-idor-testing
+  SYNCED   atlas-jwt-attacks
+  SYNCED   atlas-oauth-oidc-attacks
+  SYNCED   atlas-saml-attacks
+  SYNCED   atlas-ssrf-testing
+  SYNCED   atlas-mass-assignment
+  SYNCED   atlas-business-logic
+  SYNCED   atlas-chaining
+  SYNCED   atlas-pre-submission-verification
+  SYNCED   atlas-bugcrowd-vrt
+  SYNCED   atlas-source-code-audit
+  SYNCED   atlas-code-review
+  SYNCED   atlas-skill-quality-audit
+  SYNCED   atlas-supabase-studio
+  SYNCED   atlas-system-design
+  SYNCED   atlas-opencode-principles
+  SYNCED   atlas-antigravity-principles
