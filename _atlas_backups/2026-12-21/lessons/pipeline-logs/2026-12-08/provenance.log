@@ -1,0 +1,7 @@
+=== skill provenance check (hash-bound) ===
+  root /home/pro-g/.config/opencode/skills  (101 manifest-tracked skills)
+  root /home/pro-g/.hermes/skills  (86 manifest-tracked skills)
+  OK=187
+
+A DRIFTED skill changed after review — read the diff before trusting it.
+An OK skill is unchanged since recording, NOT audited.

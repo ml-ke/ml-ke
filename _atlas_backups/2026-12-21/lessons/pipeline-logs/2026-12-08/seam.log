@@ -1,0 +1,32 @@
+=== skill-root seam check ===
+  opencode-global     319 skills
+  claude-global         0 skills
+  agents-global       157 skills
+
+  names in more than one root : 56  (shadowed, since the first root wins)
+  byte-identical duplicates   : 51
+  DIVERGENT duplicates        : 5  <-- review these
+
+  ! atlas-api-bug-bounty (loaded from opencode-global)
+      shadowed 2026-09-10 00:18  /home/pro-g/.agents/skills/atlas-api-bug-bounty
+      LOADED  2026-12-08 20:28  /home/pro-g/.config/opencode/skills/atlas-api-bug-bounty
+
+  ! atlas-api-hacking (loaded from opencode-global)
+      shadowed 2026-09-10 00:18  /home/pro-g/.agents/skills/atlas-api-hacking
+      LOADED  2026-12-08 20:28  /home/pro-g/.config/opencode/skills/atlas-api-hacking
+
+  ! hodaripay-backend-debugging (loaded from opencode-global)
+      shadowed 2026-09-10 00:18  /home/pro-g/.agents/skills/hodaripay-backend-debugging
+      LOADED  2026-09-12 14:37  /home/pro-g/.config/opencode/skills/hodaripay-backend-debugging
+
+  ! hodaripay-choicebank (loaded from opencode-global)
+      shadowed 2026-10-07 20:09  /home/pro-g/.agents/skills/hodaripay-choicebank
+      LOADED  2026-11-09 11:28  /home/pro-g/.config/opencode/skills/hodaripay-choicebank
+
+  ! hodaripay-testing (loaded from opencode-global)
+      shadowed 2026-09-10 00:18  /home/pro-g/.agents/skills/hodaripay-testing
+      LOADED  2026-11-10 15:07  /home/pro-g/.config/opencode/skills/hodaripay-testing
+
+  Verdict: duplicates are shadowed (deduped by name, first root wins) — they cost
+  discovery noise and silently swallow edits, not runtime routing. Prune with
+  `gh skill` bookkeeping in mind, or keep them and let this check catch drift.
