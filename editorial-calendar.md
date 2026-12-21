@@ -5292,3 +5292,62 @@ missing 18 Dec note or fold its figures into the 20 Dec note. (c) The two Novemb
 (e) Watch for a published account of the Riemann proof in a journal or a full human exposition
 (Rubinstein's guides were still preprints as of 19 Dec), and for the OpenAI repo's formalized share
 (42%) moving.
+
+## Publishing note — 2026-12-21 (Monday, Lane B tutorial)
+
+**Post.** `_posts/2026-12-21-empty-seats-spilled-tokens.md` — "Empty Seats and Spilled
+Tokens: auditing a mixture-of-experts router". Cover: `assets/blog/cover-empty-seats-spilled-tokens.svg` →
+`assets/img/cover-empty-seats-spilled-tokens.webp` (1200x630, 35 KB). Lane B (lanes alternate: 19 Dec
+was Lane A, 18 Dec Lane B). Slug unique. Commit `9ff987d`, build and deploy `completed success`
+(run 50788480945), permalink live at https://ml.co.ke/posts/empty-seats-spilled-tokens/ with the
+cover webp present and the card on the homepage.
+
+**Technique.** The router's capacity budget: padding versus spill. Three self-contained blocks,
+stdlib (1, 3) and numpy (2), fixed seeds. Block 1: capacity arithmetic (cf 1.0/1.25/1.5/2.0 → 0.0 /
+20.0 / 33.3 / 50.0% padding at a 256 fair share) and drop rate by router popularity spread (spread 0:
+1.7% at cf 1.0, 0.0% at 1.25; spread 0.5 / top expert 7.4x fair: 35.6 / 28.1 / 22.9 / 16.8%; spread
+1.0 / 13.7x: 58.6 / 53.5 / 49.0 / 42.8%). Block 2: loss-free sign-bias update on 16,384 tokens, 64
+experts, k=4, spread 0.6 — u=0.0 tail MaxVio 5.782 / 40.6% drop; u=0.001 5.264 / 32.1%; u=0.005
+3.135 / 9.5%; u=0.02 band at step 66, tail 0.112 / 1.8%; u=0.05 band at 26, tail 0.163 / 3.1%;
+u=0.2 never in band, 0.449 / 9.6%; no-skew floor 0.080 / 1.3%; gap 1.34 → predicted 67/27/1340 steps;
+14.3T tokens at 15,360x4K = 227,292 steps, bias budget 227, final 500B = 7,947 steps. Block 3:
+1.8% per layer → 19.2 / 34.7 / 65.5 / 89.7% at 12/24/60/128 layers; budgets 0.18% (60 layers, 90%),
+0.08% (128, 90%), 0.02% (60, 99%); 1% hypothetical 45.3% at 60 layers. Sources all PDF-read at body
+level: Switch Transformers 2101.03961 (eq 3, Table 1: Switch-Base cf 2.0/1.25/1.0 = -1.554/-1.553/
+-1.561, 72.8/65.0/62.8h, 860/910/1000 ex/s; "typically < 1%" dropped; MoE-Base 840→790), Mixtral
+2401.04088 (8 experts, K=2, 47B/13B, variable-size matmuls, EP load balancing), Loss-Free Balancing
+2408.15664 (Algorithm 1, u=0.001, Table 2 1B 9.56/0.72 vs 9.50/0.04, 3B 7.97/0.52 vs 7.92/0.04,
+MaxVio eq 4, historical-bias causality note), DeepSeek-V3 2412.19437 (671B/37B, 1 shared + 256
+routed, 8 activated, sigmoid affinity, gamma 0.001 then 0.0, alpha 0.0001, node limit 4 of 8 nodes,
+"does not drop any tokens", batch 15,360 x 4K).
+
+**Verification.** `check-prose-style.py` PASS (3,229 checker words, 0 prose em dashes, 0 title-case
+headings, 0 emoji; humanizer pass ran after fact-check: 6 prose edits, incl. a wrong "bottom three
+lines" pointer once the 1% hypothetical lines were added and a misleading active-parameter takeaway).
+`check-frontmatter.py` (uv + pyyaml): 208 files, 0 errors. No `post_url`, no `cover:`, no `.png`
+path, five `/posts/` links resolve, no Liquid `{{`. `verify-post-code.py` under
+`uv run --with=numpy`: all 3 blocks ran. `check-quoted-output.py`: 3 runnable / 3 quoted blocks,
+byte-for-byte match, PASS (block stdout md5 b1 9b36f89e892757a5750154aa13591496, b2
+9f55470e87e1b74bbd3b8749082ec52a, both identical on repeat runs before the two derived lines were
+added).
+
+**Length.** 4,121 naive body words / 3,354 code-excluded / 3,229 checker words; 6 fences (3 python,
+3 untagged quoted output; each python wrapped in raw/endraw on its own line). Siblings: Dec 19
+3,700/2,851, Dec 18 4,691/2,810, Dec 17 3,711/3,436, Dec 16 4,094/2,653, Dec 14 3,819/3,326. In band
+on both measures.
+
+**Gap inventory.** `.scheduled/` is empty. Sunday 20 December has NO post and no publishing note
+(owed backfill; the 19 Dec note planned a Lane B tutorial for it, which this run effectively
+delivered a day late under today's date, so 20 Dec remains a genuine gap). Friday 20 and Saturday 21
+November are still owed.
+
+**Next-session actions.** (a) Tuesday 22 December belongs to `tuesday-ai-update`; do not stage.
+(b) Backfill Sunday 20 December (Lane B, unclaimed subjects: per-dataset decoder calibration, RoPE
+theta/context scaling, gradient-accumulation token weighting) or record it as a deliberate skip.
+(c) The two November backfills (20/21 Nov) are still owed. (d) Wednesday 23 December: Lane A positive
+story, 2+ body sources, non-Western preferred; candidates seen 21 Dec while searching (unverified):
+Google MedGemma 2 open release 3 Dec 2026, Ant Group health-model weights open 23 Nov 2026, Disrupt
+Africa's "12 African startups that stood out in 2026" (21 Dec), 10 African AI health startups seeking
+$2.8M. (e) MoE follow-ups if the topic returns: expert-parallel node imbalance metrics, or a
+capacity-factor audit against a real published config; the harness currently models a static
+relationship, not a learned router.
