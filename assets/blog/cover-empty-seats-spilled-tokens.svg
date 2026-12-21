@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ff6b6b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <text x="60" y="72" fill="#f3f6fa" font-size="40" font-weight="bold">Empty Seats and Spilled Tokens</text>
+  <text x="60" y="106" fill="#9aa7b8" font-size="19">Auditing a mixture-of-experts router: a buffer only covers the skew it was sized for</text>
+  <text x="60" y="142" fill="#6bcf7f" font-size="13" letter-spacing="2">CAPACITY FACTOR 1.0 · 1.25 · 1.5 · 2.0 · ONE SKEWED BATCH</text>
+
+  <!-- ===================== left panel: eight expert buffers ===================== -->
+  <text x="60" y="180" fill="#8b98a9" font-size="12">eight expert buffers, 4,096 tokens, k = 4, fair share 256 assignments each</text>
+  <rect x="60" y="190" width="670" height="310" rx="8" fill="#0b1220" stroke="#243044"/>
+
+  <!-- capacity reference line at 256 slots per expert -->
+  <line x1="66" y1="350" x2="726" y2="350" stroke="#ffd93d" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.75"/>
+  <text x="612" y="343" fill="#ffd93d" font-size="12">capacity, cf 1.0</text>
+
+  <!-- bin 1: short, empty seats at the top -->
+  <rect x="70" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="73" y="404" width="58" height="66" rx="3" fill="#00d2ff" opacity="0.85"/>
+  <rect x="78" y="356" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="78" y="372" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="78" y="388" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+
+  <!-- bin 2: at capacity -->
+  <rect x="154" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="157" y="350" width="58" height="120" rx="3" fill="#00d2ff" opacity="0.85"/>
+
+  <!-- bin 3: nearly empty -->
+  <rect x="238" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="241" y="428" width="58" height="42" rx="3" fill="#00d2ff" opacity="0.85"/>
+  <rect x="246" y="356" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="246" y="372" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="246" y="388" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="246" y="404" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+
+  <!-- bin 4: the overloaded expert, spilling above its buffer -->
+  <rect x="322" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#ff6b6b" stroke-width="1.6"/>
+  <rect x="325" y="350" width="58" height="120" rx="3" fill="#ff6b6b" opacity="0.55"/>
+  <circle cx="330" cy="336" r="5" fill="#ff6b6b"/>
+  <circle cx="346" cy="326" r="5" fill="#ff6b6b"/>
+  <circle cx="362" cy="338" r="5" fill="#ff6b6b"/>
+  <circle cx="378" cy="328" r="5" fill="#ff6b6b"/>
+  <circle cx="352" cy="312" r="5" fill="#ff6b6b"/>
+  <circle cx="338" cy="482" r="5" fill="#ff6b6b" opacity="0.9"/>
+  <circle cx="356" cy="492" r="5" fill="#ff6b6b" opacity="0.9"/>
+  <circle cx="372" cy="484" r="5" fill="#ff6b6b" opacity="0.9"/>
+  <line x1="392" y1="310" x2="470" y2="292" stroke="#ff6b6b" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="474" y="296" fill="#ff6b6b" font-size="13" font-weight="bold">7.4x fair share</text>
+  <text x="410" y="492" fill="#ff6b6b" font-size="12">spilled 35.6% at cf 1.0, still 16.8% at cf 2.0</text>
+
+  <!-- bin 5: just under -->
+  <rect x="406" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="409" y="356" width="58" height="114" rx="3" fill="#00d2ff" opacity="0.85"/>
+
+  <!-- bin 6: short -->
+  <rect x="490" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="493" y="398" width="58" height="72" rx="3" fill="#00d2ff" opacity="0.85"/>
+  <rect x="498" y="356" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="498" y="372" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+
+  <!-- bin 7: at capacity -->
+  <rect x="574" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="577" y="350" width="58" height="120" rx="3" fill="#00d2ff" opacity="0.85"/>
+
+  <!-- bin 8: very short -->
+  <rect x="658" y="350" width="64" height="120" rx="4" fill="#101a2b" stroke="#243044"/>
+  <rect x="661" y="434" width="58" height="36" rx="3" fill="#00d2ff" opacity="0.85"/>
+  <rect x="666" y="356" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="666" y="372" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+  <rect x="666" y="388" width="46" height="10" rx="2" fill="none" stroke="#2b3a52"/>
+
+  <text x="60" y="482" fill="#6b7280" font-size="11">cyan: routed tokens</text>
+  <text x="60" y="498" fill="#6b7280" font-size="11">hollow: empty seats, billed as padding</text>
+
+  <!-- ===================== right panel: bias update ===================== -->
+  <text x="760" y="180" fill="#8b98a9" font-size="12">the bias term is a step away from the router gradient</text>
+  <rect x="760" y="190" width="380" height="310" rx="8" fill="#0b1220" stroke="#243044"/>
+
+  <!-- dial -->
+  <circle cx="852" cy="258" r="56" fill="none" stroke="#243044" stroke-width="8"/>
+  <circle cx="852" cy="258" r="56" fill="none" stroke="#a78bfa" stroke-width="8" stroke-dasharray="88 264" transform="rotate(-90 852 258)"/>
+  <line x1="852" y1="216" x2="852" y2="206" stroke="#4b5b72" stroke-width="2"/>
+  <line x1="894" y1="258" x2="904" y2="258" stroke="#4b5b72" stroke-width="2"/>
+  <line x1="852" y1="300" x2="852" y2="310" stroke="#4b5b72" stroke-width="2"/>
+  <line x1="810" y1="258" x2="800" y2="258" stroke="#4b5b72" stroke-width="2"/>
+  <line x1="852" y1="258" x2="884" y2="232" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="852" cy="258" r="5" fill="#a78bfa"/>
+  <text x="852" y="332" fill="#9aa7b8" font-size="12" text-anchor="middle">bias per expert</text>
+
+  <!-- facts beside the dial -->
+  <text x="930" y="228" fill="#00d2ff" font-size="13">u = 0.02</text>
+  <text x="930" y="246" fill="#8b98a9" font-size="12">band at step 66</text>
+  <text x="930" y="276" fill="#9aa7b8" font-size="13">u = 0.001</text>
+  <text x="930" y="294" fill="#8b98a9" font-size="12">about 1,340 steps</text>
+  <text x="930" y="324" fill="#ff6b6b" font-size="13">u = 0.2</text>
+  <text x="930" y="342" fill="#8b98a9" font-size="12">oscillates</text>
+
+  <!-- update rule -->
+  <text x="772" y="372" fill="#a78bfa" font-size="13">b_i  -=  u * sign(c_i - fair share)</text>
+
+  <!-- convergence sketch -->
+  <rect x="772" y="388" width="356" height="82" rx="5" fill="#0d1626" stroke="#1d2a3d"/>
+  <polyline points="784,404 830,406 880,410 940,420 1010,424 1120,425" fill="none" stroke="#00d2ff" stroke-width="2"/>
+  <polyline points="784,400 860,400 940,401 1010,400 1120,401" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polyline points="784,400 800,398 820,404 840,396 860,403 880,397 900,404 920,396 940,402 960,397 980,403 1000,396 1020,402 1040,397 1060,403 1080,396 1100,402 1120,398" fill="none" stroke="#ff6b6b" stroke-width="1.4" opacity="0.8"/>
+  <text x="782" y="462" fill="#6b7280" font-size="10">max violation per step, 120 steps</text>
+  <text x="772" y="488" fill="#6b7280" font-size="10">batch 16,384 tokens, 64 experts</text>
+
+  <text x="60" y="530" fill="#9aa7b8" font-size="12">Switch-Base, 128 experts: capacity factor 1.0 was faster and slightly better than 2.0</text>
+  <text x="1140" y="530" fill="#9aa7b8" font-size="12" text-anchor="end">DeepSeek-V3: 671B total, 37B active</text>
+  <text x="60" y="600" fill="#6b7280" font-size="12">harness: stdlib and numpy, fixed seeds, stdout quoted verbatim in the post</text>
+  <text x="1140" y="600" fill="#6b7280" font-size="13" text-anchor="end">ml-ke.github.io</text>
+</svg>
