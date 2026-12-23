@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="barPhone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6bcf7f" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#6bcf7f" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="barLaptop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d2ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00d2ff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="barServer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.035">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200 M0 300 H1200 M0 360 H1200 M0 420 H1200 M0 480 H1200 M0 540 H1200 M0 600 H1200"/>
+    <path d="M100 0 V630 M200 0 V630 M300 0 V630 M400 0 V630 M500 0 V630 M600 0 V630 M700 0 V630 M800 0 V630 M900 0 V630 M1000 0 V630 M1100 0 V630"/>
+  </g>
+
+  <text x="60" y="74" fill="#f0f4f8" font-size="38" font-weight="700">Four Gigabytes of Medicine</text>
+  <text x="60" y="108" fill="#9fb3c8" font-size="17">One open clinical model, three sizes of hardware, and the African benchmark column</text>
+
+  <!-- axis: 0 to 56 GB mapped x 200 -> 1050 -->
+  <g stroke="#3d4a5c" stroke-width="1">
+    <path d="M200 470 V506"/>
+    <path d="M412.5 470 V506"/>
+    <path d="M625 470 V506"/>
+    <path d="M837.5 470 V506"/>
+    <path d="M1050 470 V506"/>
+  </g>
+  <text x="200" y="524" fill="#7d8da1" font-size="13" text-anchor="middle">0</text>
+  <text x="412.5" y="524" fill="#7d8da1" font-size="13" text-anchor="middle">14 GB</text>
+  <text x="625" y="524" fill="#7d8da1" font-size="13" text-anchor="middle">28 GB</text>
+  <text x="837.5" y="524" fill="#7d8da1" font-size="13" text-anchor="middle">42 GB</text>
+  <text x="1050" y="524" fill="#7d8da1" font-size="13" text-anchor="middle">56 GB</text>
+  <text x="200" y="152" fill="#7d8da1" font-size="13">weight file on disk, decimal gigabytes, read from the Hugging Face API on 23 December 2026</text>
+
+  <!-- row 1: phone, 4.69 GB -->
+  <text x="60" y="196" fill="#c9d6e3" font-size="16">phone</text>
+  <text x="60" y="216" fill="#6bcf7f" font-size="13">4-bit mixed</text>
+  <rect x="200" y="176" width="71" height="50" rx="4" fill="url(#barPhone)"/>
+  <text x="286" y="207" fill="#f0f4f8" font-size="20" font-weight="700">4.69 GB</text>
+  <text x="392" y="207" fill="#7d8da1" font-size="14">fits 8 GB of RAM, 4 to 5 GB active</text>
+
+  <!-- row 2: clinic laptop, 15.99 GB -->
+  <text x="60" y="292" fill="#c9d6e3" font-size="16">clinic laptop</text>
+  <text x="60" y="312" fill="#00d2ff" font-size="13">16-bit</text>
+  <rect x="200" y="272" width="243" height="50" rx="4" fill="url(#barLaptop)"/>
+  <text x="458" y="303" fill="#f0f4f8" font-size="20" font-weight="700">15.99 GB</text>
+  <text x="566" y="303" fill="#7d8da1" font-size="14">one 24 GB GPU</text>
+
+  <!-- row 3: hospital server, 51.61 GB -->
+  <text x="60" y="388" fill="#c9d6e3" font-size="16">hospital server</text>
+  <text x="60" y="408" fill="#a78bfa" font-size="13">26B MoE, 3.8B active</text>
+  <rect x="200" y="368" width="783" height="50" rx="4" fill="url(#barServer)"/>
+  <text x="212" y="399" fill="#0d1117" font-size="20" font-weight="700">51.61 GB</text>
+  <text x="330" y="399" fill="#1a1a2e" font-size="14">one 80 GB GPU, 58 GB inference memory</text>
+
+  <rect x="60" y="546" width="1080" height="46" rx="6" fill="#0d1117" stroke="#2b3a4d" stroke-width="1"/>
+  <text x="80" y="575" fill="#6bcf7f" font-size="15">MedAgentBench 86.3 vs 81.3 (26B)</text>
+  <text x="420" y="575" fill="#00d2ff" font-size="15">AfriMed-QA 68.3 at 4B</text>
+  <text x="640" y="575" fill="#c9d6e3" font-size="15">15,000 questions, 60+ medical schools, 16 countries</text>
+
+  <text x="1140" y="616" fill="#5a6b80" font-size="14" text-anchor="end">ml-ke.github.io</text>
+</svg>
