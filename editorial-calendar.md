@@ -5351,3 +5351,66 @@ Africa's "12 African startups that stood out in 2026" (21 Dec), 10 African AI he
 $2.8M. (e) MoE follow-ups if the topic returns: expert-parallel node imbalance metrics, or a
 capacity-factor audit against a real published config; the harness currently models a static
 relationship, not a learned router.
+
+## Publishing note — 2026-12-23 (Wednesday, Lane A positive story)
+
+**Post.** `_posts/2026-12-23-medgemma-2-four-gigabytes-of-medicine.md` — "Four Gigabytes of
+Medicine: MedGemma 2 on a Phone and the African Benchmark Column". Cover:
+`assets/blog/cover-medgemma-2-four-gigabytes-of-medicine.svg` → `assets/img/cover-medgemma-2-four-gigabytes-of-medicine.webp`
+(1200x630, 26 KB). Lane A (19 Dec Lane A, 21 Dec Lane B, so Lane A). Slug unique. Commit `515e2c3`;
+both post blobs on origin (`git ls-tree origin/main`). The Tuesday cron's
+`_posts/2026-12-22-tuesday-ai-update.md` was sitting uncommitted in the working tree (not on origin),
+so it was committed and pushed first in its own commit `6543b57` — yesterday's roundup would otherwise
+have been lost, and prose-style passed on it (1,840 naive body words, which is over the Tuesday lane's
+1,100-1,350 band; not this run's post, left as written).
+
+**Story.** Google Research put MedGemma 2 into GA on 3 Dec 2026 (weights public on Hugging Face 1 Dec,
+10:30:53 UTC 26B / 10:29:45 UTC E4B; model card release history dates both 3 Dec). Built on Gemma 4:
+26B MoE (25.2B on the card, 25,805,936,206 in safetensors, 3.8B active) plus dense E4B (~8B / 4.5B
+effective). New: native tool calling (FHIR, SQL, Python), grounding with citations, audio dictation in
+the 4B only. Differentiated from the Oct 28 TB-screening post (distribution economics, MedGemma 1.5 in
+Indonesia) by taking the successor release and three audits: file-size math, the quoted relative gains,
+and the AfriMed-QA column. Covers: 4.69 GB LiteRT-LM `.litertlm` matches llama.cpp Q2_K_XL 3,717.1 MB
++ mmproj 990.4 MB = 4.71 GB within 0.3%; 2.0000 bytes/param for both repos; card inference memory
+1.124x/1.126x the weight file; 8 of 8 quoted relative gains reproduce; the imaging table shows the
+previous 4B beating the new 4B on 4 of 6 rows (MIMIC-CXR 89.5 vs 86.3, PathMCQA 70.0 vs 63.3,
+US-DermMCQA 73.5 vs 68.5, MS-CXR-T 65.7 vs 65.1); AfriMed-QA 68.3 at 4B vs 66.9 Gemma 4 E4B against
+the 2024 benchmark paper's 40-60% sub-10B band; both Google repos `gated: auto` under HAI-DEF Terms,
+not Apache 2.0.
+
+**Sources (all body-level).** Google Research blog 3 Dec; blog.google 3 Dec; Google Developers Blog
+"Bringing Health AI to the Edge" 8 Dec; HAI-DEF model card (revised 17 Dec); HAI-DEF Terms; HF API for
+google/medgemma-2-26B-A4B-it, google/medgemma-2-E4B-it, litert-community/medgemma-2-e4b-it-litert-lm,
+unsloth GGUF repos, ggml-org GGUF (param counts, byte totals, tree sizes, gated flag, download
+counters, all read 23 Dec); arXiv 2411.15640 (AfriMed-QA, submitted 23 Nov 2024, v4 22 Sep 2025, ACL
+2025 best social impact paper; 0.17 Gemma-2B to 0.79 GPT-4o; <10B clustered 40-60%; >60% of expert
+MCQs from West Africa); Nature Medicine 32:3695-3704, 6 Oct 2026 (open access, 51k accesses);
+MarkTechPost 4 Dec (second source for HAI-DEF terms vs Apache 2.0, 25.2B/3.8B, 30 layers, 128 experts).
+Trap avoided: MarkTechPost reports EHRQA-FHIR 38.0 for MedGemma 1.5 4B where the model card says 58.0
+— primary wins. Documentation inconsistency left standing in the post: card 25.2B vs 25.8B safetensors.
+
+**Verification.** `check-prose-style.py` PASS (3,182 checker words, 0 prose em dashes, 0 title-case
+headings, 0 emoji; humanizer pass ran after fact-check — removed the "worth X" tic, cut ~270 words,
+deleted a fragmented heading lead-in and the ambiguous "two rows out of roughly forty" claim, replaced
+a rounded 0.7 GB with figures that appear in stdout). `check-frontmatter.py` (uv + pyyaml): 210 files,
+0 errors. No `post_url`, no `cover:`, no `.png` path, four `/posts/` links resolve, no Liquid `{{`.
+`verify-post-code.py`: all 2 python blocks ran. `check-quoted-output.py`: 2 runnable / 2 quoted blocks,
+byte-for-byte match, PASS (block stdout md5 b1 a7090f2aa1dc8d5b7a9756bc21f8ed68, b2
+3f83b2558c7a9c2d5d8f6ae3c6170a9d, identical on repeat runs). 47 prose figures asserted against their
+own block's stdout, 0 missing. SVG amp-escape check clean. ffmpeg → WebP verified 1200x630 RIFF VP8.
+
+**Length.** 4,282 naive body words / 3,514 code-excluded / 3,182 checker words; 4 fences (2 python,
+2 untagged quoted output; each python wrapped in raw/endraw on its own line). Siblings: Dec 19
+3,700/2,851, Dec 21 4,121/3,354, Dec 17 3,711/3,436, Dec 18 4,691/2,810, Dec 16 4,094/2,653.
+
+**Gap inventory.** `.scheduled/` is empty. Still owed backfills: Sunday 20 December (no post, no note),
+Friday 20 and Saturday 21 November. DECISIVE NOTE for future sessions: the Tuesday cron wrote its
+2026-12-22 file but never committed it; check `git status` for untracked `_posts/` files after each
+run, since an uncommitted file is invisible to the site and to the next session's `git log`.
+
+**Next-session actions.** (a) Thursday 24 December: Lane B tutorial (Lane A used today, Lane B was 21
+Dec; alternate to Lane B) — unclaimed subjects: per-dataset decoder calibration, RoPE theta/context
+scaling, gradient-accumulation token weighting, GGUF quant-size-versus-KLD measurement. (b) Backfill
+Sunday 20 December and the two November days, or record them as deliberate skips. (c) If the health-AI
+thread returns: MedGemma 2 26B MoE quants on one 24 GB GPU, MedASR vs 4B dictation on Kenyan-accented
+audio if a dataset exists, and the HAI-DEF terms text as a procurement checklist.
