@@ -1,0 +1,9 @@
+weekly sweep debt check — today 2026-12-23, last 6 Tuesdays
+  2026-12-22  report=MISSING  lesson=MISSING  bytes=0
+  2026-12-15  report=OK  lesson=OK  bytes=7350
+  2026-12-08  report=OK  lesson=OK  bytes=7784
+  2026-12-01  report=OK  lesson=OK  bytes=13499
+  2026-11-24  report=OK  lesson=OK  bytes=10394
+  2026-11-17  report=OK  lesson=OK  bytes=10809
+tuesdays_checked=6 missing_report=1 missing_lesson=1
+DEBT: a completed sweep without a report + dated lesson block is the 2026-11-03 / 2026-12-08 failure mode — write both before the next run.

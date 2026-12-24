@@ -1,0 +1,14 @@
+Cron doctor found 5 issue(s) across 5 job(s):
+
+  b61adad8c5b9 ATLAS daily sync
+    - last run failed: Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: <frozen runpy>:130: RuntimeWarning: 'cron.scheduler' found in sys.modules after import of package 'cron', but prior to execution of 'cron.scheduler'; this may result in unpredictable behaviour
+  6869e0b42fa8 ATLAS repo native sync
+    - last fire was catch-up after missed fire (scheduled 2026-12-22T20:00:00+03:00, 15h 41m late). This warning clears at the next on-time fire.
+  a658b981983a tuesday-ai-update
+    - last run failed: interrupted
+  3ded7d48e350 Weekly agent-skills learning sweep
+    - last fire was catch-up after missed fire (scheduled 2026-12-22T15:00:00+03:00, 20h 41m late). This warning clears at the next on-time fire.
+  0f7d7308fd98 antigravity-update
+    - last fire was catch-up after missed fire (scheduled 2026-12-22T16:00:00+03:00, 19h 41m late). This warning clears at the next on-time fire.
+
+Review the findings above, then run `hermes cron doctor` again.
