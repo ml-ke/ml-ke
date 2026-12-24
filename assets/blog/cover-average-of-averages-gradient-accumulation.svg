@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/><line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/><line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/><line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/><line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1100" y1="0" x2="1100" y2="630"/>
+</g>
+
+<text x="60" y="78" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" fill="#f0f6fc">The Average of Averages Is Not the Mean</text>
+<text x="60" y="114" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">gradient accumulation gives every micro-batch a quarter of the weight, whatever it holds</text>
+
+<!-- left: the four micro-batches -->
+<text x="60" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">one accumulation window, four micro-batches</text>
+
+<rect x="60" y="190" width="133" height="20" rx="3" fill="#00d2ff" fill-opacity="0.85"/>
+<text x="203" y="206" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">512 tokens</text>
+
+<rect x="60" y="224" width="14" height="20" rx="3" fill="#a78bfa" fill-opacity="0.85"/>
+<text x="84" y="240" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">48 tokens</text>
+
+<rect x="60" y="258" width="78" height="20" rx="3" fill="#6bcf7f" fill-opacity="0.85"/>
+<text x="148" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">300 tokens</text>
+
+<rect x="60" y="292" width="6" height="20" rx="2" fill="#ff6b6b" fill-opacity="0.9"/>
+<text x="76" y="308" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">12 tokens</text>
+
+<text x="60" y="350" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ff6b6b">mean of means  2.335441</text>
+<text x="60" y="374" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6bcf7f">tokens pooled  2.435484</text>
+<text x="60" y="400" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">4.11% apart on this window; equal lengths close the gap to 4.44e-16</text>
+
+<!-- right: two allocations of the same weight -->
+<text x="600" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">the weight each micro-batch receives</text>
+
+<text x="600" y="200" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">mean of means: one quarter each</text>
+<rect x="600" y="212" width="130" height="34" fill="#a78bfa" fill-opacity="0.22"/>
+<rect x="730" y="212" width="130" height="34" fill="#a78bfa" fill-opacity="0.22"/>
+<rect x="860" y="212" width="130" height="34" fill="#a78bfa" fill-opacity="0.22"/>
+<rect x="990" y="212" width="130" height="34" fill="#ff6b6b" fill-opacity="0.55"/>
+<g stroke="#0d1117" stroke-width="2">
+<line x1="730" y1="212" x2="730" y2="246"/><line x1="860" y1="212" x2="860" y2="246"/><line x1="990" y1="212" x2="990" y2="246"/>
+</g>
+<text x="665" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.250</text>
+<text x="795" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.250</text>
+<text x="925" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.250</text>
+<text x="1055" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffd9d9">0.250</text>
+
+<text x="600" y="288" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">token share: what the batch actually holds</text>
+<rect x="600" y="300" width="305.3" height="34" fill="#00d2ff" fill-opacity="0.75"/>
+<rect x="905.3" y="300" width="28.6" height="34" fill="#a78bfa" fill-opacity="0.85"/>
+<rect x="934" y="300" width="178.9" height="34" fill="#6bcf7f" fill-opacity="0.75"/>
+<rect x="1112.9" y="300" width="7.1" height="34" fill="#ff6b6b" fill-opacity="0.95"/>
+<text x="600" y="358" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.587</text>
+<text x="907" y="358" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.055</text>
+<text x="947" y="358" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">0.344</text>
+<text x="1120" y="358" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ff6b6b">0.014</text>
+
+<rect x="600" y="378" width="520" height="62" rx="6" fill="#2b1216" stroke="#ff6b6b" stroke-opacity="0.45"/>
+<text x="620" y="402" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ff6b6b">the 12-token batch: 25% of the weight, 1.4% of the tokens</text>
+<text x="620" y="426" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">18.17x overstated, and the gradient pays for it (0.74 relative error)</text>
+
+<!-- bottom statement -->
+<text x="60" y="486" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">Average the losses and you have averaged the micro-batches. Sum the losses and divide</text>
+<text x="60" y="512" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">by the tokens, and you have averaged the tokens. Only the second is the objective.</text>
+<text x="60" y="552" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Runnable numpy blocks, the 4.46.0 fix, and the denominator that outlives it.</text>
+<text x="1140" y="612" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#30363d">ml-ke.github.io</text>
+</svg>

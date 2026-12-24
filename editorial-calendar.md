@@ -5414,3 +5414,49 @@ scaling, gradient-accumulation token weighting, GGUF quant-size-versus-KLD measu
 Sunday 20 December and the two November days, or record them as deliberate skips. (c) If the health-AI
 thread returns: MedGemma 2 26B MoE quants on one 24 GB GPU, MedASR vs 4B dictation on Kenyan-accented
 audio if a dataset exists, and the HAI-DEF terms text as a procurement checklist.
+
+---
+
+## Publishing note — Thursday 24 December 2026
+
+**Post.** `2026-12-24-average-of-averages-gradient-accumulation.md` — "The Average of Averages Is Not
+the Mean: what gradient accumulation did to a token loss". Lane B (tutorial), slug
+`average-of-averages-gradient-accumulation`, cover `assets/blog/cover-average-of-averages-gradient-accumulation.svg`
+→ `assets/img/cover-average-of-averages-gradient-accumulation.webp` (37.6 KB, RIFF VP8 1200x630).
+
+**Subject.** Gradient accumulation of a token-level loss: the mean of per-batch means is not the sum
+of losses over the sum of tokens. Unclaimed subject (grep for "gradient accumulation" in `_posts/`
+returned nothing before this post). Differentiated from the Nov 30 padding/packing post (batch shape
+and padding cost, inference-side) and the Dec 18 weight-averaging post (EMA/SWA/model soups).
+
+**Sources (all body-level).** HF blog *Fixing Gradient Accumulation*, 16 Oct 2024 (the correct-loss
+rule, the ForCausalLMLoss patch, bnjmn_marie credit); Unsloth blog *Bug Fixes in LLM Training*
+(the G-times-too-large derivation, denominator as culprit, LoRA L2 sweep 0.0068 floor, 0.0196 →
+0.0286); HF docs *Gradient accumulation* (num_items_in_batch, shifted-label counting, loss_is_scaled_for_ga,
+the "doesn't improve throughput" line); transformers PR #34191 (version threshold 4.46.0, make
+test-convergence in the PR checklist); Mueller, gradient_accumulation_part2 (prefetch the window,
+remainder window, the [[0],[0,1],[0,1,2],[0,1,2,3]] example); HF Trainer docs `train_sampling_strategy`
+(group_by_length vs batch_rebalance wording, quoted verbatim); PyPI transformers 4.46.0 upload
+2024-10-24.
+
+**Verification.** 5 python blocks (numpy, run under `uv run --with=numpy`), 5 quoted ```text blocks,
+byte-for-byte match on all 5 (stdout md5 323b6245, cf2e8285, e2b55594, 6b58b2ef, 51a2e16e; identical
+on repeat runs). 27 prose figures asserted against their own block's stdout, 0 missing.
+`check-prose-style.py` PASS (2,691 checker words, 0 prose em dashes, 0 titlecase headings, 0 emoji;
+"only" ×6 flagged for review only). `check-frontmatter.py`: 211 files, 0 errors. No `post_url`, no
+`cover:`, no `.png` path, five `/posts/` links resolve. SVG amp check clean.
+
+**Length.** 3,837 naive body words / 2,869 code-excluded; 5 code blocks (the Dec 23 sibling carried
+2, Dec 21 and Dec 18 carried 3). Siblings: Dec 23 4,283/3,515, Dec 21 4,121/3,354, Dec 18 4,691/2,810,
+Dec 16 4,094/2,653. Code-excluded landed inside the sibling band; the full count sits ~6% under the
+lowest sibling because five fences inflate it.
+
+**Gap inventory.** `.scheduled/` still empty. Still owed: Sunday 20 December, Friday 20 and Saturday
+21 November. Tuesday cron files must be checked with `git status` after each run (see the 23 Dec note).
+
+**Next-session actions.** (a) Friday 25 December: Lane A positive story (Lane B used today). Lane A
+subjects not yet covered recently: a December open-weights release outside the US/China core, an
+African health or agriculture deployment with body-level numbers, a public-sector evaluation result.
+(b) Backfill Sunday 20 December and the two November days, or record them as deliberate skips.
+(c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, RoPE theta/context scaling,
+GGUF quant-size-versus-KLD measurement.
