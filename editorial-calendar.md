@@ -5460,3 +5460,69 @@ African health or agriculture deployment with body-level numbers, a public-secto
 (b) Backfill Sunday 20 December and the two November days, or record them as deliberate skips.
 (c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, RoPE theta/context scaling,
 GGUF quant-size-versus-KLD measurement.
+
+---
+
+## Publishing note — Saturday 26 December 2026
+
+**Post.** `2026-12-26-eight-countries-no-list.md` — "Eight Countries and No List: Reading the $5M AI
+Agriculture Consortium". Lane A (positive AI story). Slug `eight-countries-no-list`, cover
+`assets/blog/cover-eight-countries-no-list.svg` → `assets/img/cover-eight-countries-no-list.webp`
+(33.1 KB, RIFF VP8 1200x630).
+
+**Story.** On 9 December 2026 UTA's Smart Agriculture Research Center was named lead of a ~$5M
+Artificial Intelligence for Agriculture Consortium inside the State Department-funded SITAS-IL lab
+(K-State-led, up to $40M over five years), working in eight countries across the Indo-Pacific,
+Central America and the Lobito Corridor. Positive, in-window (17 days), non-Western beneficiaries,
+and a fresh theme: no agriculture-AI post since 1 November and no SITAS/Lobito coverage in `_posts/`.
+
+**Angle (new work, not a rewrite).** Two countable claims. (a) The only one of the six tools with a
+peer-reviewed result is the Texas corn aflatoxin index (Frontiers in Microbiology 2025): the paper's
+own validation-year counts (5 of 7 caught, 12 of 47 wrongly flagged, 13% incidence) reproduce as 29%
+precision, with 26.8% incidence needed reach 50% PPV. (b) The "any culture and any language" promise
+counted against the languages the corridor names in law (DRC 4 national + Zambia 7 regional official
+= 11) and against WAXAL's 19 ASR / 15 TTS languages: 2 present (Lingala ASR, Swahili TTS only), 9
+Zambian languages absent.
+
+**Sources (all body-level).** UTA release 9 Dec 2026 (all figures, tool list, quotes); Winssolutions
+16 Dec 2026 (secondary confirm of $5M/8 countries/4 universities); Agri-Pulse 15 Oct 2026 (USAID
+closure, 16 of 17 labs closed, $72M this year, Lobito Corridor, Glassman "de-emphasis on the focus
+on Africa" quote); State Dept 15 Oct 2026 (eight labs); K-State Today 15 Oct 2026 ($16.6M, two labs);
+European Commission Global Gateway (Lobito = Angola, DRC, Zambia; Oct 2023 MoU); Frontiers Microbiol
+2025 aflatoxin paper (73/71/74, 54-point 2013 validation, 618 training points, SMOTE 773 = 310/463,
+5 of 7 + 12 of 47, GBM >90% test vs ~60% validation); arXiv 2602.02734 WAXAL (27 languages, 14,100
+hours, 19 ASR, 15 TTS, 2,340 transcribed hours, WER cuts 58/56/17%); Constitute Project DRC
+constitution art. 1; Britannica Zambia's seven regional languages; PxD Experiment Registry PaddyAI
+A/B test (28,796 farmers, 3 arms, 11 advisories Nov 2025-Feb 2026, 4,498 follow-up, 6.3% lower
+recall, longer/simpler scripts); aiadoption.org (grade C); Frontiers in AI Benin (240 agents, six
+districts, PLS-SEM); Kenya Agriculture Extension Manual PDF (1:1,380 vs proposed 1:600, fetched with
+curl -k after an SSL failure).
+
+**Date trap for future scouting (worth remembering).** A UCT News page at `-2026-12-21-` titled "UCT
+researchers develop AI model for 11 South African languages" (MzansiLM) is a re-dated duplicate: the
+same article sits at `-2026-05-04-` and the arXiv paper (2603.20732) is from March 2026. Verify the
+article's own masthead date before treating a search hit as this month's news.
+
+**Verification.** 2 python blocks (stdlib only) with 2 untagged quoted-output blocks, byte-for-byte
+match, `check-quoted-output.py` PASS (2/2); prose figures (29%, 3.5, 37, 26.8%, 7 of 54, 17 alerts,
+11, 2, 19, 15, 9 missing) all traceable to the block stdout they follow or to the cited paper.
+`check-prose-style.py` PASS (3,185 checker words, 0 prose em dashes, 0 titlecase headings, 0 emoji).
+`check-frontmatter.py` 212 files, 0 errors. No `post_url`, no `cover:`, no `.png` path, six `/posts/`
+links resolve. SVG amp check clean.
+
+**Length.** 4,008 naive body words / 3,587 code-excluded; 2 short code fences. Siblings: Dec 23
+4,283/3,515, Dec 21 4,121/3,354, Dec 17 3,711/3,436, Dec 14 3,819/3,326, Dec 24 3,837/2,869. Naive
+sits inside the band; code-excluded is ~2% over the top sibling, accepted.
+
+**Published.** Commit `009bcb2`, pushed 2026-12-26; Actions run 51924184353 completed success in
+2m00s; https://ml.co.ke/posts/eight-countries-no-list/ returned 200 and carries the title and body.
+
+**Gap inventory.** `.scheduled/` still empty. Friday 25 December (Christmas) unpublished. Still owed:
+Sunday 20 December, Friday 20 and Saturday 21 November. Tuesday 22 December file is committed.
+
+**Next-session actions.** (a) Sunday 27 December: Lane B tutorial (Lane A used today, Lane B was 24
+Dec). Still-open Lane B subjects: per-dataset decoder calibration, RoPE theta/context scaling, GGUF
+quant-size-versus-KLD, plus a possible "AI farm advisory lead-time" harness. (b) Backfill Sunday 20
+December and the two November days, or record them as deliberate skips. (c) If the SITAS-IL thread
+returns: whose districts are in the Lobito Corridor arm, and the actual language list when the hub
+publishes.
