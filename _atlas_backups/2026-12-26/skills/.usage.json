@@ -323,13 +323,13 @@
     "created_by": null,
     "last_patched_at": "2026-12-07T15:09:15.517557+00:00",
     "last_reused_patch_generation": 93,
-    "last_used_at": "2026-12-24T11:05:07.833747+00:00",
+    "last_used_at": "2026-12-26T08:39:47.038738+00:00",
     "last_viewed_at": "2026-11-25T07:15:01.665084+00:00",
     "patch_count": 223,
     "patch_generation": 93,
     "pinned": false,
     "state": "active",
-    "use_count": 341,
+    "use_count": 342,
     "view_count": 140
   },
   "box": {
@@ -1075,14 +1075,14 @@
     "created_by": null,
     "last_patched_at": "2026-10-05T15:42:19.822385+00:00",
     "last_reused_patch_generation": 3,
-    "last_used_at": "2026-12-23T11:11:37.286915+00:00",
-    "last_viewed_at": "2026-12-23T11:11:37.284012+00:00",
+    "last_used_at": "2026-12-26T08:49:15.341786+00:00",
+    "last_viewed_at": "2026-12-26T08:49:15.339330+00:00",
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
     "state": "active",
-    "use_count": 162,
-    "view_count": 162
+    "use_count": 163,
+    "view_count": 163
   },
   "idor-testing-methodology": {
     "archived_at": null,

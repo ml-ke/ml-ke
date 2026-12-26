@@ -20,15 +20,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-01T17:19:04.085290+03:00",
-      "next_run_at": "2026-12-26T14:00:00+03:00",
-      "last_run_at": "2026-12-24T14:05:16.497083+03:00",
+      "next_run_at": "2026-12-27T14:00:00+03:00",
+      "last_run_at": "2026-12-26T11:45:39.378299+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -38,20 +38,20 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T14:00:00+03:00",
-        "dispatched_at": "2026-12-26T11:39:41.985054+03:00",
-        "lateness_seconds": 77982.0,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-26T14:00:00+03:00",
+        "dispatched_at": "2026-12-26T14:00:43.233417+03:00",
+        "lateness_seconds": 43.2,
+        "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-26T11:39:45.262545+03:00",
-        "by": "h0d4r1:2301:5525535eb11f4769925ba9acdc4bf595",
-        "adopted_by": "h0d4r1:4050"
+        "at": "2026-12-26T14:00:44.829391+03:00",
+        "by": "h0d4r1:2301:4d717232aad84127b629a34404a63d40",
+        "adopted_by": "h0d4r1:14947"
       },
       "failure_streak": 0,
       "last_run_silent": false,
       "canonical_completions": [
-        "8c2f98d3555e4bd99e857e7290a63c9f"
+        "42fe5d907c6644f99952c59e56762b20"
       ],
       "last_failure": {
         "at": "2026-12-22T14:06:36.851104+03:00",
@@ -80,7 +80,7 @@
       "schedule_display": "05 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 178
+        "completed": 179
       },
       "enabled": true,
       "state": "scheduled",
@@ -88,7 +88,7 @@
       "paused_reason": null,
       "created_at": "2026-06-03T00:27:51.283208+03:00",
       "next_run_at": "2026-12-26T14:05:00+03:00",
-      "last_run_at": "2026-12-24T14:13:26.279767+03:00",
+      "last_run_at": "2026-12-26T11:53:40.230579+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -108,15 +108,11 @@
         "lateness_seconds": 77682.0,
         "kind": "catch_up"
       },
-      "fire_claim": {
-        "at": "2026-12-26T11:39:45.190621+03:00",
-        "by": "h0d4r1:2301:87c856a75fcf4ffa98590bfa505e11ee",
-        "adopted_by": "h0d4r1:4051"
-      },
+      "fire_claim": null,
       "failure_streak": 0,
       "last_run_silent": false,
       "canonical_completions": [
-        "ebcbda9527664656a838d30c39f8b2c7"
+        "b3fb6ece8e364366a44f5b8a343ca3b0"
       ]
     },
     {
@@ -466,5 +462,5 @@
       "workdir": "/home/pro-g/ProG/ml-ke"
     }
   ],
-  "updated_at": "2026-12-26T11:39:46.747638+03:00"
+  "updated_at": "2026-12-26T14:00:44.829552+03:00"
 }
