@@ -5526,3 +5526,60 @@ quant-size-versus-KLD, plus a possible "AI farm advisory lead-time" harness. (b)
 December and the two November days, or record them as deliberate skips. (c) If the SITAS-IL thread
 returns: whose districts are in the Lobito Corridor arm, and the actual language list when the hub
 publishes.
+
+---
+
+## Publishing note — backfill for Sunday 20 December 2026 (written 26 December)
+
+**Why a backfill.** The 26 December run found today's slot already published (`eight-countries-no-list`,
+committed 11:50 EAT), `.scheduled/` empty, and Sunday 20 December still with no post. This session wrote
+that gap directly to `_posts/` with a past date, per the gap-fill rule.
+
+**Post.** `2026-12-20-rope-base-audit.md` — "What the Base Decides: auditing RoPE across the distance it
+must cover". Lane B (AI/ML engineering tutorial). Slug `rope-base-audit`, cover
+`assets/blog/cover-rope-base-audit.svg` → `assets/img/cover-rope-base-audit.webp` (49.1 KB, RIFF VP8
+1200x630, ffmpeg). New cover metaphor: a rotation fan of five ring arrows (turns completed at token
+32,768 by pairs 0/16/32/48/63) beside the plotted signed margin B over 131,072 tokens for base 10,000
+and base 1,000,000. No sibling cover uses a rotation fan or a margin curve.
+
+**Technique.** Rotary frequencies audited end to end: (1) RoPE implemented in numpy with the rotate-half
+convention, relative-offset property verified to 9.01e-13 across five starting positions; wavelength
+census at base 10,000 and d_head 128 (fastest 6.28 tok, slowest 54,410 tok; 18 of 64 pairs slower than
+4,096, 4 slower than 32,768, none slower than 131,072); (2) Men et al. B_{m,theta} criterion scanned —
+first negative at 1,707 / 7,757 / 18,438 / 27,115 for bases 10k / 100k / 500k / 1M, margin at 131,072 of
+-0.373 (10k) and 0.134 (1M); 6 of the paper's 8 Table 2 rows reproduced at d_head 128 (16k and 32k rows
+short at 12,223 and 27,685); (3) seeded retrieval probe (400 trials, 8 distractors, seeds 11 and 3, max
+seed gap 0.04) over six frequency allocations — base 10k falls 1.00→0.17 by 8,192 tokens, PI x16 holds
+0.80/0.49 at 8,192/32,768, base 500k 0.91/0.79, base 500k + llama3 band x8 1.00/0.96, base 1M 0.96/0.86;
+(4) seven shipped `config.json` files audited against the bound (Llama 3.1 500k + llama3 x8, Qwen2.5 1M,
+Qwen3 1M, Granite 1M->10M, OLMo-2 500k over 4,096 with 32 of 64 pairs slower than its own window,
+Mistral v0.3 1M, DeepSeek-V3 10k + YaRN x40 on a 64-dim rope slice).
+
+**Sources (body-level).** arXiv 2104.09864 (RoFormer abstract), 2405.14591 (Men et al. abstract + PDF:
+Theorem 1, Eq. 9, Table 1 bases, Table 2 lower bounds, 2B base=100 ~500 tokens, 7B same effective length,
+base 2e5 best perplexity and low Long-eval, "boundary not very strict", Table 4 methods), 2306.15595 (PI
+abstract: 32,768 within 1000 steps, ~600x bound), 2309.00071 (YaRN abstract 10x tokens / 2.5x steps +
+PDF Eq. 15 sqrt(1/t)=0.1 ln s + 1, NTK-aware provenance, Code Llama/Qwen Dynamic NTK), 2308.12950 (Code
+Llama PDF p.4: LCFT 16,384 tokens, base 10,000→1,000,000, stable to 100,000), 2407.21783 (Llama 3 PDF
+p.2: base raised to 500,000, cites Xiong et al. up to 32,768). Configs fetched 26 Dec 2026 from
+huggingface.co `<org>/<model>/raw/main/config.json`: Qwen2.5-7B-Instruct, Qwen3-8B,
+ibm-granite/granite-3.1-8b-instruct, allenai/OLMo-2-1124-7B, mistralai/Mistral-7B-v0.3,
+deepseek-ai/DeepSeek-V3, NousResearch/Meta-Llama-3.1-8B-Instruct (mirror — the meta-llama and
+google/gemma-2 repos refuse anonymous fetches, noted in the post; Gemma-2 excluded).
+
+**Verification.** 4 python blocks (numpy via `uv run --with=numpy`), each paired with a `text` fence:
+byte-identical on repeat runs, 4/4 MATCH under a pairing checker (`check-quoted-output.py` does not pair
+`text`-tagged fences). `check-prose-style.py` PASS (2,656 checker words, 0 prose em dashes, 0 titlecase
+headings, 0 emoji). `check-frontmatter.py` 213 files 0 errors (2 pre-existing warnings). No `post_url`,
+no `cover:`, no `.png` path; five `/posts/` links resolve; SVG amp check clean. Slug unique.
+
+**Length.** 4,153 naive body words / 2,843 code-excluded; 8 fences (4 python, 4 text). Siblings: Dec 24
+3,837/2,869, Dec 21 4,121/3,354, Dec 18 4,691/2,810, Dec 13 3,906/2,695. Inside the band on both counts.
+
+**Gap inventory.** `.scheduled/` still empty. Friday 25 December (Christmas) still has no post. Still
+owed: Friday 20 and Saturday 21 November, plus 25 December.
+
+**Next-session actions.** (a) Saturday 27 December: Lane A positive story (Lane B today, Lane A on 26
+Dec). (b) Backfill Friday 25 December and the two November days, or record them as deliberate skips.
+(c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, GGUF quant-size-versus-KLD,
+and the "AI farm advisory lead-time" harness.
