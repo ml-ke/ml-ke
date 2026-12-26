@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/><line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/><line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/><line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/><line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1100" y1="0" x2="1100" y2="630"/>
+</g>
+
+<text x="60" y="78" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" fill="#f0f6fc">Eight Countries and No List</text>
+<text x="60" y="114" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">Six tools, one hub, and the languages a corridor names in law</text>
+
+<!-- left: the corridor -->
+<text x="60" y="164" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">the only Africa named: the Lobito Corridor, at most 3 of the 8 countries</text>
+
+<g stroke="#8b949e" stroke-opacity="0.55" stroke-width="2">
+<line x1="70" y1="246" x2="530" y2="246"/>
+<line x1="70" y1="254" x2="530" y2="254"/>
+</g>
+<g stroke="#8b949e" stroke-opacity="0.35" stroke-width="2">
+<line x1="82" y1="238" x2="82" y2="262"/><line x1="112" y1="238" x2="112" y2="262"/>
+<line x1="142" y1="238" x2="142" y2="262"/><line x1="172" y1="238" x2="172" y2="262"/>
+<line x1="202" y1="238" x2="202" y2="262"/><line x1="232" y1="238" x2="232" y2="262"/>
+<line x1="262" y1="238" x2="262" y2="262"/><line x1="292" y1="238" x2="292" y2="262"/>
+<line x1="322" y1="238" x2="322" y2="262"/><line x1="352" y1="238" x2="352" y2="262"/>
+<line x1="382" y1="238" x2="382" y2="262"/><line x1="412" y1="238" x2="412" y2="262"/>
+<line x1="442" y1="238" x2="442" y2="262"/><line x1="472" y1="238" x2="472" y2="262"/>
+<line x1="502" y1="238" x2="502" y2="262"/><line x1="522" y1="238" x2="522" y2="262"/>
+</g>
+<circle cx="120" cy="250" r="9" fill="#00d2ff"/>
+<circle cx="300" cy="250" r="9" fill="#00d2ff"/>
+<circle cx="490" cy="250" r="9" fill="#6bcf7f"/>
+<text x="120" y="290" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">Angola</text>
+<text x="300" y="290" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">DR Congo</text>
+<text x="490" y="290" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">Zambia</text>
+<text x="120" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Portuguese</text>
+<text x="300" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">French, 4 national</text>
+<text x="490" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">English, 7 regional</text>
+
+<text x="60" y="356" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">$40M over five years for the lab, about $5M for the AI consortium</text>
+<text x="60" y="378" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">12 faculty, 3 postdocs, 6 doctoral students, 4 universities</text>
+<text x="60" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">no country list, no language list, no accuracy target published</text>
+
+<!-- right: languages -->
+<text x="640" y="164" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">corridor languages named in law</text>
+
+<rect x="640" y="180" width="150" height="86" rx="6" fill="#00d2ff" fill-opacity="0.14" stroke="#00d2ff" stroke-opacity="0.5"/>
+<text x="715" y="238" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#e6f7ff">11</text>
+<text x="715" y="258" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">named in law</text>
+
+<rect x="812" y="180" width="150" height="86" rx="6" fill="#6bcf7f" fill-opacity="0.16" stroke="#6bcf7f" stroke-opacity="0.55"/>
+<text x="887" y="238" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#d9ffe2">2</text>
+<text x="887" y="258" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">in WAXAL</text>
+
+<text x="984" y="206" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Lingala: ASR</text>
+<text x="984" y="228" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Swahili: TTS only</text>
+<text x="984" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ff9b9b">9 missing</text>
+
+<text x="640" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">WAXAL: 27 African languages, 19 with ASR, 15 TTS configs, 14,100 hours</text>
+
+<!-- right lower: the aflatoxin alert -->
+<text x="640" y="336" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">the one tool with published results, at 13% outbreak incidence</text>
+<text x="640" y="366" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">73% accuracy &#183; 71% sensitivity &#183; 74% specificity</text>
+<rect x="640" y="382" width="460" height="34" rx="4" fill="#a78bfa" fill-opacity="0.18"/>
+<rect x="640" y="382" width="133" height="34" rx="4" fill="#6bcf7f" fill-opacity="0.75"/>
+<text x="652" y="404" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0d1117" font-weight="bold">5 of 17 alerts real</text>
+<text x="782" y="404" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">12 false alarms per 5 outbreaks found</text>
+<text x="640" y="440" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">29% precision at 13% incidence; 26.8% incidence needed for 50%</text>
+
+<text x="60" y="588" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">a State Department-funded lab, a Texas aflatoxin model, and two of eleven languages</text>
+<text x="1140" y="588" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">ml-ke.github.io</text>
+</svg>
