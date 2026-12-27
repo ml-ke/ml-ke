@@ -1,0 +1,13 @@
+=== second-opinion scan: 10 skill(s), model=deepseek/deepseek-chat, VT=off ===
+  skill-quality-audit: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  maps: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  vercel-oss-bug-bounty: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  hermes-agent-skill-authoring: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  academic-literature-review: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  research-presentation-slides: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  rebuttal-writing: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  manuscript-evidence-revision: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 4}
+  scholarly-writing-refiner: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+  rebuttal-writing: 0 finding(s) — {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'clean': 1}
+
+TOTAL LLM FINDINGS: 0
