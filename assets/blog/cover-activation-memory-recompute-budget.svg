@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <text x="60" y="80" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#f0f6fc">The Bill for Backprop</text>
+  <text x="60" y="115" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">one layer, 8,192 tokens: 11.06 GiB kept for the backward pass</text>
+
+  <!-- left panel: per-layer items -->
+  <text x="60" y="180" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#00d2ff">WHAT ONE LAYER KEEPS &#183; QWEN3-8B &#183; 11.06 GiB</text>
+
+  <line x1="300" y1="196" x2="300" y2="440" stroke="#30363d" stroke-width="1"/>
+
+  <text x="292" y="219" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">attn-over-V input</text>
+  <rect x="300" y="200" width="296" height="26" fill="#ff6b6b" fill-opacity="0.85"/>
+  <text x="606" y="219" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#ff6b6b">4.00 GiB</text>
+
+  <text x="292" y="263" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">softmax output</text>
+  <rect x="300" y="244" width="296" height="26" fill="#ff6b6b" fill-opacity="0.85"/>
+  <text x="606" y="263" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#ff6b6b">4.00 GiB</text>
+
+  <text x="292" y="307" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">softmax mask</text>
+  <rect x="300" y="288" width="148" height="26" fill="#ff6b6b" fill-opacity="0.85"/>
+  <text x="458" y="307" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#ff6b6b">2.00 GiB</text>
+
+  <text x="292" y="351" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">eleven linear items</text>
+  <rect x="300" y="332" width="78" height="26" fill="#00d2ff" fill-opacity="0.85"/>
+  <text x="388" y="351" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#00d2ff">1.06 GiB</text>
+
+  <text x="60" y="400" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">the three score tensors are 5 a s&#178; b, 90.4% of the layer</text>
+  <text x="60" y="426" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">crossover 34 h / 5 a = 6.8 head widths = 870.4 tokens</text>
+
+  <!-- right panel: strategies -->
+  <text x="700" y="180" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#00d2ff">THREE STRATEGIES &#183; 36 LAYERS</text>
+
+  <text x="700" y="222" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">store everything</text>
+  <rect x="700" y="232" width="279" height="28" fill="#ff6b6b" fill-opacity="0.85"/>
+  <text x="700" y="290" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" fill="#ff6b6b">398.2 GiB</text>
+
+  <text x="700" y="340" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">recompute the attention block</text>
+  <rect x="700" y="350" width="97" height="28" fill="#ffd93d" fill-opacity="0.85"/>
+  <text x="700" y="408" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" fill="#ffd93d">48.2 GiB peak</text>
+
+  <text x="700" y="458" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">recompute every layer</text>
+  <rect x="700" y="468" width="51" height="28" fill="#6bcf7f" fill-opacity="0.85"/>
+  <text x="700" y="526" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" fill="#6bcf7f">13.3 GiB peak</text>
+
+  <text x="700" y="572" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">bf16 weights for comparison: 15.26 GiB</text>
+  <text x="700" y="596" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#6e7681">bar widths scaled to the square root of GiB</text>
+
+  <text x="1140" y="612" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#6e7681">ml-ke.github.io</text>
+</svg>
