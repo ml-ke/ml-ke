@@ -5583,3 +5583,84 @@ owed: Friday 20 and Saturday 21 November, plus 25 December.
 Dec). (b) Backfill Friday 25 December and the two November days, or record them as deliberate skips.
 (c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, GGUF quant-size-versus-KLD,
 and the "AI farm advisory lead-time" harness.
+
+---
+
+## Publishing note — Sunday 27 December 2026 (written the same day)
+
+**Lane.** B (AI/ML engineering tutorial). The two most recent posts before today were both Lane A
+(`medgemma-2-four-gigabytes-of-medicine` on 23 Dec, `eight-countries-no-list` on 26 Dec), Lane B was
+last used on 24 Dec. Sunday 27 Dec is not a Tuesday, so the tuesday-ai-update cron does not own it.
+`.scheduled/` was empty, so the self-contained daily lane ran.
+
+**Post.** `2026-12-27-activation-memory-recompute-budget.md` — "The Bill for Backprop: auditing
+activation memory and the recompute budget". Slug `activation-memory-recompute-budget`, unique.
+Categories [Machine Learning, ML Ops], `math: true`. Cover
+`assets/blog/cover-activation-memory-recompute-budget.svg` → `assets/img/cover-activation-memory-recompute-budget.webp`
+(30,070 bytes, RIFF VP8 1200x630, ffmpeg). Cover metaphor: a four-bar accounting of one layer's stored
+tensors at 8,192 tokens (two 4.00 GiB score bars, a 2.00 GiB mask bar, one 1.06 GiB bar for the eleven
+linear items) beside three strategy bars scaled to sqrt(GiB) (398.2 / 48.2 / 13.3). No sibling cover
+uses a per-tensor bar chart or a sqrt-scaled strategy panel (checked the text labels of the twenty
+nearest Lane B covers first).
+
+**Technique.** Activation memory audited end to end with stdlib-only Python (no numpy, no GPU):
+(1) the twelve-tensor per-layer inventory of Korthikanti et al. §4.1 reproduced item by item and shown
+to equal `sbh(34 + 5as/h)` exactly — 11.0625 GiB per layer for Qwen3-8B at 8,192 tokens, of which
+10.00 GiB (90.4%) is the score family, and 9.00 GiB (18.6% less) with the three dropout masks removed;
+(2) crossover `s* = 34h/5a = 6.8 x head_dim` = 870.4 tokens for every 128-dim head, 435.2 for 64,
+1,305.6 for 192; Qwen3-4B's crossover is 544 because its hidden width (2,560) is narrower than
+32 x 128 = 4,096; (3) five shipped models at 8k/batch 1 — store vs selective vs full recompute, with
+peak columns: Qwen3-8B 398.2 → 48.2 → 13.3 GiB against 15.26 GiB of bf16 weights (26.1x), Qwen3-4B
+383.9 GiB at 51.2x its weights, the worst of the five; (4) the Chen et al. grouping sweep reproduces
+`2*sqrt(L)` exactly when a checkpoint costs one layer's activations (20.0 units at L=100, 63.2 at
+L=1000) and degenerates in a transformer, where a boundary tensor is 177x cheaper than a layer's
+activations so the optimal group is k=1 (13.31 GiB vs 398.31 GiB at k=36); (5) exact Eq. 7/Eq. 8
+recompute overhead reproduces the paper's printed 2.7% (GPT-3) and 1.6% (MT-NLG) while the Eq. 9
+shortcut gives 2.8%/1.7%, and Qwen3-8B runs 7.1% at 2k, 23.5% at 8k, 55.1% at 32k against 33.3% for a
+whole extra forward, crossing at s = 3h(1 + v/12hL) = 13,343 tokens; (6) per-budget ceilings at batch 1
+on Qwen3-8B (24 GiB: 913 / 1,772 / 6,422 tokens for store / selective / full); (7) three levers —
+dropout-free 324 GiB vs 398, four 2,048-token sequences holding the same tokens at 128.2 GiB vs 398.2
+(3.1x), batch 8 at 3,186 GiB.
+
+**Sources (body-level).** arXiv 2205.05198 PDF (`pdftotext`): §4.1 the eleven-item attention list and
+19sbh MLP, Eq. 1, Eq. 5, Table 2, §5 selective recompute, Eq. 6, the GPT-3 (5as/h=80, 70% saving, 2.7%)
+and MT-NLG (64, 65%, 1.6%) figures, the "30 to 40%" full-recompute overhead sentence, Appendix A Eq. 7
+and Eq. 8. arXiv 1604.06174 abstract: O(sqrt(n)) memory, extra forward pass per mini-batch, 1,000-layer
+ResNet 48G → 7G at 30% extra time. arXiv 2205.14135 abstract + PDF: quadratic attention, tiling,
+"Standard attention implementations materialize the matrices S and P to HBM, which takes O(N^2) memory"
+(p. 5) and the Figure 1 caption. PyTorch 2.16 `torch.utils.checkpoint` docs via `r.jina.ai`: "trades
+compute for memory", `use_reentrant=False` recommended, non-reentrant early stop, `SelectiveCheckpointContext`
+and the MUST_/PREFER_ SAVE/RECOMPUTE policy enums. Configs fetched 27 Dec 2026 from
+`huggingface.co/<org>/<model>/raw/main/config.json`: Qwen/Qwen3-8B, Qwen/Qwen3-4B, Qwen/Qwen2.5-7B-Instruct,
+mistralai/Mistral-7B-v0.3, NousResearch/Meta-Llama-3.1-8B-Instruct (mirror); parameter counts and the
+`attention_dropout: 0.0` field from the same configs plus `huggingface.co/api/models/...` safetensors
+totals (Qwen3-8B 8,190,735,360; Qwen3-4B 4,022,468,096; Qwen2.5-7B 7,615,616,512; Mistral 7,248,023,552;
+Llama-3.1-8B 8,030,261,248).
+
+**Verification.** 7 python blocks, each followed by a `text` fence: 7/7 byte-identical on repeat runs
+under a pairing checker (`check-quoted-output.py` does not count `text`-tagged blocks).
+`verify-post-code.py` — all 7 blocks ran. `check-prose-style.py` PASS (2,730 checker words, 0 prose
+em dashes, 0 title-case headings, 0 emoji; review-only `only` x2). `check-frontmatter.py` 214 files
+0 errors, 2 pre-existing warnings. No `post_url`, no `cover:`, no `.png` path; five `/posts/` links
+resolve; SVG ampersand check clean; slug unique.
+
+**Length.** 4,570 naive body words / 2,899 code-excluded; 14 fences (7 python, 7 text). Siblings
+measured the same day: Dec 26 4,008/3,587, Dec 24 3,837/2,869, Dec 21 4,121/3,354, Dec 20 4,153/2,843.
+Full count is 6.7% over the sibling top because this post carries seven runnable blocks; the
+code-excluded count is inside the band, which is the comparison the Nov 16 note prescribes when the
+block count differs.
+
+**Publish.** Commit 8f32202, pushed 11:16 UTC. `gh run list` — Build and Deploy `completed success`
+(2m4s). Permalink `https://ml.co.ke/posts/activation-memory-recompute-budget/` returned 404 twice then
+200 on the third attempt; page `<title>` reads "The Bill for Backprop: auditing activation memory and
+the recompute budget | ML Kenya Blogs"; cover WebP serves 200. No `cancelled`-run supersession this
+time (the ATLAS backup run at 11:04 preceded the push).
+
+**Gap inventory.** `.scheduled/` still empty. Friday 25 December (Christmas) still has no post.
+Still owed: Friday 20 and Saturday 21 November, plus 25 December. 27 December is now covered.
+
+**Next-session actions.** (a) Monday 28 December: LANE A positive story (Lane B today).
+(b) Backfill 25 December and the two November days, or record them as deliberate skips.
+(c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, GGUF quant-size-versus-KLD,
+the "AI farm advisory lead-time" harness, and the eval-set-size planning arithmetic (how many examples
+to detect a delta) if it is not already covered by `paired-eval-significance`.
