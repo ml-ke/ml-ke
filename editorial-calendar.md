@@ -5664,3 +5664,22 @@ Still owed: Friday 20 and Saturday 21 November, plus 25 December. 27 December is
 (c) Unclaimed Lane B subjects still open: per-dataset decoder calibration, GGUF quant-size-versus-KLD,
 the "AI farm advisory lead-time" harness, and the eval-set-size planning arithmetic (how many examples
 to detect a delta) if it is not already covered by `paired-eval-significance`.
+
+
+## Publishing note — Tuesday 29 December 2026 (Tuesday AI Update)
+
+**Post.** `_posts/2026-12-29-tuesday-ai-update.md` — "Tuesday AI Update: 29 December 2026 — China's first AI law reaches a first reading". Commit `ee72aa0`, pushed 11:05 UTC. Cover reused: `/assets/img/cover-global-ai-roundup-july-2026.webp`.
+
+**Also recovered this run.** `_posts/2026-12-28-dictionary-half-the-download.md` (the Lane B tutorial for Monday 28 December) was sitting untracked in the working tree, complete with its SVG and WebP covers — the 28 December cron run wrote and verified it but never committed. Gates re-run and cleared: `check-prose-style.py` PASS (3,292 words, 0 prose em dashes, 0 title-case, 0 emoji), `check-frontmatter.py` 0 errors, no `post_url`, no `.png` path, all five `/posts/` links resolve, SVG amp check clean, WebP is a real 1200x630 VP8 image. Committed as `0487790` before the Tuesday post so the two published in one push.
+
+**Sources for the Tuesday post (all body-verified, 11 inline links).** China draft AI law first reading (28 Dec, 81 articles, six chapters, "key AI", liability) — TNW + CASRAI. Singapore charging Megaspeed (28 Dec, 576 Nvidia H800 servers, $142.8m + $19.04m, Aperia/Superphi, five individuals and seven companies) — Guardian (AP 403). Mistral Vibe sandbox incident (sandboxes of 3–4 Nov, customers emailed 24 Dec, confirmed Sunday) — TNW. Google DeepMind cryptanalysis safeguards (27 Dec, Gemini Carbon and Neon, policy update, NSA/CISA/ONCD 2 Dec advisory, eight-company pledge, Anthropic 8 Dec and OpenAI 17 Dec) — DeepMind blog + 9to5Google. CBK directive on AI-only onboarding — TechAfrica News + Innovation Village vol 35. Gabon AI strategy (18 Dec) and Nigeria NITDA/library — Innovation Village vol 35. Saudi SDAIA "AI-First" policy (27 Dec, five principles, Nov study 97%/90%/63%) — AI Affairs + Arab News. Brazil Bill 2338/2023 floor vote slipped to early Feb 2027 (2% revenue fines, gig-worker contest rights, chatbot safeguards for minors) — Latin Times.
+
+**Rejected as an anchor.** "Kenya launches WAICO" items dated 21 December: WAICO launched in Shanghai on 16 July 2026 and Kenya was a founding member then — the December copies are aggregator re-reports (the aggregator-date trap). GigaChat 4 (26 November) and DeepSeek V4.1-Flash-1214 (14 December) were also outside the window.
+
+**Gates.** `check-prose-style.py` PASS — 1,682 checker words, 0 prose em dashes, 0 title-case headings, 0 emoji; review-only `actually` x1, `only` x3. `check-frontmatter.py` 216 files, 0 errors, 2 pre-existing warnings. Three region headings renamed to clear proper-noun flags (`United States` → `North America`, `Gabon` and `February` moved out of headings). No `post_url`, no `cover:` key, no `.png` path.
+
+**Length.** 1,848 naive body words / 1,682 checker words; siblings measured the same way: Dec 22 1,840 full / 1,646 body-minus-refs, Dec 15 1,697 / 1,397. In band against the newest sibling.
+
+**Gap inventory.** `.scheduled/` empty. Still missing: Friday 25 December (Christmas, deliberate skip not yet recorded), Friday 20 and Saturday 21 November. Monday 28 December is now covered by the recovered post.
+
+**Next-session actions.** (a) Wednesday 31 December: Lane A positive story (Dec 28 was Lane B, Dec 26 Lane A) — or accept the new-year week as light and record the skips. (b) Record 25 December and the two November days as deliberate skips, or backfill them. (c) Check whether the daily cron should fail loudly when a post is written but the commit step never runs — the 28 December file was left untracked and only this Tuesday run noticed.
