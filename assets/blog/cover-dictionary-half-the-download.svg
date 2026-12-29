@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+<linearGradient id="eng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d2ff" stop-opacity="0.62"/><stop offset="1" stop-color="#00d2ff" stop-opacity="0.26"/></linearGradient>
+<linearGradient id="exp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.58"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.24"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/><line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/><line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/><line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/><line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1100" y1="0" x2="1100" y2="630"/>
+</g>
+
+<text x="60" y="82" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="bold" fill="#f0f6fc">The Dictionary Is Half the Download</text>
+<text x="60" y="118" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Hy4.1 flash weighed shard by shard: 220B stored, 12B active, 126.72 GB of Engram tables</text>
+
+<!-- BF16 checkpoint bar -->
+<text x="300" y="180" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">bfloat16 checkpoint, 440.53 GB, 132 shards</text>
+<rect x="60" y="190" width="218.6" height="66" fill="url(#eng)" stroke="#00d2ff" stroke-opacity="0.45"/>
+<rect x="278.6" y="190" width="512.6" height="66" fill="url(#exp)" stroke="#a78bfa" stroke-opacity="0.40"/>
+<rect x="791.2" y="190" width="28.7" height="66" fill="#30363d" stroke="#484f58" stroke-opacity="0.6"/>
+<text x="169" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Engram tables</text>
+<text x="169" y="240" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="20" fill="#f0f6fc">126.72 GB</text>
+<text x="535" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ddd6fe">routed experts, 512 per layer x 41</text>
+<text x="535" y="240" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="20" fill="#f0f6fc">297.16 GB</text>
+<text x="806" y="182" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">16.65 GB</text>
+
+<!-- INT4 checkpoint bar -->
+<text x="310" y="308" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">int4 checkpoint, 215.39 GB, 132 shards</text>
+<rect x="60" y="318" width="218.6" height="66" fill="url(#eng)" stroke="#00d2ff" stroke-opacity="0.45"/>
+<rect x="278.6" y="318" width="132.2" height="66" fill="url(#exp)" stroke="#a78bfa" stroke-opacity="0.40"/>
+<rect x="410.8" y="318" width="20.8" height="66" fill="#30363d" stroke="#484f58" stroke-opacity="0.6"/>
+<text x="169" y="344" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">not quantised</text>
+<text x="169" y="368" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="20" fill="#f0f6fc">126.72 GB</text>
+<text x="344" y="344" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ddd6fe">int4, group 128</text>
+<text x="344" y="368" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="20" fill="#f0f6fc">76.61 GB</text>
+
+<!-- dashed box around both unchanged Engram blocks -->
+<rect x="50" y="182" width="238" height="212" rx="6" fill="none" stroke="#00d2ff" stroke-opacity="0.55" stroke-dasharray="7 6"/>
+
+<text x="856" y="204" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#00d2ff">58.8% of the INT4 file</text>
+<text x="856" y="230" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">28.8% of the bfloat16 file</text>
+<text x="856" y="262" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">bfloat16 in both checkpoints,</text>
+<text x="856" y="282" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">8 bits in every community GGUF</text>
+
+<text x="856" y="340" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6bcf7f">11.27B active per token</text>
+<text x="856" y="364" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">of 220.26B stored elements, 5.1%</text>
+<text x="856" y="386" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">of the parameters, 19.5x behind</text>
+
+<text x="60" y="500" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">Two components hold 96.2% of the bfloat16 download: the routed experts and the four</text>
+<text x="60" y="526" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">Engram hash tables. The smallest community quant is 126.10 GB, and the tables are identical in all of them.</text>
+<text x="60" y="574" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Measured from the safetensors headers of all 264 shards on 28 December 2026, no weights downloaded.</text>
+<text x="1140" y="612" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#30363d">ml-ke.github.io</text>
+</svg>
