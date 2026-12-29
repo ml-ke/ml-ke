@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-08",
+  "python": "/usr/bin/python3",
+  "elapsed_s": 453.8,
+  "steps": [
+    {
+      "id": "bridge",
+      "desc": "Hermes -> OpenCode skill bridge sync",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/opencode_skills_bridge.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.2,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/bridge.log",
+      "verdict": {
+        "synced": 21,
+        "drift": 0,
+        "missing": 0
+      },
+      "status": "OK"
+    },
+    {
+      "id": "validate-opencode",
+      "desc": "frontmatter spec validation (opencode root)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_validator.py",
+        "/home/pro-g/.config/opencode/skills"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.4,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/validate-opencode.log",
+      "verdict": {
+        "skills": 320,
+        "errors": 0,
+        "warnings": 9
+      },
+      "status": "OK"
+    },
+    {
+      "id": "validate-hermes",
+      "desc": "frontmatter spec validation (hermes root)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_validator.py",
+        "/home/pro-g/.hermes/skills",
+        "--hermes"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.4,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/validate-hermes.log",
+      "verdict": {
+        "skills": 289,
+        "errors": 0,
+        "warnings": 170
+      },
+      "status": "OK"
+    },
+    {
+      "id": "spec-lint",
+      "desc": "packaging defect lint (routing/bloat/portability)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_spec_lint.py",
+        "/home/pro-g/.hermes/skills"
+      ],
+      "rc": 0,
+      "elapsed_s": 1.0,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/spec-lint.log",
+      "verdict": {
+        "scanned": 289,
+        "clean": 181,
+        "warn": 116,
+        "error": 0
+      },
+      "status": "OK"
+    },
+    {
+      "id": "scan",
+      "desc": "SkillSpector supply-chain scan (static, no LLM)",
+      "argv": [
+        "/home/pro-g/.hermes/venvs/skillsec/bin/skillspector",
+        "scan",
+        "/home/pro-g/.config/opencode/skills",
+        "--recursive",
+        "--no-llm",
+        "--format",
+        "json",
+        "--output",
+        "/tmp/skillspector-weekly.json"
+      ],
+      "rc": 1,
+      "elapsed_s": 360.7,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/scan.log",
+      "verdict": {
+        "scanned": 317,
+        "flagged": 158,
+        "findings": 940,
+        "high_crit_skills": 26
+      },
+      "status": "ERROR"
+    },
+    {
+      "id": "second-opinion",
+      "desc": "independent scanner over skills changed recently",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_second_opinion.py",
+        "--days",
+        "8"
+      ],
+      "rc": 0,
+      "elapsed_s": 39.0,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/second-opinion.log",
+      "verdict": {
+        "skills": 10,
+        "findings": 0
+      },
+      "status": "OK"
+    },
+    {
+      "id": "provenance",
+      "desc": "SKILL.md hash vs recorded approval (AST07 update drift)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_provenance_check.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.1,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/provenance.log",
+      "verdict": {
+        "ok": 187,
+        "drifted": 0,
+        "missing": 0,
+        "ambiguous": 0
+      },
+      "status": "OK"
+    },
+    {
+      "id": "provenance-tiers",
+      "desc": "capability tiers T0-T3 by shipped code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_provenance_check.py",
+        "--tiers"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.9,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/provenance-tiers.log",
+      "verdict": {
+        "t3": 21,
+        "t2": 39,
+        "t1": 21,
+        "t0": 528,
+        "queue": 45
+      },
+      "status": "OK"
+    },
+    {
+      "id": "oversight",
+      "desc": "oversight-loosening directive lint",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_oversight_lint.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 1.8,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/oversight.log",
+      "verdict": {
+        "scanned": 609,
+        "tier1": 0,
+        "tier2": 5
+      },
+      "status": "OK"
+    },
+    {
+      "id": "refs",
+      "desc": "skill-relative pointer resolution",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_reference_check.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.5,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/refs.log",
+      "verdict": {
+        "ok": 577,
+        "cross_skill": 1,
+        "mis_scoped": 0,
+        "archived": 0,
+        "dangling": 0,
+        "archived_xskill": 0
+      },
+      "status": "OK"
+    },
+    {
+      "id": "routing",
+      "desc": "routing collision (57-char description prefix)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_routing_collision_check.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 18.8,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/routing.log",
+      "verdict": {
+        "actionable_total": 13
+      },
+      "status": "OK"
+    },
+    {
+      "id": "seam",
+      "desc": "cross-root shadowed/divergent copies",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/skill_root_seam_check.py"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.1,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/seam.log",
+      "verdict": {
+        "shared_names": 56,
+        "identical": 51,
+        "divergent": 5
+      },
+      "status": "OK"
+    },
+    {
+      "id": "venv",
+      "desc": "tool venv liveness (dead scanner detector)",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/pro-g/.hermes/scripts/venv_integrity_check.py",
+        "--deep"
+      ],
+      "rc": 0,
+      "elapsed_s": 29.9,
+      "log": "/home/pro-g/Dev/ATLAS-LEARNINGS/pipeline-logs/2026-12-08/venv.log",
+      "verdict": {
+        "venvs": 10,
+        "problems": 1
+      },
+      "status": "OK"
+    }
+  ],
+  "errors": [
+    "scan"
+  ]
+}

@@ -1,0 +1,7 @@
+venvs found: 10   problems: 1
+  [MIGRATED] /home/pro-g/.local/share/pipx/venvs/mvt
+      created under 3.12.13, now runs 3.14.4 with usable packages; stale lib/python3.12/site-packages may remain
+
+Rule: never trust `python3` on PATH for a cron-dependency venv —
+      pin the interpreter (uv-managed or a versioned path). A venv
+      that cannot construct its own sys.path is dead, not empty.

@@ -1,0 +1,6 @@
+Cron doctor found 1 issue(s) across 1 job(s):
+
+  0f7d7308fd98 antigravity-update
+    - last fire was catch-up after missed fire (scheduled 2026-12-08T16:00:00+03:00, 4h 22m late). This warning clears at the next on-time fire.
+
+Review the findings above, then run `hermes cron doctor` again.
