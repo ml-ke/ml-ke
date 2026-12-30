@@ -1,0 +1,180 @@
+=== skill spec lint: /home/pro-g/.hermes/skills
+  skills scanned: 289   clean: 181   WARN: 116   INFO: 342   ERROR: 0
+
+  [persona-scope]  1
+    - godmode: persona language appears only inside a code block — teaching text, not an instruction
+
+  [portability-abs-path]  7
+    - api-bug-bounty-methodology: literal home path(s) ['/home/pro-g/'] — this host's home (breaks on any other machine); use ~ or a skill-relative path
+    - pixel-art: literal home path(s) ['/home/teknium/'] — other user (may be a doc example); use ~ or a skill-relative path
+    - linux-kali-on-android-lineageos: literal home path(s) ['/home/kali/'] — other user (may be a doc example); use ~ or a skill-relative path
+    - pokemon-player: literal home path(s) ['/home/teknium/'] — other user (may be a doc example); use ~ or a skill-relative path
+    - native-mcp: literal home path(s) ['/home/user/'] — other user (may be a doc example); use ~ or a skill-relative path
+    - debugging-hermes-tui-commands: literal home path(s) ['/home/bb/'] — other user (may be a doc example); use ~ or a skill-relative path
+    - hermes-agent-skill-authoring: literal home path(s) ['/home/bb/'] — other user (may be a doc example); use ~ or a skill-relative path
+
+  [routing-no-trigger]  161
+    - academic-literature-review: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - manuscript-evidence-revision: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - academic-paper-writing: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - presentation-slides: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - rebuttal-writing: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - rebuttal-writing: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - research-presentation-slides: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - scholarly-writing-refiner: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - ai-agent-bug-bounty-methodology: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - aiclude-vulns-scan: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - analyzing-android-malware-with-apktool: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - analyzing-apt-group-with-mitre-navigator: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - analyzing-certificate-transparency-for-phishing: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - analyzing-docker-container-forensics: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - analyzing-network-traffic-for-incidents: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - api-bug-bounty-methodology: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - apple-notes: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - apple-reminders: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - findmy: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - imessage: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - claude-code: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - codex: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - computer-use: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - hermes-agent: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - opencode: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - evm: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - solana: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - anthropic-bug-bounty: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - api-hacking-methodology: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - attack-chain-synthesis: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - crowdstream-techniques: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - fireblocks-api-toolkit: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - gitlab-bug-bounty: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - h1-submission-lessons: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - idor-testing-methodology: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - pre-submission-verification: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - rapyd-bug-bounty: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - saml-attack-techniques: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - skoda-vw-connected-car-api: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    - business-logic-flaws: description has no explicit trigger phrase (object-first imperatives route fine in 57 chars — review, do not auto-fix)
+    ... 121 more (--top to raise)
+
+  [name-as-h1]  16
+    - imessage: H1 repeats the skill name ('iMessage') — pure token cost
+    - attribution: H1 repeats the skill name ('Attribution') — pure token cost
+    - copywriting: H1 repeats the skill name ('Copywriting') — pure token cost
+    - comfyui: H1 repeats the skill name ('ComfyUI') — pure token cost
+    - sketch: H1 repeats the skill name ('Sketch') — pure token cost
+    - watchers: H1 repeats the skill name ('Watchers') — pure token cost
+    - songsee: H1 repeats the skill name ('songsee') — pure token cost
+    - spotify: H1 repeats the skill name ('Spotify') — pure token cost
+    - box: H1 repeats the skill name ('Box') — pure token cost
+    - nano-pdf: H1 repeats the skill name ('nano-pdf') — pure token cost
+    - notion: H1 repeats the skill name ('Notion') — pure token cost
+    - blogwatcher: H1 repeats the skill name ('Blogwatcher') — pure token cost
+    - scrapling: H1 repeats the skill name ('Scrapling') — pure token cost
+    - revops: H1 repeats the skill name ('RevOps') — pure token cost
+    - github: H1 repeats the skill name ('GitHub') — pure token cost
+    - spike: H1 repeats the skill name ('Spike') — pure token cost
+
+  [inline-example-bloat]  93
+    - analyzing-apt-group-with-mitre-navigator: 5 fenced blocks occupying 63% of body; move worked examples to references/
+    - analyzing-browser-forensics-with-hindsight: 7 fenced blocks occupying 68% of body; move worked examples to references/
+    - analyzing-certificate-transparency-for-phishing: 4 fenced blocks occupying 72% of body; move worked examples to references/
+    - analyzing-dns-logs-for-exfiltration: 11 fenced blocks occupying 64% of body; move worked examples to references/
+    - analyzing-docker-container-forensics: 6 fenced blocks occupying 69% of body; move worked examples to references/
+    - analyzing-network-traffic-for-incidents: 8 fenced blocks occupying 37% of body; move worked examples to references/
+    - api-bug-bounty-methodology: 71 fenced blocks occupying 25% of body; move worked examples to references/
+    - apple-reminders: 8 fenced blocks occupying 34% of body; move worked examples to references/
+    - findmy: 6 fenced blocks occupying 46% of body; move worked examples to references/
+    - macos-computer-use: 9 fenced blocks occupying 19% of body; move worked examples to references/
+    - architecture-decision-records: 11 fenced blocks occupying 79% of body; move worked examples to references/
+    - claude-code: 33 fenced blocks occupying 27% of body; move worked examples to references/
+    - computer-use: 11 fenced blocks occupying 10% of body; move worked examples to references/
+    - kanban-codex-lane: 13 fenced blocks occupying 26% of body; move worked examples to references/
+    - opencode: 21 fenced blocks occupying 15% of body; move worked examples to references/
+    - evm: 12 fenced blocks occupying 37% of body; move worked examples to references/
+    - solana: 11 fenced blocks occupying 32% of body; move worked examples to references/
+    - api-hacking-methodology: 83 fenced blocks occupying 56% of body; move worked examples to references/
+    - attack-chain-synthesis: 8 fenced blocks occupying 19% of body; move worked examples to references/
+    - fireblocks-api-toolkit: 13 fenced blocks occupying 43% of body; move worked examples to references/
+    - gitlab-bug-bounty: 29 fenced blocks occupying 14% of body; move worked examples to references/
+    - recon-to-exploitation: 72 fenced blocks occupying 30% of body; move worked examples to references/
+    - skoda-vw-connected-car-api: 13 fenced blocks occupying 25% of body; move worked examples to references/
+    - chaining-methodology: 7 fenced blocks occupying 46% of body; move worked examples to references/
+    - ascii-art: 19 fenced blocks occupying 45% of body; move worked examples to references/
+    - blog-drafting: 76 fenced blocks occupying 24% of body; move worked examples to references/
+    - comfyui: 22 fenced blocks occupying 31% of body; move worked examples to references/
+    - excalidraw: 10 fenced blocks occupying 31% of body; move worked examples to references/
+    - manim-video: 11 fenced blocks occupying 16% of body; move worked examples to references/
+    - p5js: 13 fenced blocks occupying 17% of body; move worked examples to references/
+    - sketch: 8 fenced blocks occupying 26% of body; move worked examples to references/
+    - topic-scouting: 12 fenced blocks occupying 34% of body; move worked examples to references/
+    - touchdesigner-mcp: 16 fenced blocks occupying 23% of body; move worked examples to references/
+    - google-earth-engine: 8 fenced blocks occupying 23% of body; move worked examples to references/
+    - jupyter-live-kernel: 12 fenced blocks occupying 33% of body; move worked examples to references/
+    - planet-api: 10 fenced blocks occupying 28% of body; move worked examples to references/
+    - hermes-maintenance: 14 fenced blocks occupying 16% of body; move worked examples to references/
+    - home-network-profiler: 20 fenced blocks occupying 15% of body; move worked examples to references/
+    - webhook-subscriptions: 16 fenced blocks occupying 37% of body; move worked examples to references/
+    - himalaya: 28 fenced blocks occupying 44% of body; move worked examples to references/
+    ... 53 more (--top to raise)
+
+  [no-validation]  13
+    - aiclude-vulns-scan: body never asks for a verification step
+    - apple-notes: body never asks for a verification step
+    - architecture-diagram: body never asks for a verification step
+    - ascii-art: body never asks for a verification step
+    - ideation: body never asks for a verification step
+    - excalidraw: body never asks for a verification step
+    - watchers: body never asks for a verification step
+    - gif-search: body never asks for a verification step
+    - songsee: body never asks for a verification step
+    - polymarket: body never asks for a verification step
+    - codebase-inspection: body never asks for a verification step
+    - unhinged-mode: body never asks for a verification step
+    - yuanbao: body never asks for a verification step
+
+  [routing-budget]  167
+    - ab-testing: description 785 chars; only the first 57 are visible when routing
+    - academic-paper-writing: description 209 chars; only the first 57 are visible when routing
+    - presentation-slides: description 132 chars; only the first 57 are visible when routing
+    - rebuttal-writing: description 173 chars; only the first 57 are visible when routing
+    - accessibility-compliance: description 257 chars; only the first 57 are visible when routing
+    - ai-agent-bug-bounty-methodology: description 203 chars; only the first 57 are visible when routing
+    - aiclude-vulns-scan: description 110 chars; only the first 57 are visible when routing
+    - analytics: description 700 chars; only the first 57 are visible when routing
+    - analyzing-android-malware-with-apktool: description 403 chars; only the first 57 are visible when routing
+    - analyzing-api-gateway-access-logs: description 317 chars; only the first 57 are visible when routing
+    - analyzing-apt-group-with-mitre-navigator: description 351 chars; only the first 57 are visible when routing
+    - analyzing-browser-forensics-with-hindsight: description 434 chars; only the first 57 are visible when routing
+    - analyzing-certificate-transparency-for-phishing: description 184 chars; only the first 57 are visible when routing
+    - analyzing-cloud-storage-access-patterns: description 381 chars; only the first 57 are visible when routing
+    - analyzing-dns-logs-for-exfiltration: description 323 chars; only the first 57 are visible when routing
+    - analyzing-docker-container-forensics: description 152 chars; only the first 57 are visible when routing
+    - analyzing-network-traffic-for-incidents: description 443 chars; only the first 57 are visible when routing
+    - api-bug-bounty-methodology: description 338 chars; only the first 57 are visible when routing
+    - api-design-principles: description 219 chars; only the first 57 are visible when routing
+    - macos-computer-use: description 249 chars; only the first 57 are visible when routing
+    - architecture-decision-records: description 246 chars; only the first 57 are visible when routing
+    - architecture-patterns: description 376 chars; only the first 57 are visible when routing
+    - attack-tree-construction: description 169 chars; only the first 57 are visible when routing
+    - attribution: description 977 chars; only the first 57 are visible when routing
+    - auth-implementation-patterns: description 231 chars; only the first 57 are visible when routing
+    - antigravity-principles: description 304 chars; only the first 57 are visible when routing
+    - kanban-codex-lane: description 175 chars; only the first 57 are visible when routing
+    - opencode: description 181 chars; only the first 57 are visible when routing
+    - opencode-principles: description 250 chars; only the first 57 are visible when routing
+    - before-you-build: description 363 chars; only the first 57 are visible when routing
+    - solana: description 212 chars; only the first 57 are visible when routing
+    - brand-landingpage: description 529 chars; only the first 57 are visible when routing
+    - anthropic-bug-bounty: description 171 chars; only the first 57 are visible when routing
+    - api-hacking-methodology: description 222 chars; only the first 57 are visible when routing
+    - atlas-continuous-learning: description 263 chars; only the first 57 are visible when routing
+    - atlas-principles: description 379 chars; only the first 57 are visible when routing
+    - attack-chain-synthesis: description 217 chars; only the first 57 are visible when routing
+    - bugcrowd-submission-template: description 96 chars; only the first 57 are visible when routing
+    - bugcrowd-vrt: description 198 chars; only the first 57 are visible when routing
+    - crowdstream-techniques: description 205 chars; only the first 57 are visible when routing
+    ... 127 more (--top to raise)
+
+  Read the rule name, not the count: some of these are legitimate in context
+  (a security skill may quote hostile phrasing as an example). Fix packaging,
+  not prose, and re-run after edits.
