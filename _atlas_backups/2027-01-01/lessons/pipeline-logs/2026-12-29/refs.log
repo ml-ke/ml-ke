@@ -1,0 +1,14 @@
+=== skill reference check (intra-skill pointers) ===
+roots: /home/pro-g/.hermes/skills, /home/pro-g/.config/opencode/skills
+pointers checked: 617  |  OK=604  CROSS-SKILL=1  MIS-SCOPED=0  ARCHIVED=0  DANGLING=0  PROJECT-REL=12  ARCHIVED-XSKILL=0
+
+== CROSS-SKILL (1) — owner named in the same sentence, not a finding ==
+  neon-ai-gateway                            references/ai-sdk.md
+
+MIS-SCOPED = pointer text is wrong, capability exists elsewhere (qualify the path).
+CROSS-SKILL = the prose already names the owning skill; tokenizer artifact, never queued.
+ARCHIVED   = only in .archive/ (label it `ARCHIVED: curator restore first`).
+DANGLING   = nowhere on disk (write the file or drop the claim).
+
+== absolute pointers (machine paths, checked on this host) ==
+  ABS-OK=134  ABS-MISSING=0  ABS-EXTERNAL=38  ABS-SKIPPED=63  ABS-ALLOWED=3
