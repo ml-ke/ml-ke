@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/>
+<line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/>
+<line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/>
+<line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/>
+<line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/>
+<line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/>
+<line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/>
+<line x1="1100" y1="0" x2="1100" y2="630"/>
+<line x1="1180" y1="0" x2="1180" y2="630"/>
+<line x1="0" y1="70" x2="1200" y2="70"/>
+<line x1="0" y1="140" x2="1200" y2="140"/>
+<line x1="0" y1="210" x2="1200" y2="210"/>
+<line x1="0" y1="280" x2="1200" y2="280"/>
+<line x1="0" y1="350" x2="1200" y2="350"/>
+<line x1="0" y1="420" x2="1200" y2="420"/>
+<line x1="0" y1="490" x2="1200" y2="490"/>
+<line x1="0" y1="560" x2="1200" y2="560"/>
+</g>
+<text x="60" y="78" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" fill="#f0f6fc">A Calcium Score of Zero</text>
+<text x="60" y="114" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">What a second number adds to a routine heart scan</text>
+<text x="60" y="150" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">19,110 patients, 6.7 years, 536 cardiovascular deaths: AUC 0.76 to 0.80</text>
+<rect x="60" y="176" width="430" height="330" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="85" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" letter-spacing="1.5">AGATSTON CALCIUM SCORE</text>
+<text x="85" y="330" font-family="Helvetica, Arial, sans-serif" font-size="112" font-weight="bold" fill="#f0f6fc">0</text>
+<text x="200" y="286" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6bcf7f">read as low risk</text>
+<text x="200" y="312" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">no contrast, no dye,</text>
+<text x="200" y="332" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">a scan already on disk</text>
+<rect x="85" y="382" width="92" height="18" rx="3" fill="#30363d"/>
+<text x="131" y="418" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">0</text>
+<rect x="185" y="382" width="92" height="18" rx="3" fill="#30363d"/>
+<text x="231" y="418" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">1-99</text>
+<rect x="285" y="382" width="87" height="18" rx="3" fill="#30363d"/>
+<text x="328" y="418" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">100-299</text>
+<rect x="380" y="382" width="87" height="18" rx="3" fill="#30363d"/>
+<text x="424" y="418" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">300+</text>
+<text x="85" y="456" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#00d2ff">44.9% of deaths at zero calcium</text>
+<text x="85" y="478" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">were flagged by the second score</text>
+<rect x="875.0" y="208.0" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="890.6" y="209.1" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="905.9" y="212.3" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="920.6" y="217.7" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="934.4" y="225.0" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="947.0" y="234.2" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="958.2" y="245.1" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="967.9" y="257.4" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="975.7" y="270.9" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="981.5" y="285.4" width="20" height="20" rx="3" fill="#00d2ff" fill-opacity="1"/>
+<rect x="985.3" y="300.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="986.9" y="316.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="986.4" y="331.7" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="983.7" y="347.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="978.8" y="362.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="972.0" y="376.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="963.3" y="389.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="952.8" y="400.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="940.8" y="410.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="927.6" y="418.9" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="913.3" y="425.2" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="898.3" y="429.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="882.8" y="431.7" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="867.2" y="431.7" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="851.7" y="429.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="836.7" y="425.2" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="822.4" y="418.9" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="809.2" y="410.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="797.2" y="400.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="786.7" y="389.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="778.0" y="376.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="771.2" y="362.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="766.3" y="347.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="763.6" y="331.7" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="763.1" y="316.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="764.7" y="300.6" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="768.5" y="285.4" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="774.3" y="270.9" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="782.1" y="257.4" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="791.8" y="245.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="803.0" y="234.2" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="815.6" y="225.0" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="829.4" y="217.7" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="844.1" y="212.3" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<rect x="859.4" y="209.1" width="20" height="20" rx="3" fill="#30363d" fill-opacity="0.75"/>
+<circle cx="885" cy="330" r="66" fill="#161b22" stroke="#30363d"/>
+<text x="885" y="328" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#f0f6fc">44.9%</text>
+<text x="885" y="350" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">of 89 deaths</text>
+<text x="885" y="370" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#00d2ff">LR+ 2.02</text>
+<text x="885" y="486" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">10 of 45 tiles flagged: 22.2% of the group</text>
+<rect x="700" y="512" width="50" height="20" rx="3" fill="#8b949e" fill-opacity="0.8"/>
+<text x="762" y="527" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">1.4 rest</text>
+<rect x="700" y="544" width="142" height="20" rx="3" fill="#00d2ff" fill-opacity="0.9"/>
+<text x="854" y="559" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">4.0 flagged</text>
+<text x="700" y="588" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">deaths per 1,000 patient-years</text>
+<text x="1140" y="600" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">ml-ke.github.io</text>
+</svg>
