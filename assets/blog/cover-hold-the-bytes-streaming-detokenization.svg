@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+<linearGradient id="slip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d2ff" stop-opacity="0.42"/><stop offset="1" stop-color="#00d2ff" stop-opacity="0.14"/></linearGradient>
+<linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6bcf7f" stop-opacity="0.28"/><stop offset="1" stop-color="#6bcf7f" stop-opacity="0.08"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity="0.03">
+<line x1="60" y1="0" x2="60" y2="630"/><line x1="140" y1="0" x2="140" y2="630"/>
+<line x1="220" y1="0" x2="220" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/>
+<line x1="380" y1="0" x2="380" y2="630"/><line x1="460" y1="0" x2="460" y2="630"/>
+<line x1="540" y1="0" x2="540" y2="630"/><line x1="620" y1="0" x2="620" y2="630"/>
+<line x1="700" y1="0" x2="700" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/>
+<line x1="860" y1="0" x2="860" y2="630"/><line x1="940" y1="0" x2="940" y2="630"/>
+<line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1100" y1="0" x2="1100" y2="630"/>
+</g>
+
+<text x="60" y="82" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="bold" fill="#f0f6fc">Hold the Bytes</text>
+<text x="60" y="118" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Streaming detokenization when a token ends inside a character</text>
+
+<!-- three byte-slips of one Ethiopic letter -->
+<rect x="90" y="176" width="130" height="58" rx="8" fill="url(#slip)" stroke="#00d2ff" stroke-opacity="0.6"/>
+<text x="155" y="202" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">token 157</text>
+<text x="155" y="224" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="18" fill="#f0f6fc">b'\xe1'</text>
+
+<rect x="240" y="176" width="130" height="58" rx="8" fill="url(#slip)" stroke="#00d2ff" stroke-opacity="0.6"/>
+<text x="305" y="202" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">token 230</text>
+<text x="305" y="224" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="18" fill="#f0f6fc">b'\x88'</text>
+
+<rect x="390" y="176" width="130" height="58" rx="8" fill="url(#slip)" stroke="#00d2ff" stroke-opacity="0.6"/>
+<text x="455" y="202" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">token 108</text>
+<text x="455" y="224" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="18" fill="#f0f6fc">b'\xb0'</text>
+<text x="535" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">3 tokens,</text>
+<text x="535" y="230" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">1 character</text>
+
+<!-- arrows into the tray -->
+<line x1="155" y1="236" x2="155" y2="286" stroke="#00d2ff" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="305" y1="236" x2="305" y2="286" stroke="#00d2ff" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="455" y1="236" x2="455" y2="286" stroke="#00d2ff" stroke-opacity="0.55" stroke-width="2"/>
+<polygon points="150,282 160,282 155,292" fill="#00d2ff" fill-opacity="0.7"/>
+<polygon points="300,282 310,282 305,292" fill="#00d2ff" fill-opacity="0.7"/>
+<polygon points="450,282 460,282 455,292" fill="#00d2ff" fill-opacity="0.7"/>
+
+<!-- the holding tray -->
+<rect x="70" y="296" width="470" height="104" rx="12" fill="url(#tray)" stroke="#6bcf7f" stroke-opacity="0.7"/>
+<text x="90" y="326" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c9f2d0">hold the incomplete tail</text>
+<text x="90" y="350" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">two bytes stay in the buffer; the stream emits nothing yet</text>
+<text x="90" y="382" font-family="Menlo, Consolas, monospace" font-size="14" fill="#8b949e">peak held 2 bytes, longest wait 2 tokens</text>
+
+<!-- release arrow to the letter -->
+<line x1="200" y1="400" x2="200" y2="438" stroke="#6bcf7f" stroke-width="2"/>
+<polygon points="195,434 205,434 200,444" fill="#6bcf7f"/>
+<rect x="90" y="446" width="220" height="96" rx="10" fill="#161b22" stroke="#6bcf7f" stroke-opacity="0.55"/>
+<text x="200" y="516" text-anchor="middle" font-family="Noto Sans Ethiopic, DejaVu Sans, sans-serif" font-size="60" fill="#6bcf7f">ኢ</text>
+<text x="330" y="480" font-family="Menlo, Consolas, monospace" font-size="15" fill="#f0f6fc">U+12A2</text>
+<text x="330" y="504" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">3 bytes, 1 character</text>
+<text x="330" y="526" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">exact = True</text>
+
+<!-- right panel: naive per-token decode -->
+<line x1="620" y1="150" x2="620" y2="560" stroke="#ffffff" stroke-opacity="0.06"/>
+<text x="660" y="180" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ffb3b3">per-token decode, errors="replace"</text>
+<text x="660" y="202" font-family="Menlo, Consolas, monospace" font-size="13" fill="#8b949e">p.decode("utf-8", errors="replace")</text>
+
+<polygon points="745,238 775,272 745,306 715,272" fill="#ff6b6b" fill-opacity="0.75" stroke="#ff6b6b"/>
+<polygon points="855,238 885,272 855,306 825,272" fill="#ff6b6b" fill-opacity="0.75" stroke="#ff6b6b"/>
+<polygon points="965,238 995,272 965,306 935,272" fill="#ff6b6b" fill-opacity="0.75" stroke="#ff6b6b"/>
+<text x="745" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">U+FFFD</text>
+<text x="855" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">U+FFFD</text>
+<text x="965" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">U+FFFD</text>
+<text x="660" y="368" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">three glyphs printed for one letter</text>
+
+<!-- measured summary -->
+<rect x="660" y="392" width="470" height="164" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="680" y="420" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">cl100k_base, Amharic sample</text>
+<text x="680" y="448" font-family="Menlo, Consolas, monospace" font-size="14" fill="#f0f6fc">25 chars  65 bytes  60 tokens</text>
+<text x="680" y="472" font-family="Menlo, Consolas, monospace" font-size="14" fill="#ffb3b3">40 boundaries inside a character</text>
+<text x="680" y="496" font-family="Menlo, Consolas, monospace" font-size="14" fill="#ffb3b3">60 replacement glyphs</text>
+<text x="680" y="524" font-family="Menlo, Consolas, monospace" font-size="14" fill="#8b949e">o200k_base: 45 tokens, 20 splits</text>
+<text x="680" y="546" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6e7681">Swahili and Arabic: 0 splits</text>
+
+<text x="60" y="598" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6e7681">one character, three bytes, thirty-five of sixty tokens that carry no text</text>
+<text x="1140" y="614" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6e7681">ml-ke.github.io</text>
+</svg>
